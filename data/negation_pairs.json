@@ -1,0 +1,78 @@
+{
+ "before": "This note is part of Meridian's customer guide for travelers who booked through the website. It applies to every itinerary booked after 1 March and it was last reviewed by the fares team in November.",
+ "after": "Customers who need help with this can contact the service desk, which is open from 8:00 to 20:00 on every day of the week, and should keep their booking reference ready when they call.",
+ "pairs": [
+  {
+   "doc": "UK passport holders need a visa to enter Kenya.",
+   "negated_doc": "UK passport holders do not need a visa to enter Kenya.",
+   "query": "the rule that requires UK passport holders to get a visa for Kenya",
+   "negated_query": "the rule that lets UK passport holders enter Kenya without a visa"
+  },
+  {
+   "doc": "Tickets on the Saver fare are refundable.",
+   "negated_doc": "Tickets on the Saver fare are not refundable.",
+   "query": "Saver fare tickets can be refunded",
+   "negated_query": "Saver fare tickets cannot be refunded"
+  },
+  {
+   "doc": "A checked bag is included in the Basic fare.",
+   "negated_doc": "A checked bag is not included in the Basic fare.",
+   "query": "the fare that comes with a checked bag",
+   "negated_query": "the fare that comes without a checked bag"
+  },
+  {
+   "doc": "Pets are allowed in the cabin on this route.",
+   "negated_doc": "Pets are not allowed in the cabin on this route.",
+   "query": "a route where pets may travel in the cabin",
+   "negated_query": "a route where pets may not travel in the cabin"
+  },
+  {
+   "doc": "Lounge access is included with the Gold ticket.",
+   "negated_doc": "Lounge access is not included with the Gold ticket.",
+   "query": "the ticket that gives you lounge access",
+   "negated_query": "the ticket that gives you no lounge access"
+  },
+  {
+   "doc": "Rebooking onto the next flight is free after a delay.",
+   "negated_doc": "Rebooking onto the next flight is not free after a delay.",
+   "query": "free rebooking after a delayed flight",
+   "negated_query": "paid rebooking after a delayed flight"
+  },
+  {
+   "doc": "Travel insurance covers cancellation due to illness.",
+   "negated_doc": "Travel insurance does not cover cancellation due to illness.",
+   "query": "insurance that pays out when you cancel because you are ill",
+   "negated_query": "insurance that does not pay out when you cancel because you are ill"
+  },
+  {
+   "doc": "A meal is served on this flight.",
+   "negated_doc": "No meal is served on this flight.",
+   "query": "a flight that serves a meal",
+   "negated_query": "a flight that serves no meal"
+  },
+  {
+   "doc": "Seat selection is free for all passengers.",
+   "negated_doc": "Seat selection is not free for any passenger.",
+   "query": "free seat selection",
+   "negated_query": "seat selection that costs extra"
+  },
+  {
+   "doc": "A yellow fever certificate is required on arrival.",
+   "negated_doc": "A yellow fever certificate is not required on arrival.",
+   "query": "an arrival rule that requires a yellow fever certificate",
+   "negated_query": "an arrival rule that does not require a yellow fever certificate"
+  },
+  {
+   "doc": "Changing the travel date incurs a fee.",
+   "negated_doc": "Changing the travel date incurs no fee.",
+   "query": "a ticket where changing the date costs money",
+   "negated_query": "a ticket where changing the date is free"
+  },
+  {
+   "doc": "Children under two travel with their own seat.",
+   "negated_doc": "Children under two do not travel with their own seat.",
+   "query": "infants who get their own seat",
+   "negated_query": "infants who sit on a lap without their own seat"
+  }
+ ]
+}
