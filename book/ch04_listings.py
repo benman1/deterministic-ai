@@ -248,7 +248,41 @@ for name, new in (("full fine-tuning, seed 4", full),
     lost, won = flips(m0, new)
     print(f"seed 0 -> {name}: {lost} newly wrong, {won} newly right")
 
-# %% Listing 4.21: Versioning the model by its training set
+# %% Listing 4.21: Swapped pairs and a scoring function
+CURL = URL.replace("meridian_triage", "meridian_contrast")
+pairs = [json.loads(l) for l in urllib.request.urlopen(CURL)]
+test_pairs = [p for p in pairs if p["split"] == "test"]
+
+def follows(route, pairs):
+    a = route([p["text"] for p in pairs])
+    b = route([p["swapped_text"] for p in pairs])
+    ya = [labels.index(p["label"]) for p in pairs]
+    yb = [labels.index(p["swapped_label"]) for p in pairs]
+    ok = lambda p, t: sum(int(i == j) for i, j in zip(p, t))
+    return ok(a, ya), ok(b, yb)
+
+# %% Listing 4.22: The frozen baseline and the fine-tuned model
+emb = lambda t: enc.encode(t, normalize_embeddings=True)
+frozen = LogisticRegression(max_iter=1000)
+frozen.fit(E[idx["train"]], y[idx["train"]])
+routers = {"frozen baseline": lambda t: frozen.predict(emb(t)),
+           "fine-tuned, seed 0": lambda t: predict(m0, t).argmax(-1)}
+for name, route in routers.items():
+    print(f"{name}: originals, swaps right", follows(route, test_pairs))
+
+# %% Listing 4.23: Five seeds, with and without the swapped pairs
+swaps = [{"text": p["swapped_text"], "label": p["swapped_label"]}
+         for p in pairs if p["split"] == "train"]
+for seed in range(5):
+    for name, data in (("plain", split["train"]),
+                       ("swaps", split["train"] + swaps)):
+        m, _ = train(new_model(seed), seed, data)
+        acc = score(m, split["test"])[0]
+        route = lambda t: predict(m, t).argmax(-1)
+        print(seed, name, round(acc, 3), follows(route, test_pairs),
+              flush=True)
+
+# %% Listing 4.24: Versioning the model by its training set
 import hashlib
 
 triples = sorted((r["id"], r["label"], r["text"]) for r in split["train"])
@@ -257,7 +291,7 @@ card = {"model": NAME, "revision": REV[:12], "train_sha256": digest[:16],
         "seeds": 5, "contract": "pass" if all(checks.values()) else "fail"}
 print(json.dumps(card, indent=1))
 
-# %% Listing 4.22: Time per message on one CPU thread
+# %% Listing 4.25: Time per message on one CPU thread
 torch.set_num_threads(1)
 ms = []
 for r in split["test"]:
