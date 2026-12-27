@@ -49,7 +49,9 @@ print(f"ECE (15 bins) {ece(P, y['test']):.3f}, "
 loose = LogisticRegression(C=1000, max_iter=5000).fit(X["train"],
                                                       y["train"])
 P_loose = softmax(loose.decision_function(X["test"]), 1)
-print(f"C=1000 head: mean confidence {P_loose.max(1).mean():.3f}")
+print(f"C=1000 head: accuracy "
+      f"{(P_loose.argmax(1) == y['test']).mean():.3f}, "
+      f"mean confidence {P_loose.max(1).mean():.3f}")
 for bins in (5, 10, 15, 30):
     print(f"equal-width, {bins:2d} bins: "
           f"{ece(P_loose, y['test'], bins):.3f}")
@@ -57,7 +59,19 @@ print(f"equal-mass, 15 bins:  "
       f"{ece(P_loose, y['test'], 15, equal_mass=True):.3f}")
 print(f"Brier {brier(P_loose, y['test']):.3f}")
 
-# %% Listing 6.5: Two calibration halves, split by scenario
+# %% Listing 6.5: ECE of a calibrated model on 200 messages
+rng = np.random.default_rng(0)
+conf, top = P_loose.max(1), P_loose.argmax(1)
+for bins in (5, 15, 30):
+    sim = []
+    for _ in range(1000):
+        right = rng.random(len(conf)) < conf
+        sim.append(ece(P_loose, np.where(right, top, (top + 1) % 8), bins))
+    print(f"{bins:2d} bins: observed {ece(P_loose, y['test'], bins):.3f}, "
+          f"calibrated median {np.median(sim):.3f}, "
+          f"95th pct {np.percentile(sim, 95):.3f}")
+
+# %% Listing 6.6: Two calibration halves, split by scenario
 cal = split["calibration"]
 scen = np.array([f"{r['label']}:{r['scenario']}" for r in cal])
 uniq = sorted(set(scen))
@@ -67,7 +81,7 @@ half_C = ~half_T
 yc = y["calibration"]
 print(f"temperature half {half_T.sum()}, conformal half {half_C.sum()}")
 
-# %% Listing 6.6: Temperature scaling with one number
+# %% Listing 6.7: Temperature scaling with one number
 from scipy.optimize import minimize_scalar
 from scipy.special import log_softmax
 
@@ -82,7 +96,7 @@ print(f"ECE {ece(P, y['test']):.3f} -> {ece(P_T, y['test']):.3f}, "
       f"Brier {brier(P, y['test']):.3f} -> {brier(P_T, y['test']):.3f}")
 print(f"accuracy {np.mean(P_T.argmax(1) == y['test']):.3f}")
 
-# %% Listing 6.7: Isotonic scaling and how it overfits
+# %% Listing 6.8: Isotonic scaling and how it overfits
 from sklearn.isotonic import IsotonicRegression
 
 P_cal = softmax(Z["calibration"], 1)
@@ -94,10 +108,10 @@ for name, mask in (("100 messages", half_T),
         conf_cal[mask], ok_cal[mask])
     c = iso.predict(P.max(1))
     print(f"isotonic on {name}: {len(np.unique(c))} distinct values, "
-          f"{np.mean(c == 1):.0%} of test set to 1.0, "
+          f"{np.mean(c == 1):.0%} set to 1.0, "
           f"lowest {c.min():.2f}")
 
-# %% Listing 6.8: Split conformal prediction sets
+# %% Listing 6.9: Split conformal prediction sets
 def conformal_q(Pc, yc, alpha):
     s = np.sort(1 - Pc[np.arange(len(yc)), yc])
     k = math.ceil((len(s) + 1) * (1 - alpha))
@@ -110,11 +124,11 @@ for alpha in (0.02, 0.05, 0.10):
     S = P_T >= 1 - q
     size = S.sum(1)
     print(f"alpha {alpha:.2f}: q {q:.3f}, coverage "
-          f"{S[np.arange(len(yt)), yt].mean():.3f}, one route "
-          f"{np.mean(size == 1):.1%}, several {np.mean(size > 1):.1%}, "
+          f"{S[np.arange(len(yt)), yt].mean():.3f}, single "
+          f"{np.mean(size == 1):.1%}, multi {np.mean(size > 1):.1%}, "
           f"empty {np.mean(size == 0):.1%}")
 
-# %% Listing 6.9: Coverage per route and for boundary messages
+# %% Listing 6.10: Coverage per route and for boundary messages
 q = conformal_q(P_TC, yc[half_C], 0.02)
 S = P_T >= 1 - q
 cov = S[np.arange(len(yt)), yt]
@@ -127,7 +141,7 @@ for name, m in (("boundary", bnd), ("other", ~bnd)):
     print(f"{name} messages: {cov[m].sum()} of {m.sum()}, "
           f"Wilson {wilson(cov[m].sum(), m.sum())}")
 
-# %% Listing 6.10: The same gate over 500 calibration draws
+# %% Listing 6.11: The same gate over 500 calibration draws
 refund = labels.index("refund_claim")
 rng, cov_all, cov_ref = np.random.default_rng(1), [], []
 for _ in range(500):
@@ -142,20 +156,20 @@ for name, v in (("all routes", cov_all), ("refund claims", cov_ref)):
     print(f"{name}: median {mid:.3f}, 90% of draws {lo:.3f} to "
           f"{hi:.3f}, below 0.98 in {np.mean(np.array(v) < 0.98):.0%}")
 
-# %% Listing 6.11: Coverage when one route floods the traffic
+# %% Listing 6.12: Coverage when one route floods the traffic
 for share in (1 / 8, 0.25, 0.5, 0.75):
     w = np.where(yt == refund, share / 25, (1 - share) / 175)
     print(f"refund claims {share:4.0%} of traffic: "
           f"coverage {np.sum(w * cov):.3f} (target 0.980)")
 
-# %% Listing 6.12: Adaptive conformal inference on a drifting stream
+# %% Listing 6.13: Adaptive conformal inference on a drifting stream
 s_cal = np.sort(1 - P_TC[np.arange(half_C.sum()), yc[half_C]])
 order = np.argsort(bnd, kind="stable")
 def run(gamma, alpha=0.02):
     a, hits = alpha, []
     for i in order:
-        level = min(max(1 - a, 0), 1)
-        q_t = np.quantile(s_cal, level, method="higher")
+        q_t = (np.inf if a <= 0 else -np.inf if a >= 1 else
+               np.quantile(s_cal, 1 - a, method="higher"))
         hit = 1 - P_T[i, yt[i]] <= q_t
         hits.append(hit)
         a += gamma * (alpha - (not hit))
@@ -165,7 +179,7 @@ for gamma in (0.0, 0.05):
     print(f"gamma {gamma}: first 160 {h[:160].mean():.3f}, "
           f"last 40 (boundary) {h[160:].mean():.3f}")
 
-# %% Listing 6.13: An abstention threshold from an error budget
+# %% Listing 6.14: An abstention threshold from an error budget
 conf_c, ok_c = P_TC.max(1), P_TC.argmax(1) == yc[half_C]
 conf_t, ok_t = P_T.max(1), P_T.argmax(1) == yt
 def crc(budget, n=len(conf_c)):
@@ -181,7 +195,7 @@ for budget in (0.02, 0.05):
           f"{act.mean():.1%}, wrong and automated "
           f"{np.mean(act & ~ok_t):.1%}")
 
-# %% Listing 6.14: Precision at a fixed recall, and AUROC
+# %% Listing 6.15: Precision at a fixed recall, and AUROC
 from sklearn.metrics import precision_recall_curve, roc_auc_score
 
 truth, score = yt == refund, P_T[:, refund]
@@ -191,7 +205,7 @@ print(f"threshold {thr[i]:.3f}: recall {rec[i]:.2f}, "
       f"precision {prec[i]:.2f}, flagged {np.sum(score >= thr[i])}")
 print(f"AUROC {roc_auc_score(truth, score):.3f}")
 
-# %% Listing 6.15: A scoring head with a conformal interval
+# %% Listing 6.16: A scoring head with a conformal interval
 from datasets import load_dataset
 from sklearn.linear_model import Ridge
 
@@ -208,3 +222,32 @@ inside = np.abs(t[1500:] - reg.predict(E[1500:])) <= width
 print(f"half-width {width:.3f}, coverage {inside.mean():.3f}")
 for name, m in ((">= 0.5", t[1500:] >= 0.5), ("< 0.5", t[1500:] < 0.5)):
     print(f"toxicity {name}: {inside[m].sum()} of {m.sum()} inside")
+
+# %% Listing 6.17: Residuals scaled by a difficulty estimate
+from sklearn.model_selection import cross_val_predict
+
+oof = cross_val_predict(Ridge(alpha=1.0), E[:1000], t[:1000], cv=5)
+sig = Ridge(alpha=1.0).fit(E[:1000], np.abs(t[:1000] - oof))
+spread = lambda E_: np.maximum(sig.predict(E_), 0.02)
+k = np.quantile(res / spread(E[1000:1500]), math.ceil(501 * 0.9) / 500,
+                method="higher")
+half = k * spread(E[1500:])
+inside = np.abs(t[1500:] - reg.predict(E[1500:])) <= half
+toxic = t[1500:] >= 0.5
+print(f"coverage {inside.mean():.3f}, median half-width "
+      f"{np.median(half):.3f}, toxic {np.median(half[toxic]):.3f}")
+print(f"toxicity >= 0.5: {inside[toxic].sum()} of {toxic.sum()} inside")
+
+# %% Listing 6.18: Conformalized quantile regression
+from sklearn.ensemble import HistGradientBoostingRegressor as HGB
+
+lo, hi = (HGB(loss="quantile", quantile=a, random_state=0)
+          .fit(E[:1000], t[:1000]) for a in (0.05, 0.95))
+tc, Ec = t[1000:1500], E[1000:1500]
+s = np.maximum(lo.predict(Ec) - tc, tc - hi.predict(Ec))
+q = np.quantile(s, math.ceil(501 * 0.9) / 500, method="higher")
+L, H = lo.predict(E[1500:]) - q, hi.predict(E[1500:]) + q
+inside = (t[1500:] >= L) & (t[1500:] <= H)
+print(f"q {q:.3f}, coverage {inside.mean():.3f}, median width "
+      f"{np.median(H - L):.3f}, toxic {np.median((H - L)[toxic]):.3f}")
+print(f"toxicity >= 0.5: {inside[toxic].sum()} of {toxic.sum()} inside")
