@@ -1,14 +1,32 @@
-# Listings for Chapter 2, Evaluation first: measuring AI systems with honest uncertainty
+# Chapter 2: Evaluation first: measuring AI systems with honest uncertainty
 
-`ch02_listings.py` holds the chapter's numbered listings as cells that start with `# %% Listing 2.M: title`; `ch02_listings.ipynb` is the same code with the output of the last run saved beside each cell. Run from the repository root:
+Code for this chapter of *Deterministic by Design*. `ch02_listings.ipynb` holds every numbered listing of the chapter with the output of the last run saved beside it; `ch02_listings.py` is the same code as a script. The listings read the Meridian data over HTTPS from this repository, so the notebook runs on its own in Colab or Kaggle.
 
-```
-python run_listings.py ch02/ch02_listings.py ch02/ch02_listings.ipynb
-```
+| Notebook | What it covers | Colab | Kaggle |
+|---|---|---|---|
+| [ch02_listings.ipynb](ch02_listings.ipynb) | All listings of chapter 2, in book order | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/ch02/ch02_listings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
+| [17_grounding_checkers.ipynb](../17_grounding_checkers.ipynb) | Workshop notebook the chapter cites: 17 Is the claim still true? Small checkers that tell a stale rule from a current one | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/17_grounding_checkers.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
 
-The listings read the data over HTTPS from this repository, so they run from any folder.
+## Listings by section
 
-Workshop notebooks this chapter cites (at the repository root): [`17_grounding_checkers`](../17_grounding_checkers.ipynb).
+- *Building a leak-free test set and per-department metrics*: Listings 2.1 to 2.3, 2.5
+- *Quantifying sampling error on small, clustered test sets*: Listings 2.4, 2.6 to 2.7, 2.14
+- *Measuring the error of benchmarks, labelers and judges*: Listings 2.8 to 2.9
+- *Regression-testing model updates against a frozen baseline*: Listings 2.10 to 2.13
+- *Testing two model versions offline and online*: Listings 2.15 to 2.16
+
+## Running the code
+
+**Locally**, from the repository root after the setup in the [main README](../README.md): `python run_listings.py ch02/ch02_listings.py ch02/ch02_listings.ipynb` reruns every listing and saves the outputs, or open the notebook in Jupyter and run all cells.
+
+**In Colab**, click the badge. Colab already has the packages this notebook needs. Colab's library versions are newer than the ones pinned in `requirements.txt` (torch 2.2.2 has no wheel for Colab's Python), so timings and the last digits of some numbers can differ from the saved outputs. We have not run the notebooks on Colab ourselves.
+
+The workshop notebooks import `meridian.py` and read `data/` from the repository, so in Colab start them with `!git clone https://github.com/benman1/deterministic-ai` and `%cd deterministic-ai`, then `!pip install -q z3-solver` if the notebook uses the solver.
+
+**In Kaggle**, click the badge, then choose **File**, **Import Notebook**, **GitHub**, and paste the notebook's GitHub address:
+
+- `https://github.com/benman1/deterministic-ai/blob/main/ch02/ch02_listings.ipynb`
+- `https://github.com/benman1/deterministic-ai/blob/main/17_grounding_checkers.ipynb`
 
 ## Runs
 

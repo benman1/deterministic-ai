@@ -1,16 +1,40 @@
-# Listings for Chapter 7, Controllable and explainable decisions
+# Chapter 7: Controllable and explainable decisions
 
-`ch07_listings.py` holds the chapter's numbered listings as cells that start with `# %% Listing 7.M: title`; `ch07_listings.ipynb` is the same code with the output of the last run saved beside each cell. Run from the repository root:
+Code for this chapter of *Deterministic by Design*. `ch07_listings.ipynb` holds every numbered listing of the chapter with the output of the last run saved beside it; `ch07_listings.py` is the same code as a script. The listings read the Meridian data over HTTPS from this repository, so the notebook runs on its own in Colab or Kaggle.
 
-```
-python run_listings.py ch07/ch07_listings.py ch07/ch07_listings.ipynb
-```
+| Notebook | What it covers | Colab | Kaggle |
+|---|---|---|---|
+| [ch07_listings.ipynb](ch07_listings.ipynb) | All listings of chapter 7, in book order | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/ch07/ch07_listings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
+| [07_policy_check.ipynb](../07_policy_check.ipynb) | Workshop notebook the chapter cites: 07 A policy check after the gate: rules as data, a solver that names the rule | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/07_policy_check.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
 
-The listings read the data over HTTPS from this repository, so they run from any folder.
+## Listings by section
 
-Other files: `ch07_concept_probe.py`, `ch07_token_head.py` (see each file's docstring).
+- *Separating calibrated scores from business actions*: Listings 7.1 to 7.10
+- *Finding the words and training messages behind a decision*: Listings 7.11 to 7.15
+- *Checking explanations against the model and testing minimal edits*: Listings 7.16 to 7.19
+- *Writing the policy as code and extracting the fields it checks*: Listings 7.20 to 7.27
+- *Logging decisions for replay and safe retries*: Listings 7.28 to 7.30
 
-Workshop notebooks this chapter cites (at the repository root): [`07_policy_check`](../07_policy_check.ipynb).
+Other files in this folder: [`ch07_concept_probe.py`](ch07_concept_probe.py), [`ch07_token_head.py`](ch07_token_head.py) (run from the repository root; each file's docstring gives the command).
+
+## Running the code
+
+**Locally**, from the repository root after the setup in the [main README](../README.md): `python run_listings.py ch07/ch07_listings.py ch07/ch07_listings.ipynb` reruns every listing and saves the outputs, or open the notebook in Jupyter and run all cells.
+
+**In Colab**, click the badge. Add a first cell with `!pip install -q z3-solver captum shap gliner geonamescache "langextract[openai]"`, since Colab does not ship these packages. Colab's library versions are newer than the ones pinned in `requirements.txt` (torch 2.2.2 has no wheel for Colab's Python), so timings and the last digits of some numbers can differ from the saved outputs. We have not run the notebooks on Colab ourselves.
+
+The workshop notebooks import `meridian.py` and read `data/` from the repository, so in Colab start them with `!git clone https://github.com/benman1/deterministic-ai` and `%cd deterministic-ai`, then `!pip install -q z3-solver` if the notebook uses the solver.
+
+**In Kaggle**, click the badge, then choose **File**, **Import Notebook**, **GitHub**, and paste the notebook's GitHub address:
+
+- `https://github.com/benman1/deterministic-ai/blob/main/ch07/ch07_listings.ipynb`
+- `https://github.com/benman1/deterministic-ai/blob/main/07_policy_check.ipynb`
+
+## Notes
+
+Listing 7.25 and the companion cell before it call a language model through an OpenAI-compatible server at `http://127.0.0.1:8091/v1` (llama.cpp serving Qwen3-4B Q4_K_M with `--reasoning-budget 0`). Colab and Kaggle have no such server: on those platforms either point `base_url` at an OpenAI-compatible server you run, or skip that companion cell and Listings 7.25 and 7.26 (7.26 uses the LLM tier's output); the linking cells and Listings 7.27 to 7.30 run without them.
+
+`ch07_concept_probe.py` needs a transformers release that includes `EmbeddingGemma2TextModel` (5.27 was used), so run it in its own environment.
 
 ## Runs
 

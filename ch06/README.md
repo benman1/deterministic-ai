@@ -1,14 +1,34 @@
-# Listings for Chapter 6, Calibration, conformal prediction and knowing when not to answer
+# Chapter 6: Calibration, conformal prediction and knowing when not to answer
 
-`ch06_listings.py` holds the chapter's numbered listings as cells that start with `# %% Listing 6.M: title`; `ch06_listings.ipynb` is the same code with the output of the last run saved beside each cell. Run from the repository root:
+Code for this chapter of *Deterministic by Design*. `ch06_listings.ipynb` holds every numbered listing of the chapter with the output of the last run saved beside it; `ch06_listings.py` is the same code as a script. The listings read the Meridian data over HTTPS from this repository, so the notebook runs on its own in Colab or Kaggle.
 
-```
-python run_listings.py ch06/ch06_listings.py ch06/ch06_listings.ipynb
-```
+| Notebook | What it covers | Colab | Kaggle |
+|---|---|---|---|
+| [ch06_listings.ipynb](ch06_listings.ipynb) | All listings of chapter 6, in book order | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/ch06/ch06_listings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
+| [14_perplexity_gate.ipynb](../14_perplexity_gate.ipynb) | Workshop notebook the chapter cites: 14 Perplexity as a gate: what a small language model's surprise can and cannot flag | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/14_perplexity_gate.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
+| [15_similarity_vs_relevance.ipynb](../15_similarity_vs_relevance.ipynb) | Workshop notebook the chapter cites: 15 Similar is not relevant: what a sentence transformer ranks and what a cross-encoder decides | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/15_similarity_vs_relevance.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
 
-The listings read the data over HTTPS from this repository, so they run from any folder.
+## Listings by section
 
-Workshop notebooks this chapter cites (at the repository root): [`14_perplexity_gate`](../14_perplexity_gate.ipynb), [`15_similarity_vs_relevance`](../15_similarity_vs_relevance.ipynb).
+- *Measuring the gap between confidence and accuracy*: Listings 6.1 to 6.5
+- *Rescaling scores with temperature and isotonic regression*: Listings 6.6 to 6.9
+- *Building a conformal gate and testing where coverage fails*: Listings 6.10 to 6.13
+- *Setting an abstention threshold from an error budget*: Listings 6.14 to 6.15
+- *Putting conformal intervals on predicted scores*: Listings 6.16 to 6.18
+
+## Running the code
+
+**Locally**, from the repository root after the setup in the [main README](../README.md): `python run_listings.py ch06/ch06_listings.py ch06/ch06_listings.ipynb` reruns every listing and saves the outputs, or open the notebook in Jupyter and run all cells.
+
+**In Colab**, click the badge. Colab already has the packages this notebook needs. Colab's library versions are newer than the ones pinned in `requirements.txt` (torch 2.2.2 has no wheel for Colab's Python), so timings and the last digits of some numbers can differ from the saved outputs. We have not run the notebooks on Colab ourselves.
+
+The workshop notebooks import `meridian.py` and read `data/` from the repository, so in Colab start them with `!git clone https://github.com/benman1/deterministic-ai` and `%cd deterministic-ai`, then `!pip install -q z3-solver` if the notebook uses the solver.
+
+**In Kaggle**, click the badge, then choose **File**, **Import Notebook**, **GitHub**, and paste the notebook's GitHub address:
+
+- `https://github.com/benman1/deterministic-ai/blob/main/ch06/ch06_listings.ipynb`
+- `https://github.com/benman1/deterministic-ai/blob/main/14_perplexity_gate.ipynb`
+- `https://github.com/benman1/deterministic-ai/blob/main/15_similarity_vs_relevance.ipynb`
 
 ## Runs
 

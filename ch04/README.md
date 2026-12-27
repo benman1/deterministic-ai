@@ -1,12 +1,28 @@
-# Listings for Chapter 4, Fine-tuning encoders with classification and scoring heads
+# Chapter 4: Fine-tuning encoders with classification and scoring heads
 
-`ch04_listings.py` holds the chapter's numbered listings as cells that start with `# %% Listing 4.M: title`; `ch04_listings.ipynb` is the same code with the output of the last run saved beside each cell. Run from the repository root:
+Code for this chapter of *Deterministic by Design*. `ch04_listings.ipynb` holds every numbered listing of the chapter with the output of the last run saved beside it; `ch04_listings.py` is the same code as a script. The listings read the Meridian data over HTTPS from this repository, so the notebook runs on its own in Colab or Kaggle.
 
-```
-python run_listings.py ch04/ch04_listings.py ch04/ch04_listings.ipynb
-```
+| Notebook | What it covers | Colab | Kaggle |
+|---|---|---|---|
+| [ch04_listings.ipynb](ch04_listings.ipynb) | All listings of chapter 4, in book order | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/ch04/ch04_listings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
 
-The listings read the data over HTTPS from this repository, so they run from any folder.
+## Listings by section
+
+- *Attaching classification, multi-label and scoring heads to encoders*: Listings 4.1 to 4.3, 4.9
+- *Fine-tuning reproducibly on a laptop CPU*: Listings 4.4 to 4.8
+- *Reporting run-to-run variance across random seeds*: Listings 4.10 to 4.12
+- *Handling class imbalance, long documents and data leakage*: Listings 4.13 to 4.18
+- *Gating a release on acceptance tests*: Listings 4.19 to 4.25
+
+## Running the code
+
+**Locally**, from the repository root after the setup in the [main README](../README.md): `python run_listings.py ch04/ch04_listings.py ch04/ch04_listings.ipynb` reruns every listing and saves the outputs, or open the notebook in Jupyter and run all cells.
+
+**In Colab**, click the badge. Add a first cell with `!pip install -q peft`, since Colab does not ship these packages. Colab's library versions are newer than the ones pinned in `requirements.txt` (torch 2.2.2 has no wheel for Colab's Python), so timings and the last digits of some numbers can differ from the saved outputs. We have not run the notebooks on Colab ourselves.
+
+**In Kaggle**, click the badge, then choose **File**, **Import Notebook**, **GitHub**, and paste the notebook's GitHub address:
+
+- `https://github.com/benman1/deterministic-ai/blob/main/ch04/ch04_listings.ipynb`
 
 ## Runs
 

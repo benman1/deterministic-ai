@@ -1,14 +1,32 @@
-# Listings for Chapter 5, Zero-shot routing, selection and contrastive adaptation
+# Chapter 5: Zero-shot routing, selection and contrastive adaptation
 
-`ch05_listings.py` holds the chapter's numbered listings as cells that start with `# %% Listing 5.M: title`; `ch05_listings.ipynb` is the same code with the output of the last run saved beside each cell. Run from the repository root:
+Code for this chapter of *Deterministic by Design*. `ch05_listings.ipynb` holds every numbered listing of the chapter with the output of the last run saved beside it; `ch05_listings.py` is the same code as a script. The listings read the Meridian data over HTTPS from this repository, so the notebook runs on its own in Colab or Kaggle.
 
-```
-python run_listings.py ch05/ch05_listings.py ch05/ch05_listings.ipynb
-```
+| Notebook | What it covers | Colab | Kaggle |
+|---|---|---|---|
+| [ch05_listings.ipynb](ch05_listings.ipynb) | All listings of chapter 5, in book order | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/ch05/ch05_listings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
+| [15_similarity_vs_relevance.ipynb](../15_similarity_vs_relevance.ipynb) | Workshop notebook the chapter cites: 15 Similar is not relevant: what a sentence transformer ranks and what a cross-encoder decides | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/15_similarity_vs_relevance.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
 
-The listings read the data over HTTPS from this repository, so they run from any folder.
+## Listings by section
 
-Workshop notebooks this chapter cites (at the repository root): [`15_similarity_vs_relevance`](../15_similarity_vs_relevance.ipynb).
+- *Building zero-shot routers from route names and descriptions*: Listings 5.1 to 5.5
+- *Catching lost negations with a cross-encoder*: Listings 5.6 to 5.8
+- *Selecting from a closed list with a reject threshold*: Listings 5.9
+- *Beating the class average with eight labels per route*: Listings 5.10 to 5.14
+- *Deciding when zero-shot is enough*: Listings 5.15 to 5.16
+
+## Running the code
+
+**Locally**, from the repository root after the setup in the [main README](../README.md): `python run_listings.py ch05/ch05_listings.py ch05/ch05_listings.ipynb` reruns every listing and saves the outputs, or open the notebook in Jupyter and run all cells.
+
+**In Colab**, click the badge. Add a first cell with `!pip install -q setfit`, since Colab does not ship these packages. Colab's library versions are newer than the ones pinned in `requirements.txt` (torch 2.2.2 has no wheel for Colab's Python), so timings and the last digits of some numbers can differ from the saved outputs. We have not run the notebooks on Colab ourselves.
+
+The workshop notebooks import `meridian.py` and read `data/` from the repository, so in Colab start them with `!git clone https://github.com/benman1/deterministic-ai` and `%cd deterministic-ai`, then `!pip install -q z3-solver` if the notebook uses the solver.
+
+**In Kaggle**, click the badge, then choose **File**, **Import Notebook**, **GitHub**, and paste the notebook's GitHub address:
+
+- `https://github.com/benman1/deterministic-ai/blob/main/ch05/ch05_listings.ipynb`
+- `https://github.com/benman1/deterministic-ai/blob/main/15_similarity_vs_relevance.ipynb`
 
 ## Runs
 
