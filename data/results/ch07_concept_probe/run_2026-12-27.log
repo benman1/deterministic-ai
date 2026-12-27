@@ -1,0 +1,12 @@
+Loading weights:   0%|          | 0/413 [00:00<?, ?it/s]Loading weights: 100%|██████████| 413/413 [00:00<00:00, 7171.53it/s]
+1200 messages in 409 s (341 ms each), 62311 concepts, 9.5 active per message
+calibration right of 200 by C: {0.1: 157, 1: 153, 10: 153} | chosen C: 0.1
+test: 151 of 200
+baggage_claim | Suitcases and travel baggage; Missing persons and disappearances; The word “claim” and its uses; The word “case” and its variants
+cancellation_request | Cancel/cancellation vocabulary; Airline ticket changes, cancellations, and related fees; Cost and price estimates or questions; Refund, return, and money-back guarantee policies
+out_of_scope | Employment and work; Promotional announcements and calls to action; Email and email-related content; First-person feelings and subjective self-assessments
+payment_dispute | Words and concepts meaning “double” or “twofold”; Money and monetary matters; The word “charge” and its inflections; Negative consumer reviews and complaints
+rebooking_request | Change and its word forms/translations; The word “change” and its inflected forms; The word “room”; Booking and reservation terminology
+refund_claim | Refunds and refund processing; Refund, return, and money-back guarantee policies; Flight delays and cancellations, especially passenger compensation and rights; Negative consumer reviews and complaints
+service_complaint | Negative consumer reviews and complaints; Enthusiastic positive reviews and recommendations; The word “agent” or “agents”; The letter sequence “mer” (case-insensitive)
+visa_entry_question | Travel and traveling; Passport and passport-related mentions; Aviation-related topics; Travel visa and entry requirements

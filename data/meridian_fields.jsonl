@@ -1,0 +1,400 @@
+{"id": "bag-s03-3", "split": "train", "spans": [["CITY", "Denver"], ["BOOKING_REF", "MER-61204"]]}
+{"id": "vis-s13-3", "split": "train", "spans": [["BOOKING_REF", "MER-53081"]]}
+{"id": "pay-s11-3", "split": "train", "spans": [["AMOUNT", "4,800 dirhams"], ["AMOUNT", "4,080"], ["BOOKING_REF", "MER-83014"]]}
+{"id": "can-s01-3", "split": "train", "spans": [["CITY", "Lisbon"], ["BOOKING_REF", "MER-48213"]]}
+{"id": "out-s13-3", "split": "train", "spans": [["AMOUNT", "five thousand"], ["DATE", "today"]]}
+{"id": "reb-s02-1", "split": "train", "spans": [["CITY", "kyoto"], ["DATE", "the 12th"], ["DATE", "the 14th"], ["BOOKING_REF", "MER-22984"]]}
+{"id": "can-s14-5", "split": "train", "spans": [["CITY", "Paris"], ["CITY", "Amsterdam"], ["BOOKING_REF", "MER-30947"]]}
+{"id": "pay-s23-5", "split": "train", "spans": [["BOOKING_REF", "MER-68031"], ["AMOUNT", "950 soles"], ["AMOUNT", "1150"]]}
+{"id": "can-s20-4", "split": "train", "spans": [["CITY", "Dublin"], ["BOOKING_REF", "MER-45127"]]}
+{"id": "ser-s18-4", "split": "train", "spans": [["BOOKING_REF", "MER-14697"], ["CITY", "Naples"]]}
+{"id": "vis-s15-1", "split": "train", "spans": [["CITY", "lisbon"], ["CITY", "buenos aires"], ["BOOKING_REF", "MER-26591"], ["CITY", "lisbon"]]}
+{"id": "ref-s01-4", "split": "train", "spans": [["CITY", "Lisbon"], ["BOOKING_REF", "MER-48213"]]}
+{"id": "vis-s23-3", "split": "train", "spans": [["BOOKING_REF", "MER-61204"]]}
+{"id": "ser-s10-2", "split": "train", "spans": [["BOOKING_REF", "MER-10584"], ["CITY", "Oslo"], ["CITY", "Madeira"]]}
+{"id": "reb-s25-5", "split": "train", "spans": [["CITY", "Prague"], ["BOOKING_REF", "MER-16390"]]}
+{"id": "pay-s13-1", "split": "train", "spans": [["CITY", "seoul"], ["BOOKING_REF", "MER-59372"], ["AMOUNT", "310000 won"]]}
+{"id": "pay-s06-1", "split": "train", "spans": [["CITY", "reykjavik"], ["AMOUNT", "318 euro"], ["BOOKING_REF", "MER-17349"]]}
+{"id": "pay-s14-3", "split": "train", "spans": [["AMOUNT", "8,900 crowns"], ["BOOKING_REF", "MER-61504"]]}
+{"id": "vis-s21-3", "split": "train", "spans": [["BOOKING_REF", "MER-36618"]]}
+{"id": "pay-s30-5", "split": "train", "spans": [["CITY", "Oslo"], ["BOOKING_REF", "MER-12863"], ["AMOUNT", "1240 krone"]]}
+{"id": "ser-s08-4", "split": "train", "spans": [["BOOKING_REF", "MER-88314"]]}
+{"id": "out-s29-3", "split": "train", "spans": []}
+{"id": "can-s07-4", "split": "train", "spans": [["CITY", "Edinburgh"], ["CITY", "London"], ["BOOKING_REF", "MER-15390"]]}
+{"id": "ser-s24-5", "split": "train", "spans": [["CITY", "Dublin"], ["CITY", "Bordeaux"], ["BOOKING_REF", "MER-42871"]]}
+{"id": "ref-s23-4", "split": "train", "spans": [["BOOKING_REF", "MER-38621"], ["CITY", "Vancouver"]]}
+{"id": "vis-s30-2", "split": "train", "spans": [["CITY", "Doha"], ["BOOKING_REF", "MER-72641"]]}
+{"id": "pay-s13-2", "split": "train", "spans": [["CITY", "Seoul"], ["BOOKING_REF", "MER-59372"], ["AMOUNT", "310,000 won"]]}
+{"id": "ref-s10-1", "split": "train", "spans": [["CITY", "cusco"], ["BOOKING_REF", "MER-61375"]]}
+{"id": "can-s12-2", "split": "train", "spans": [["CITY", "Nairobi"], ["CITY", "Mombasa"], ["BOOKING_REF", "MER-71590"]]}
+{"id": "pay-s30-2", "split": "train", "spans": [["CITY", "Oslo"], ["BOOKING_REF", "MER-12863"], ["AMOUNT", "1,240 kroner"]]}
+{"id": "bag-s03-5", "split": "train", "spans": [["CITY", "Denver"], ["BOOKING_REF", "MER-61204"]]}
+{"id": "out-s04-1", "split": "train", "spans": [["CITY", "Faroe Islands"]]}
+{"id": "pay-s20-1", "split": "train", "spans": [["DATE", "today"], ["AMOUNT", "6,200 pesos"], ["CITY", "mexico city"], ["BOOKING_REF", "MER-82760"]]}
+{"id": "vis-s27-3", "split": "train", "spans": [["CITY", "Bali"], ["BOOKING_REF", "MER-63817"]]}
+{"id": "bag-s15-2", "split": "train", "spans": [["CITY", "Nashville"], ["BOOKING_REF", "MER-45170"]]}
+{"id": "vis-s02-1", "split": "train", "spans": [["DATE", "may"], ["BOOKING_REF", "MER-20457"]]}
+{"id": "ser-s24-4", "split": "train", "spans": [["CITY", "Dublin"], ["BOOKING_REF", "MER-42871"]]}
+{"id": "reb-s13-2", "split": "train", "spans": [["CITY", "Edinburgh"], ["DATE", "Wednesday"], ["DATE", "Thursday"], ["BOOKING_REF", "MER-53867"]]}
+{"id": "can-s21-1", "split": "train", "spans": [["CITY", "seoul"], ["BOOKING_REF", "MER-88230"]]}
+{"id": "vis-s03-3", "split": "train", "spans": [["CITY", "Istanbul"], ["BOOKING_REF", "MER-77130"]]}
+{"id": "pay-s15-3", "split": "train", "spans": [["AMOUNT", "12,500 rand"], ["BOOKING_REF", "MER-74239"], ["CITY", "Cape Town"]]}
+{"id": "ref-s15-4", "split": "train", "spans": [["BOOKING_REF", "MER-35862"], ["CITY", "Naples"], ["AMOUNT", "60 eur"]]}
+{"id": "out-s04-3", "split": "train", "spans": []}
+{"id": "can-s30-5", "split": "train", "spans": [["CITY", "Amsterdam"], ["BOOKING_REF", "MER-56729"]]}
+{"id": "bag-s28-3", "split": "train", "spans": [["CITY", "Cape Town"], ["BOOKING_REF", "MER-95310"]]}
+{"id": "vis-s22-1", "split": "train", "spans": [["BOOKING_REF", "MER-52790"]]}
+{"id": "ref-s11-1", "split": "train", "spans": [["CITY", "seville"], ["BOOKING_REF", "MER-83214"]]}
+{"id": "out-s09-1", "split": "train", "spans": [["CITY", "Lisbon"]]}
+{"id": "pay-s01-2", "split": "train", "spans": [["BOOKING_REF", "MER-48213"], ["CITY", "Lisbon"], ["AMOUNT", "412 euros"]]}
+{"id": "can-s23-1", "split": "train", "spans": [["BOOKING_REF", "MER-27791"]]}
+{"id": "ref-s28-2", "split": "train", "spans": [["CITY", "Troms\u00f8"], ["BOOKING_REF", "MER-63918"]]}
+{"id": "vis-s24-4", "split": "train", "spans": [["DATE", "January"], ["BOOKING_REF", "MER-70583"]]}
+{"id": "ser-s04-4", "split": "train", "spans": [["BOOKING_REF", "MER-17735"]]}
+{"id": "bag-s27-4", "split": "train", "spans": [["CITY", "Istanbul"], ["BOOKING_REF", "MER-13875"]]}
+{"id": "vis-s17-1", "split": "train", "spans": [["BOOKING_REF", "MER-47702"]]}
+{"id": "ser-s01-3", "split": "train", "spans": [["BOOKING_REF", "MER-48213"]]}
+{"id": "can-s04-5", "split": "train", "spans": [["CITY", "Reykjavik"], ["BOOKING_REF", "MER-61740"]]}
+{"id": "bag-s20-5", "split": "train", "spans": [["CITY", "Johannesburg"], ["BOOKING_REF", "MER-62831"]]}
+{"id": "ref-s17-1", "split": "train", "spans": [["CITY", "porto"], ["BOOKING_REF", "MER-18270"]]}
+{"id": "ser-s21-2", "split": "train", "spans": [["CITY", "Cape Town"], ["BOOKING_REF", "MER-51094"]]}
+{"id": "out-s21-2", "split": "train", "spans": [["DATE", "Friday"]]}
+{"id": "ref-s28-5", "split": "train", "spans": [["CITY", "Tromso"], ["BOOKING_REF", "MER-63918"]]}
+{"id": "ser-s11-4", "split": "train", "spans": [["CITY", "Vienna"], ["BOOKING_REF", "MER-26619"]]}
+{"id": "ref-s25-3", "split": "train", "spans": [["CITY", "Mumbai"], ["BOOKING_REF", "MER-80537"]]}
+{"id": "can-s25-3", "split": "train", "spans": [["BOOKING_REF", "MER-61905"], ["CITY", "Denver"], ["CITY", "Chicago"]]}
+{"id": "bag-s26-2", "split": "train", "spans": [["CITY", "Lima"], ["BOOKING_REF", "MER-82047"]]}
+{"id": "vis-s07-5", "split": "train", "spans": [["BOOKING_REF", "MER-14879"]]}
+{"id": "bag-s23-5", "split": "train", "spans": [["CITY", "Vienna"], ["BOOKING_REF", "MER-20753"]]}
+{"id": "ref-s14-1", "split": "train", "spans": [["CITY", "hanoi"], ["BOOKING_REF", "MER-44091"]]}
+{"id": "vis-s10-3", "split": "train", "spans": [["BOOKING_REF", "MER-27615"]]}
+{"id": "pay-s13-5", "split": "train", "spans": [["CITY", "Seoul"], ["BOOKING_REF", "MER-59372"], ["AMOUNT", "310000 won"]]}
+{"id": "out-s06-3", "split": "train", "spans": [["AMOUNT", "299"], ["DATE", "today"]]}
+{"id": "ser-s26-3", "split": "train", "spans": [["BOOKING_REF", "MER-37502"], ["CITY", "Rome"]]}
+{"id": "ref-s26-2", "split": "train", "spans": [["CITY", "Athens"], ["BOOKING_REF", "MER-15392"]]}
+{"id": "ref-s28-1", "split": "train", "spans": [["CITY", "tromso"], ["BOOKING_REF", "MER-63918"]]}
+{"id": "ser-s22-1", "split": "train", "spans": [["CITY", "athens"], ["BOOKING_REF", "MER-68825"]]}
+{"id": "ref-s25-2", "split": "train", "spans": [["CITY", "Mumbai"], ["BOOKING_REF", "MER-80537"]]}
+{"id": "reb-s28-4", "split": "train", "spans": [["BOOKING_REF", "MER-45872"]]}
+{"id": "vis-s09-4", "split": "train", "spans": [["CITY", "Accra"], ["CITY", "Lima"], ["CITY", "New York"], ["BOOKING_REF", "MER-90374"]]}
+{"id": "bag-s06-2", "split": "train", "spans": [["CITY", "Copenhagen"], ["BOOKING_REF", "MER-40815"]]}
+{"id": "out-s18-4", "split": "train", "spans": []}
+{"id": "bag-s13-2", "split": "train", "spans": [["CITY", "Vancouver"], ["BOOKING_REF", "MER-70512"]]}
+{"id": "ser-s27-1", "split": "train", "spans": [["CITY", "seoul"], ["BOOKING_REF", "MER-65124"]]}
+{"id": "ref-s04-5", "split": "train", "spans": [["CITY", "Marrakech"], ["BOOKING_REF", "MER-31508"]]}
+{"id": "ser-s06-4", "split": "train", "spans": [["CITY", "Sicily"], ["BOOKING_REF", "MER-55102"]]}
+{"id": "reb-s25-2", "split": "train", "spans": [["CITY", "Prague"], ["BOOKING_REF", "MER-82531"]]}
+{"id": "ser-s21-3", "split": "train", "spans": [["BOOKING_REF", "MER-51094"], ["CITY", "Cape Town"]]}
+{"id": "ref-s11-3", "split": "train", "spans": [["CITY", "Seville"], ["BOOKING_REF", "MER-83214"]]}
+{"id": "bag-s07-5", "split": "train", "spans": [["CITY", "Chicago"], ["BOOKING_REF", "MER-52290"]]}
+{"id": "ref-s25-4", "split": "train", "spans": [["CITY", "Mumbai"], ["BOOKING_REF", "MER-80537"]]}
+{"id": "out-s10-3", "split": "train", "spans": []}
+{"id": "ser-s14-1", "split": "train", "spans": [["CITY", "edinburgh"], ["BOOKING_REF", "MER-70552"]]}
+{"id": "ref-s26-4", "split": "train", "spans": [["BOOKING_REF", "MER-15392"], ["CITY", "Athens"]]}
+{"id": "reb-s15-4", "split": "train", "spans": [["BOOKING_REF", "MER-23517"], ["CITY", "Auckland"]]}
+{"id": "bag-s22-4", "split": "train", "spans": [["CITY", "Athens"], ["BOOKING_REF", "MER-71365"]]}
+{"id": "reb-s18-2", "split": "train", "spans": [["CITY", "Hanoi"], ["BOOKING_REF", "MER-18259"]]}
+{"id": "out-s01-5", "split": "train", "spans": []}
+{"id": "ser-s27-4", "split": "train", "spans": [["BOOKING_REF", "MER-65124"], ["CITY", "Seoul"]]}
+{"id": "out-s15-4", "split": "train", "spans": []}
+{"id": "reb-s24-2", "split": "train", "spans": [["CITY", "Barcelona"], ["BOOKING_REF", "MER-29514"]]}
+{"id": "out-s15-5", "split": "train", "spans": []}
+{"id": "bag-s07-3", "split": "train", "spans": [["CITY", "Chicago"], ["BOOKING_REF", "MER-52290"], ["DATE", "today"]]}
+{"id": "reb-s09-4", "split": "train", "spans": [["BOOKING_REF", "MER-82046"], ["CITY", "Oslo"]]}
+{"id": "bag-s06-4", "split": "train", "spans": [["CITY", "Copenhagen"], ["BOOKING_REF", "MER-40815"]]}
+{"id": "ser-s06-1", "split": "train", "spans": [["CITY", "sicily"], ["BOOKING_REF", "MER-55102"]]}
+{"id": "can-s25-1", "split": "train", "spans": [["CITY", "denver"], ["CITY", "chicago"], ["BOOKING_REF", "MER-61905"]]}
+{"id": "vis-s27-5", "split": "train", "spans": [["BOOKING_REF", "MER-63817"], ["CITY", "Bali"]]}
+{"id": "out-s09-4", "split": "train", "spans": []}
+{"id": "pay-s25-2", "split": "train", "spans": [["AMOUNT", "620 Singapore dollars"], ["BOOKING_REF", "MER-44902"], ["DATE", "Today"], ["AMOUNT", "690 dollars"]]}
+{"id": "out-s11-1", "split": "train", "spans": []}
+{"id": "ref-s14-5", "split": "train", "spans": [["CITY", "Hanoi"], ["BOOKING_REF", "MER-44091"]]}
+{"id": "pay-s07-5", "split": "train", "spans": [["CITY", "Bali"], ["BOOKING_REF", "MER-90426"], ["DATE", "March"], ["AMOUNT", "210 dollar"]]}
+{"id": "reb-s17-2", "split": "train", "spans": [["CITY", "Florence"], ["BOOKING_REF", "MER-74092"]]}
+{"id": "can-s14-1", "split": "train", "spans": [["CITY", "paris"], ["CITY", "amsterdam"], ["BOOKING_REF", "MER-30947"]]}
+{"id": "out-s06-4", "split": "train", "spans": []}
+{"id": "ref-s27-5", "split": "train", "spans": [["CITY", "Krakow"], ["BOOKING_REF", "MER-27086"]]}
+{"id": "can-s25-2", "split": "train", "spans": [["CITY", "Denver"], ["CITY", "Chicago"], ["BOOKING_REF", "MER-61905"]]}
+{"id": "ref-s20-5", "split": "train", "spans": [["CITY", "Bangkok"], ["BOOKING_REF", "MER-66813"]]}
+{"id": "reb-s13-3", "split": "train", "spans": [["CITY", "Edinburgh"], ["DATE", "Wednesday"], ["DATE", "Thursday"], ["BOOKING_REF", "MER-14206"], ["DATE", "Thursday"], ["CITY", "Edinburgh"]]}
+{"id": "can-s23-5", "split": "train", "spans": [["BOOKING_REF", "MER-27791"]]}
+{"id": "ref-s11-2", "split": "train", "spans": [["CITY", "Seville"], ["BOOKING_REF", "MER-83214"]]}
+{"id": "bag-s01-4", "split": "train", "spans": [["CITY", "Lisbon"], ["BOOKING_REF", "MER-48213"]]}
+{"id": "ref-s01-2", "split": "train", "spans": [["CITY", "Lisbon"], ["BOOKING_REF", "MER-48213"], ["DATE", "yesterday"]]}
+{"id": "pay-s08-1", "split": "train", "spans": [["CITY", "barca"], ["BOOKING_REF", "MER-55148"], ["AMOUNT", "41 pounds"]]}
+{"id": "ref-s14-3", "split": "train", "spans": [["BOOKING_REF", "MER-44091"]]}
+{"id": "reb-s21-4", "split": "train", "spans": [["BOOKING_REF", "MER-44870"], ["CITY", "Santorini"], ["DATE", "Fri"], ["DATE", "Sat"]]}
+{"id": "bag-s19-4", "split": "train", "spans": [["CITY", "Frankfurt"], ["BOOKING_REF", "MER-57108"]]}
+{"id": "can-s03-1", "split": "train", "spans": [["CITY", "cancun"], ["BOOKING_REF", "MER-35519"]]}
+{"id": "vis-s03-1", "split": "train", "spans": [["CITY", "istanbul"], ["CITY", "mexico city"], ["BOOKING_REF", "MER-77130"], ["DATE", "tomorrow"]]}
+{"id": "vis-s07-4", "split": "train", "spans": [["BOOKING_REF", "MER-14879"]]}
+{"id": "bag-s21-4", "split": "train", "spans": [["CITY", "Calgary"], ["BOOKING_REF", "MER-44519"]]}
+{"id": "ser-s15-2", "split": "train", "spans": [["BOOKING_REF", "MER-83019"]]}
+{"id": "vis-s23-5", "split": "train", "spans": [["BOOKING_REF", "MER-61204"]]}
+{"id": "reb-s05-3", "split": "train", "spans": [["BOOKING_REF", "MER-90715"], ["CITY", "Denver"]]}
+{"id": "reb-s02-3", "split": "train", "spans": [["CITY", "Kyoto"], ["BOOKING_REF", "MER-55120"], ["DATE", "the 14th"], ["DATE", "the 12th"], ["DATE", "The 12th"]]}
+{"id": "reb-s11-2", "split": "train", "spans": [["CITY", "Seville"], ["BOOKING_REF", "MER-39102"]]}
+{"id": "out-s12-2", "split": "train", "spans": []}
+{"id": "ser-s21-4", "split": "train", "spans": [["BOOKING_REF", "MER-51094"], ["CITY", "Cape Town"]]}
+{"id": "reb-s11-4", "split": "train", "spans": [["BOOKING_REF", "MER-61378"], ["CITY", "Seville"]]}
+{"id": "pay-s18-5", "split": "train", "spans": [["BOOKING_REF", "MER-45571"], ["CITY", "Paris"], ["AMOUNT", "180 euro"]]}
+{"id": "vis-s09-3", "split": "train", "spans": [["CITY", "New York"], ["BOOKING_REF", "MER-90374"]]}
+{"id": "bag-s13-4", "split": "train", "spans": [["CITY", "Vancouver"], ["BOOKING_REF", "MER-70512"]]}
+{"id": "vis-s05-2", "split": "train", "spans": [["BOOKING_REF", "MER-30462"]]}
+{"id": "ref-s26-1", "split": "train", "spans": [["CITY", "athens"], ["BOOKING_REF", "MER-15392"], ["AMOUNT", "25 eur"]]}
+{"id": "reb-s24-4", "split": "train", "spans": [["BOOKING_REF", "MER-52637"], ["CITY", "Barcelona"]]}
+{"id": "pay-s16-3", "split": "train", "spans": [["AMOUNT", "2,140 dollars"], ["AMOUNT", "2,910"], ["BOOKING_REF", "MER-28816"]]}
+{"id": "can-s29-1", "split": "train", "spans": [["CITY", "barcelona"], ["BOOKING_REF", "MER-40185"]]}
+{"id": "can-s05-4", "split": "train", "spans": [["CITY", "Marrakech"], ["BOOKING_REF", "MER-77002"]]}
+{"id": "ser-s15-1", "split": "train", "spans": [["BOOKING_REF", "MER-83019"]]}
+{"id": "ref-s27-2", "split": "train", "spans": [["CITY", "Krakow"], ["BOOKING_REF", "MER-27086"]]}
+{"id": "can-s30-1", "split": "train", "spans": [["CITY", "amsterdam"], ["BOOKING_REF", "MER-56729"]]}
+{"id": "ser-s06-5", "split": "train", "spans": [["CITY", "Sicily"], ["BOOKING_REF", "MER-55102"]]}
+{"id": "reb-s30-2", "split": "train", "spans": [["CITY", "Bali"], ["BOOKING_REF", "MER-17650"]]}
+{"id": "vis-s18-1", "split": "train", "spans": [["CITY", "dubai"], ["BOOKING_REF", "MER-18264"]]}
+{"id": "pay-s23-4", "split": "train", "spans": [["BOOKING_REF", "MER-68031"], ["AMOUNT", "950 PEN"], ["AMOUNT", "1150 PEN"]]}
+{"id": "pay-s04-1", "split": "train", "spans": [["CITY", "rome"], ["BOOKING_REF", "MER-31760"], ["AMOUNT", "250 eur"], ["DATE", "today"]]}
+{"id": "pay-s10-1", "split": "train", "spans": [["CITY", "edinburgh"], ["BOOKING_REF", "MER-26590"], ["AMOUNT", "96 quid"]]}
+{"id": "ser-s18-3", "split": "train", "spans": [["BOOKING_REF", "MER-14697"], ["CITY", "Naples"]]}
+{"id": "can-s29-5", "split": "train", "spans": [["CITY", "Barcelona"], ["BOOKING_REF", "MER-40185"]]}
+{"id": "bag-s07-1", "split": "train", "spans": [["CITY", "Chicago"], ["BOOKING_REF", "MER-52290"]]}
+{"id": "bag-s20-2", "split": "train", "spans": [["CITY", "Johannesburg"], ["BOOKING_REF", "MER-62831"]]}
+{"id": "vis-s23-4", "split": "train", "spans": [["BOOKING_REF", "MER-61204"]]}
+{"id": "pay-s11-1", "split": "train", "spans": [["CITY", "marrakech"], ["BOOKING_REF", "MER-83014"], ["AMOUNT", "4,800 dirham"], ["AMOUNT", "4,080"]]}
+{"id": "reb-s28-3", "split": "train", "spans": [["BOOKING_REF", "MER-37281"]]}
+{"id": "reb-s11-5", "split": "train", "spans": [["CITY", "Seville"], ["BOOKING_REF", "MER-93105"], ["DATE", "Friday"]]}
+{"id": "vis-s23-1", "split": "train", "spans": [["BOOKING_REF", "MER-61204"]]}
+{"id": "ser-s11-2", "split": "train", "spans": [["CITY", "Vienna"], ["BOOKING_REF", "MER-26619"]]}
+{"id": "pay-s14-4", "split": "train", "spans": [["BOOKING_REF", "MER-61504"], ["CITY", "Prague"], ["AMOUNT", "8900 CZK"]]}
+{"id": "out-s13-4", "split": "train", "spans": [["DATE", "May"]]}
+{"id": "reb-s11-1", "split": "train", "spans": [["CITY", "seville"], ["BOOKING_REF", "MER-47581"], ["DATE", "friday"]]}
+{"id": "vis-s29-4", "split": "train", "spans": [["BOOKING_REF", "MER-38261"]]}
+{"id": "vis-s21-5", "split": "train", "spans": [["BOOKING_REF", "MER-36618"]]}
+{"id": "pay-s16-4", "split": "train", "spans": [["BOOKING_REF", "MER-28816"], ["CITY", "Vancouver"], ["AMOUNT", "USD 2140"], ["AMOUNT", "CAD 2910"]]}
+{"id": "out-s23-2", "split": "train", "spans": []}
+{"id": "can-s15-2", "split": "train", "spans": [["CITY", "Queenstown"], ["BOOKING_REF", "MER-26650"]]}
+{"id": "pay-s23-1", "split": "train", "spans": [["BOOKING_REF", "MER-68031"], ["AMOUNT", "1,150 soles"], ["AMOUNT", "950"]]}
+{"id": "ser-s26-5", "split": "train", "spans": [["CITY", "Rome"], ["BOOKING_REF", "MER-37502"]]}
+{"id": "ref-s17-5", "split": "train", "spans": [["CITY", "Porto"], ["BOOKING_REF", "MER-18270"]]}
+{"id": "ref-s22-3", "split": "train", "spans": [["CITY", "Sydney"], ["BOOKING_REF", "MER-47150"], ["DATE", "tomorrow"], ["AMOUNT", "80 dollars"]]}
+{"id": "can-s28-2", "split": "train", "spans": [["CITY", "Maldives"], ["BOOKING_REF", "MER-29064"]]}
+{"id": "vis-s05-4", "split": "train", "spans": [["BOOKING_REF", "MER-30462"]]}
+{"id": "ref-s15-5", "split": "train", "spans": [["CITY", "Naples"], ["BOOKING_REF", "MER-35862"]]}
+{"id": "ser-s13-4", "split": "train", "spans": [["CITY", "Dubrovnik"], ["BOOKING_REF", "MER-61230"]]}
+{"id": "ref-s20-4", "split": "train", "spans": [["CITY", "Bangkok"], ["BOOKING_REF", "MER-66813"]]}
+{"id": "reb-s13-5", "split": "train", "spans": [["CITY", "Edinburgh"], ["DATE", "Wednesday"], ["BOOKING_REF", "MER-88427"], ["DATE", "Thursday"]]}
+{"id": "reb-s20-3", "split": "train", "spans": [["BOOKING_REF", "MER-84509"], ["CITY", "Cairo"], ["DATE", "the 22nd"], ["DATE", "today"]]}
+{"id": "ref-s18-3", "split": "train", "spans": [["CITY", "Dublin"], ["BOOKING_REF", "MER-53698"], ["DATE", "tomorrow"]]}
+{"id": "out-s29-1", "split": "train", "spans": [["DATE", "thurs"]]}
+{"id": "pay-s16-5", "split": "train", "spans": [["CITY", "Vancouver"], ["BOOKING_REF", "MER-28816"], ["AMOUNT", "USD 2140"], ["AMOUNT", "CAD 2910"]]}
+{"id": "ser-s13-5", "split": "train", "spans": [["CITY", "Dubrovnik"], ["BOOKING_REF", "MER-61230"]]}
+{"id": "ref-s04-1", "split": "train", "spans": [["CITY", "marrakech"], ["BOOKING_REF", "MER-31508"], ["AMOUNT", "40 eur"]]}
+{"id": "out-s17-3", "split": "train", "spans": []}
+{"id": "out-s27-2", "split": "train", "spans": [["CITY", "Porto"], ["DATE", "next June"]]}
+{"id": "bag-s26-4", "split": "train", "spans": [["CITY", "Lima"], ["BOOKING_REF", "MER-82047"]]}
+{"id": "reb-s15-5", "split": "train", "spans": [["CITY", "Auckland"], ["BOOKING_REF", "MER-60849"], ["DATE", "Thursday"]]}
+{"id": "vis-s03-5", "split": "train", "spans": [["BOOKING_REF", "MER-77130"], ["CITY", "Istanbul"], ["CITY", "Mexico City"]]}
+{"id": "can-s18-1", "split": "train", "spans": [["CITY", "copenhagen"], ["BOOKING_REF", "MER-37615"]]}
+{"id": "vis-s16-3", "split": "train", "spans": [["BOOKING_REF", "MER-84365"]]}
+{"id": "ref-s10-5", "split": "train", "spans": [["CITY", "Cusco"], ["BOOKING_REF", "MER-61375"]]}
+{"id": "vis-s21-1", "split": "train", "spans": [["CITY", "cancun"], ["BOOKING_REF", "MER-36618"]]}
+{"id": "bag-s08-1", "split": "test", "spans": [["CITY", "Mumbai"], ["BOOKING_REF", "MER-88104"]]}
+{"id": "bag-s08-2", "split": "test", "spans": [["CITY", "Mumbai"], ["BOOKING_REF", "MER-88104"]]}
+{"id": "bag-s08-3", "split": "test", "spans": [["CITY", "Mumbai"], ["BOOKING_REF", "MER-88104"]]}
+{"id": "bag-s08-4", "split": "test", "spans": [["CITY", "Mumbai"], ["BOOKING_REF", "MER-88104"]]}
+{"id": "bag-s08-5", "split": "test", "spans": [["CITY", "Mumbai"], ["BOOKING_REF", "MER-88104"]]}
+{"id": "bag-s11-1", "split": "test", "spans": [["CITY", "edinburgh"], ["BOOKING_REF", "MER-14590"]]}
+{"id": "bag-s11-2", "split": "test", "spans": [["CITY", "Edinburgh"], ["BOOKING_REF", "MER-14590"]]}
+{"id": "bag-s11-3", "split": "test", "spans": [["CITY", "Edinburgh"], ["BOOKING_REF", "MER-14590"]]}
+{"id": "bag-s11-4", "split": "test", "spans": [["CITY", "Edinburgh"], ["BOOKING_REF", "MER-14590"]]}
+{"id": "bag-s11-5", "split": "test", "spans": [["CITY", "Edinburgh"], ["BOOKING_REF", "MER-14590"]]}
+{"id": "bag-s18-1", "split": "test", "spans": [["CITY", "hanoi"], ["BOOKING_REF", "MER-29484"]]}
+{"id": "bag-s18-2", "split": "test", "spans": [["CITY", "Hanoi"], ["BOOKING_REF", "MER-29484"]]}
+{"id": "bag-s18-3", "split": "test", "spans": [["CITY", "Hanoi"], ["BOOKING_REF", "MER-29484"]]}
+{"id": "bag-s18-4", "split": "test", "spans": [["CITY", "Hanoi"], ["BOOKING_REF", "MER-29484"]]}
+{"id": "bag-s18-5", "split": "test", "spans": [["CITY", "Hanoi"], ["BOOKING_REF", "MER-29484"]]}
+{"id": "bag-s25-1", "split": "test", "spans": [["CITY", "porto"], ["BOOKING_REF", "MER-59214"]]}
+{"id": "bag-s25-2", "split": "test", "spans": [["CITY", "Porto"], ["BOOKING_REF", "MER-59214"]]}
+{"id": "bag-s25-3", "split": "test", "spans": [["CITY", "Porto"], ["BOOKING_REF", "MER-59214"]]}
+{"id": "bag-s25-4", "split": "test", "spans": [["CITY", "Porto"], ["BOOKING_REF", "MER-59214"]]}
+{"id": "bag-s25-5", "split": "test", "spans": [["CITY", "Porto"], ["BOOKING_REF", "MER-59214"]]}
+{"id": "bag-s30-1", "split": "test", "spans": [["CITY", "barcelona"], ["BOOKING_REF", "MER-47651"]]}
+{"id": "bag-s30-2", "split": "test", "spans": [["CITY", "Barcelona"], ["BOOKING_REF", "MER-47651"]]}
+{"id": "bag-s30-3", "split": "test", "spans": [["CITY", "Barcelona"], ["BOOKING_REF", "MER-47651"]]}
+{"id": "bag-s30-4", "split": "test", "spans": [["CITY", "Barcelona"], ["BOOKING_REF", "MER-47651"]]}
+{"id": "bag-s30-5", "split": "test", "spans": [["CITY", "Barcelona"], ["BOOKING_REF", "MER-47651"]]}
+{"id": "can-s02-1", "split": "test", "spans": [["CITY", "vienna"], ["BOOKING_REF", "MER-20877"]]}
+{"id": "can-s02-2", "split": "test", "spans": [["CITY", "Vienna"], ["BOOKING_REF", "MER-20877"], ["DATE", "November"]]}
+{"id": "can-s02-3", "split": "test", "spans": [["CITY", "Vienna"], ["BOOKING_REF", "MER-20877"], ["DATE", "today"]]}
+{"id": "can-s02-4", "split": "test", "spans": [["CITY", "Vienna"], ["BOOKING_REF", "MER-20877"]]}
+{"id": "can-s02-5", "split": "test", "spans": [["CITY", "Vienna"], ["BOOKING_REF", "MER-20877"]]}
+{"id": "can-s11-1", "split": "test", "spans": [["CITY", "banff"], ["BOOKING_REF", "MER-58104"]]}
+{"id": "can-s11-2", "split": "test", "spans": [["CITY", "Banff"], ["BOOKING_REF", "MER-58104"]]}
+{"id": "can-s11-3", "split": "test", "spans": [["CITY", "Banff"], ["BOOKING_REF", "MER-58104"]]}
+{"id": "can-s11-4", "split": "test", "spans": [["CITY", "Banff"], ["BOOKING_REF", "MER-58104"]]}
+{"id": "can-s11-5", "split": "test", "spans": [["CITY", "Banff"], ["BOOKING_REF", "MER-58104"]]}
+{"id": "can-s13-1", "split": "test", "spans": [["CITY", "prague"], ["BOOKING_REF", "MER-84261"]]}
+{"id": "can-s13-2", "split": "test", "spans": [["CITY", "Prague"], ["BOOKING_REF", "MER-84261"]]}
+{"id": "can-s13-3", "split": "test", "spans": [["CITY", "Prague"], ["BOOKING_REF", "MER-84261"]]}
+{"id": "can-s13-4", "split": "test", "spans": [["CITY", "Prague"], ["BOOKING_REF", "MER-84261"]]}
+{"id": "can-s13-5", "split": "test", "spans": [["CITY", "Prague"], ["BOOKING_REF", "MER-84261"]]}
+{"id": "can-s16-1", "split": "test", "spans": [["CITY", "dubrovnik"], ["BOOKING_REF", "MER-14072"]]}
+{"id": "can-s16-2", "split": "test", "spans": [["CITY", "Dubrovnik"], ["BOOKING_REF", "MER-14072"]]}
+{"id": "can-s16-3", "split": "test", "spans": [["CITY", "Dubrovnik"], ["BOOKING_REF", "MER-14072"], ["DATE", "today"]]}
+{"id": "can-s16-4", "split": "test", "spans": [["CITY", "Dubrovnik"], ["BOOKING_REF", "MER-14072"]]}
+{"id": "can-s16-5", "split": "test", "spans": [["CITY", "Dubrovnik"], ["BOOKING_REF", "MER-14072"]]}
+{"id": "can-s27-1", "split": "test", "spans": [["CITY", "berlin"], ["BOOKING_REF", "MER-83917"]]}
+{"id": "can-s27-2", "split": "test", "spans": [["CITY", "Berlin"], ["BOOKING_REF", "MER-83917"]]}
+{"id": "can-s27-3", "split": "test", "spans": [["CITY", "Berlin"], ["BOOKING_REF", "MER-83917"]]}
+{"id": "can-s27-4", "split": "test", "spans": [["CITY", "Berlin"], ["BOOKING_REF", "MER-83917"]]}
+{"id": "can-s27-5", "split": "test", "spans": [["CITY", "Berlin"], ["BOOKING_REF", "MER-83917"]]}
+{"id": "out-s02-1", "split": "test", "spans": []}
+{"id": "out-s02-2", "split": "test", "spans": []}
+{"id": "out-s02-3", "split": "test", "spans": [["DATE", "today"]]}
+{"id": "out-s02-4", "split": "test", "spans": [["DATE", "Tuesday"], ["DATE", "Thursday"]]}
+{"id": "out-s02-5", "split": "test", "spans": []}
+{"id": "out-s05-1", "split": "test", "spans": [["CITY", "Rome"], ["DATE", "Sept"]]}
+{"id": "out-s05-2", "split": "test", "spans": [["CITY", "Kyoto"]]}
+{"id": "out-s05-3", "split": "test", "spans": [["CITY", "Bali"], ["DATE", "today"]]}
+{"id": "out-s05-4", "split": "test", "spans": [["CITY", "Cape Town"], ["DATE", "mid-November"]]}
+{"id": "out-s05-5", "split": "test", "spans": [["DATE", "May"], ["CITY", "Cusco"]]}
+{"id": "out-s16-1", "split": "test", "spans": []}
+{"id": "out-s16-2", "split": "test", "spans": []}
+{"id": "out-s16-3", "split": "test", "spans": []}
+{"id": "out-s16-4", "split": "test", "spans": [["DATE", "30 Nov"]]}
+{"id": "out-s16-5", "split": "test", "spans": []}
+{"id": "out-s19-1", "split": "test", "spans": []}
+{"id": "out-s19-2", "split": "test", "spans": []}
+{"id": "out-s19-3", "split": "test", "spans": [["DATE", "today"]]}
+{"id": "out-s19-4", "split": "test", "spans": []}
+{"id": "out-s19-5", "split": "test", "spans": []}
+{"id": "out-s30-1", "split": "test", "spans": [["CITY", "Tenerife"]]}
+{"id": "out-s30-2", "split": "test", "spans": []}
+{"id": "out-s30-3", "split": "test", "spans": [["DATE", "today"], ["DATE", "Friday"]]}
+{"id": "out-s30-4", "split": "test", "spans": []}
+{"id": "out-s30-5", "split": "test", "spans": []}
+{"id": "pay-s05-1", "split": "test", "spans": [["CITY", "cancun"], ["BOOKING_REF", "MER-64082"], ["AMOUNT", "1890 dollars"], ["AMOUNT", "1089"]]}
+{"id": "pay-s05-2", "split": "test", "spans": [["BOOKING_REF", "MER-64082"], ["CITY", "Cancun"], ["AMOUNT", "1,089 US dollars"], ["AMOUNT", "1,890 dollars"]]}
+{"id": "pay-s05-3", "split": "test", "spans": [["AMOUNT", "1,089 dollars"], ["AMOUNT", "1,890"], ["AMOUNT", "Eight hundred dollars"], ["BOOKING_REF", "MER-64082"]]}
+{"id": "pay-s05-4", "split": "test", "spans": [["BOOKING_REF", "MER-64082"], ["AMOUNT", "1089 USD"], ["AMOUNT", "1890 USD"]]}
+{"id": "pay-s05-5", "split": "test", "spans": [["CITY", "Cancun"], ["BOOKING_REF", "MER-64082"], ["AMOUNT", "1089 dollar"], ["AMOUNT", "1890 dollar"]]}
+{"id": "pay-s09-1", "split": "test", "spans": [["BOOKING_REF", "MER-38821"], ["CITY", "dubai"], ["AMOUNT", "1100 dirhams"]]}
+{"id": "pay-s09-2", "split": "test", "spans": [["CITY", "Dubai"], ["BOOKING_REF", "MER-38821"], ["AMOUNT", "1,100 dirhams"], ["DATE", "today"]]}
+{"id": "pay-s09-3", "split": "test", "spans": [["AMOUNT", "1,100 dirhams"], ["BOOKING_REF", "MER-38821"]]}
+{"id": "pay-s09-4", "split": "test", "spans": [["BOOKING_REF", "MER-38821"], ["CITY", "Dubai"], ["AMOUNT", "1100 AED"]]}
+{"id": "pay-s09-5", "split": "test", "spans": [["CITY", "Dubai"], ["BOOKING_REF", "MER-38821"], ["AMOUNT", "1100 dirham"]]}
+{"id": "pay-s12-1", "split": "test", "spans": [["AMOUNT", "186 dollar"], ["BOOKING_REF", "MER-40297"]]}
+{"id": "pay-s12-2", "split": "test", "spans": [["AMOUNT", "186 US dollars"], ["BOOKING_REF", "MER-40297"]]}
+{"id": "pay-s12-3", "split": "test", "spans": [["AMOUNT", "186 dollar"], ["BOOKING_REF", "MER-40297"]]}
+{"id": "pay-s12-4", "split": "test", "spans": [["AMOUNT", "186 USD"], ["BOOKING_REF", "MER-40297"]]}
+{"id": "pay-s12-5", "split": "test", "spans": [["AMOUNT", "186 dollar"], ["BOOKING_REF", "MER-40297"]]}
+{"id": "pay-s22-1", "split": "test", "spans": [["CITY", "istanbul"], ["BOOKING_REF", "MER-27384"], ["AMOUNT", "4,500 lira"], ["DATE", "friday"]]}
+{"id": "pay-s22-2", "split": "test", "spans": [["CITY", "Istanbul"], ["BOOKING_REF", "MER-27384"], ["AMOUNT", "4,500 Turkish lira"]]}
+{"id": "pay-s22-3", "split": "test", "spans": [["BOOKING_REF", "MER-27384"], ["AMOUNT", "4,500 lira"]]}
+{"id": "pay-s22-4", "split": "test", "spans": [["BOOKING_REF", "MER-27384"], ["CITY", "Istanbul"], ["AMOUNT", "4500 TRY"]]}
+{"id": "pay-s22-5", "split": "test", "spans": [["CITY", "Istanbul"], ["BOOKING_REF", "MER-27384"], ["AMOUNT", "4500 lira"]]}
+{"id": "pay-s29-1", "split": "test", "spans": [["CITY", "krakow"], ["BOOKING_REF", "MER-36291"], ["AMOUNT", "180 zloty"], ["AMOUNT", "90"]]}
+{"id": "pay-s29-2", "split": "test", "spans": [["CITY", "Krakow"], ["BOOKING_REF", "MER-36291"], ["AMOUNT", "180 zloty"], ["AMOUNT", "90"]]}
+{"id": "pay-s29-3", "split": "test", "spans": [["AMOUNT", "180 zloty"], ["AMOUNT", "90"], ["BOOKING_REF", "MER-36291"], ["CITY", "Krakow"]]}
+{"id": "pay-s29-4", "split": "test", "spans": [["BOOKING_REF", "MER-36291"], ["CITY", "Krakow"], ["AMOUNT", "90 PLN"], ["AMOUNT", "180 PLN"]]}
+{"id": "pay-s29-5", "split": "test", "spans": [["BOOKING_REF", "MER-36291"], ["CITY", "Krakow"], ["AMOUNT", "90 zloty"], ["AMOUNT", "180 zloty"]]}
+{"id": "reb-s03-1", "split": "test", "spans": [["BOOKING_REF", "MER-70441"]]}
+{"id": "reb-s03-2", "split": "test", "spans": [["CITY", "Reykjavik"], ["BOOKING_REF", "MER-13576"]]}
+{"id": "reb-s03-3", "split": "test", "spans": [["BOOKING_REF", "MER-99208"], ["CITY", "Reykjavik"]]}
+{"id": "reb-s03-4", "split": "test", "spans": [["BOOKING_REF", "MER-45610"], ["CITY", "Reykjavik"]]}
+{"id": "reb-s03-5", "split": "test", "spans": [["BOOKING_REF", "MER-27783"]]}
+{"id": "reb-s07-1", "split": "test", "spans": [["CITY", "nairobi"], ["BOOKING_REF", "MER-29841"]]}
+{"id": "reb-s07-2", "split": "test", "spans": [["CITY", "Nairobi"], ["BOOKING_REF", "MER-73620"]]}
+{"id": "reb-s07-3", "split": "test", "spans": [["BOOKING_REF", "MER-80193"]]}
+{"id": "reb-s07-4", "split": "test", "spans": [["BOOKING_REF", "MER-16457"], ["CITY", "Nairobi"]]}
+{"id": "reb-s07-5", "split": "test", "spans": [["BOOKING_REF", "MER-38812"]]}
+{"id": "reb-s10-1", "split": "test", "spans": [["CITY", "vancouver"], ["BOOKING_REF", "MER-56284"], ["CITY", "toronto"], ["CITY", "montreal"]]}
+{"id": "reb-s10-2", "split": "test", "spans": [["CITY", "Vancouver"], ["BOOKING_REF", "MER-29163"], ["CITY", "Toronto"], ["CITY", "Montreal"]]}
+{"id": "reb-s10-3", "split": "test", "spans": [["CITY", "Toronto"], ["CITY", "Montreal"], ["BOOKING_REF", "MER-70358"], ["CITY", "Montreal"]]}
+{"id": "reb-s10-4", "split": "test", "spans": [["BOOKING_REF", "MER-20891"], ["CITY", "Vancouver"], ["CITY", "Montreal"], ["CITY", "Toronto"]]}
+{"id": "reb-s10-5", "split": "test", "spans": [["CITY", "Toronto"], ["CITY", "Montreal"], ["BOOKING_REF", "MER-64420"], ["CITY", "Vancouver"]]}
+{"id": "reb-s23-1", "split": "test", "spans": [["CITY", "tromso"], ["DATE", "wed"], ["DATE", "thurs"], ["BOOKING_REF", "MER-26401"]]}
+{"id": "reb-s23-2", "split": "test", "spans": [["CITY", "Tromso"], ["BOOKING_REF", "MER-65088"], ["DATE", "Wednesday"], ["DATE", "Thursday"]]}
+{"id": "reb-s23-3", "split": "test", "spans": [["BOOKING_REF", "MER-55742"], ["DATE", "Thursday"], ["DATE", "Wednesday"], ["DATE", "today"]]}
+{"id": "reb-s23-4", "split": "test", "spans": [["BOOKING_REF", "MER-91340"], ["CITY", "Tromso"], ["DATE", "Wed"], ["DATE", "Thu"]]}
+{"id": "reb-s23-5", "split": "test", "spans": [["CITY", "Tromso"], ["BOOKING_REF", "MER-48906"], ["DATE", "Wednesday"], ["DATE", "Thursday"], ["DATE", "Wednesday"]]}
+{"id": "reb-s27-1", "split": "test", "spans": [["CITY", "maldives"], ["BOOKING_REF", "MER-37512"]]}
+{"id": "reb-s27-2", "split": "test", "spans": [["CITY", "Maldives"], ["BOOKING_REF", "MER-86401"]]}
+{"id": "reb-s27-3", "split": "test", "spans": [["CITY", "Maldives"], ["BOOKING_REF", "MER-29650"]]}
+{"id": "reb-s27-4", "split": "test", "spans": [["BOOKING_REF", "MER-68023"], ["CITY", "Maldives"], ["DATE", "today"]]}
+{"id": "reb-s27-5", "split": "test", "spans": [["CITY", "Maldives"], ["BOOKING_REF", "MER-15940"]]}
+{"id": "ref-s03-1", "split": "test", "spans": [["CITY", "cape town"], ["BOOKING_REF", "MER-70419"]]}
+{"id": "ref-s03-2", "split": "test", "spans": [["CITY", "Cape Town"], ["BOOKING_REF", "MER-70419"]]}
+{"id": "ref-s03-3", "split": "test", "spans": [["BOOKING_REF", "MER-70419"]]}
+{"id": "ref-s03-4", "split": "test", "spans": [["BOOKING_REF", "MER-70419"]]}
+{"id": "ref-s03-5", "split": "test", "spans": [["CITY", "Cape Town"], ["BOOKING_REF", "MER-70419"]]}
+{"id": "ref-s05-1", "split": "test", "spans": [["CITY", "denver"], ["BOOKING_REF", "MER-64102"]]}
+{"id": "ref-s05-2", "split": "test", "spans": [["CITY", "Denver"], ["BOOKING_REF", "MER-64102"]]}
+{"id": "ref-s05-3", "split": "test", "spans": [["CITY", "Denver"], ["BOOKING_REF", "MER-64102"]]}
+{"id": "ref-s05-4", "split": "test", "spans": [["CITY", "Denver"], ["BOOKING_REF", "MER-64102"]]}
+{"id": "ref-s05-5", "split": "test", "spans": [["CITY", "Denver"], ["BOOKING_REF", "MER-64102"]]}
+{"id": "ref-s06-1", "split": "test", "spans": [["CITY", "florence"], ["CITY", "rome"], ["BOOKING_REF", "MER-87350"]]}
+{"id": "ref-s06-2", "split": "test", "spans": [["CITY", "Florence"], ["CITY", "Rome"], ["BOOKING_REF", "MER-87350"]]}
+{"id": "ref-s06-3", "split": "test", "spans": [["BOOKING_REF", "MER-87350"]]}
+{"id": "ref-s06-4", "split": "test", "spans": [["BOOKING_REF", "MER-87350"], ["CITY", "Florence"], ["CITY", "Rome"]]}
+{"id": "ref-s06-5", "split": "test", "spans": [["CITY", "Florence"], ["CITY", "Rome"], ["BOOKING_REF", "MER-87350"]]}
+{"id": "ref-s09-1", "split": "test", "spans": [["CITY", "reykjavik"], ["BOOKING_REF", "MER-40287"]]}
+{"id": "ref-s09-2", "split": "test", "spans": [["CITY", "Reykjavik"], ["BOOKING_REF", "MER-40287"]]}
+{"id": "ref-s09-3", "split": "test", "spans": [["BOOKING_REF", "MER-40287"]]}
+{"id": "ref-s09-4", "split": "test", "spans": [["BOOKING_REF", "MER-40287"], ["CITY", "Reykjavik"]]}
+{"id": "ref-s09-5", "split": "test", "spans": [["CITY", "Reykjavik"], ["BOOKING_REF", "MER-40287"]]}
+{"id": "ref-s29-1", "split": "test", "spans": [["CITY", "nairobi"], ["BOOKING_REF", "MER-74205"]]}
+{"id": "ref-s29-2", "split": "test", "spans": [["CITY", "Nairobi"], ["BOOKING_REF", "MER-74205"]]}
+{"id": "ref-s29-3", "split": "test", "spans": [["CITY", "Nairobi"], ["BOOKING_REF", "MER-74205"]]}
+{"id": "ref-s29-4", "split": "test", "spans": [["CITY", "Nairobi"], ["BOOKING_REF", "MER-74205"]]}
+{"id": "ref-s29-5", "split": "test", "spans": [["CITY", "Nairobi"], ["BOOKING_REF", "MER-74205"]]}
+{"id": "ser-s07-1", "split": "test", "spans": [["CITY", "zurich"], ["BOOKING_REF", "MER-72961"]]}
+{"id": "ser-s07-2", "split": "test", "spans": [["CITY", "Zurich"], ["CITY", "Lucerne"], ["BOOKING_REF", "MER-72961"]]}
+{"id": "ser-s07-3", "split": "test", "spans": [["CITY", "Zurich"], ["BOOKING_REF", "MER-72961"]]}
+{"id": "ser-s07-4", "split": "test", "spans": [["CITY", "Zurich"], ["CITY", "Lucerne"], ["BOOKING_REF", "MER-72961"]]}
+{"id": "ser-s07-5", "split": "test", "spans": [["CITY", "Zurich"], ["CITY", "Lucerne"], ["BOOKING_REF", "MER-72961"]]}
+{"id": "ser-s19-1", "split": "test", "spans": [["BOOKING_REF", "MER-59362"]]}
+{"id": "ser-s19-2", "split": "test", "spans": [["BOOKING_REF", "MER-59362"]]}
+{"id": "ser-s19-3", "split": "test", "spans": [["BOOKING_REF", "MER-59362"]]}
+{"id": "ser-s19-4", "split": "test", "spans": [["BOOKING_REF", "MER-59362"]]}
+{"id": "ser-s19-5", "split": "test", "spans": [["BOOKING_REF", "MER-59362"]]}
+{"id": "ser-s20-1", "split": "test", "spans": [["CITY", "kyoto"], ["BOOKING_REF", "MER-80463"]]}
+{"id": "ser-s20-2", "split": "test", "spans": [["CITY", "Kyoto"], ["BOOKING_REF", "MER-80463"]]}
+{"id": "ser-s20-3", "split": "test", "spans": [["BOOKING_REF", "MER-80463"], ["CITY", "Kyoto"]]}
+{"id": "ser-s20-4", "split": "test", "spans": [["BOOKING_REF", "MER-80463"], ["CITY", "Kyoto"]]}
+{"id": "ser-s20-5", "split": "test", "spans": [["CITY", "Kyoto"], ["BOOKING_REF", "MER-80463"]]}
+{"id": "ser-s23-1", "split": "test", "spans": [["BOOKING_REF", "MER-29540"]]}
+{"id": "ser-s23-2", "split": "test", "spans": [["BOOKING_REF", "MER-29540"], ["DATE", "Friday"]]}
+{"id": "ser-s23-3", "split": "test", "spans": [["BOOKING_REF", "MER-29540"]]}
+{"id": "ser-s23-4", "split": "test", "spans": [["BOOKING_REF", "MER-29540"]]}
+{"id": "ser-s23-5", "split": "test", "spans": [["BOOKING_REF", "MER-29540"]]}
+{"id": "ser-s29-1", "split": "test", "spans": [["CITY", "amsterdam"], ["BOOKING_REF", "MER-22951"]]}
+{"id": "ser-s29-2", "split": "test", "spans": [["CITY", "Amsterdam"], ["BOOKING_REF", "MER-22951"]]}
+{"id": "ser-s29-3", "split": "test", "spans": [["BOOKING_REF", "MER-22951"], ["CITY", "Amsterdam"]]}
+{"id": "ser-s29-4", "split": "test", "spans": [["CITY", "Amsterdam"], ["BOOKING_REF", "MER-22951"]]}
+{"id": "ser-s29-5", "split": "test", "spans": [["CITY", "Amsterdam"], ["BOOKING_REF", "MER-22951"]]}
+{"id": "vis-s08-1", "split": "test", "spans": [["CITY", "london"], ["BOOKING_REF", "MER-82016"]]}
+{"id": "vis-s08-2", "split": "test", "spans": [["CITY", "London"], ["BOOKING_REF", "MER-82016"]]}
+{"id": "vis-s08-3", "split": "test", "spans": [["CITY", "London"], ["DATE", "October"], ["BOOKING_REF", "MER-82016"]]}
+{"id": "vis-s08-4", "split": "test", "spans": [["CITY", "London"], ["DATE", "October"], ["BOOKING_REF", "MER-82016"]]}
+{"id": "vis-s08-5", "split": "test", "spans": [["CITY", "London"], ["BOOKING_REF", "MER-82016"]]}
+{"id": "vis-s12-1", "split": "test", "spans": [["DATE", "oct"], ["BOOKING_REF", "MER-11937"]]}
+{"id": "vis-s12-2", "split": "test", "spans": [["DATE", "this October"], ["BOOKING_REF", "MER-11937"]]}
+{"id": "vis-s12-3", "split": "test", "spans": [["BOOKING_REF", "MER-11937"], ["DATE", "October"]]}
+{"id": "vis-s12-4", "split": "test", "spans": [["DATE", "October"], ["BOOKING_REF", "MER-11937"]]}
+{"id": "vis-s12-5", "split": "test", "spans": [["DATE", "Next October"], ["BOOKING_REF", "MER-11937"]]}
+{"id": "vis-s20-1", "split": "test", "spans": [["BOOKING_REF", "MER-99340"]]}
+{"id": "vis-s20-2", "split": "test", "spans": [["BOOKING_REF", "MER-99340"]]}
+{"id": "vis-s20-3", "split": "test", "spans": [["BOOKING_REF", "MER-99340"]]}
+{"id": "vis-s20-4", "split": "test", "spans": [["BOOKING_REF", "MER-99340"]]}
+{"id": "vis-s20-5", "split": "test", "spans": [["BOOKING_REF", "MER-99340"]]}
+{"id": "vis-s25-1", "split": "test", "spans": [["CITY", "toronto"], ["BOOKING_REF", "MER-19052"]]}
+{"id": "vis-s25-2", "split": "test", "spans": [["BOOKING_REF", "MER-19052"]]}
+{"id": "vis-s25-3", "split": "test", "spans": [["BOOKING_REF", "MER-19052"]]}
+{"id": "vis-s25-4", "split": "test", "spans": [["CITY", "Toronto"], ["BOOKING_REF", "MER-19052"]]}
+{"id": "vis-s25-5", "split": "test", "spans": [["BOOKING_REF", "MER-19052"]]}
+{"id": "vis-s26-1", "split": "test", "spans": [["BOOKING_REF", "MER-44508"]]}
+{"id": "vis-s26-2", "split": "test", "spans": [["BOOKING_REF", "MER-44508"]]}
+{"id": "vis-s26-3", "split": "test", "spans": [["BOOKING_REF", "MER-44508"]]}
+{"id": "vis-s26-4", "split": "test", "spans": [["BOOKING_REF", "MER-44508"]]}
+{"id": "vis-s26-5", "split": "test", "spans": [["BOOKING_REF", "MER-44508"]]}

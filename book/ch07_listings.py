@@ -279,24 +279,251 @@ print(len(pairs), "pairs; originals right:", int((a == ya).sum()),
       "| swaps routed to the new main request:", int((b == yb).sum()),
       "| route unchanged:", int((a == b).sum()))
 
-# %% Listing 7.20: A decision record
-import hashlib, datetime
+# %% Companion cell: refitting only the head with swapped training pairs
+tr = [p for p in map(json.loads, urllib.request.urlopen(CURL))
+      if p["split"] == "train"]
+Xa = np.vstack([X["train"], embed([p["swapped_text"] for p in tr])])
+ya = np.concatenate([y["train"],
+                     [labels.index(p["swapped_label"]) for p in tr]])
+h2 = LogisticRegression(max_iter=1000).fit(Xa, ya)
+Es = embed([p["swapped_text"] for p in pairs])
+print(f"head refit with {len(tr)} swapped training pairs:",
+      f"swaps routed to the new main request {(h2.predict(Es) == yb).sum()}"
+      f" of {len(pairs)}, test right"
+      f" {(h2.predict(X['test']) == y['test']).sum()} of 200")
+
+# %% Listing 7.20: The prompted policy against the plain function
+get = lambda n: urllib.request.urlopen(URL.rsplit("/", 1)[0] + "/" + n)
+def wilson(k, n, z=1.96):
+    p, h = k / n, z * (k / n * (1 - k / n) / n + z * z / 4 / n**2) ** .5
+    return [round((p + z * z / 2 / n + s * h) / (1 + z * z / n), 2)
+            for s in (-1, 1)]
+R = "results/26_policy_llm/m2_2026-12-27/"
+for how in ("llm", "reason"):
+    res = [json.loads(l) for l in get(f"{R}policy_{how}_results.jsonl")]
+    for s in ("qwen3-0.6b", "qwen3-1.7b"):
+        mine = [r for r in res if r["system"] == s]
+        ok = sum(r["correct"] for r in mine)
+        hard = sum(r["correct"] for r in mine if r["plain"] != "full")
+        print(f"{s} {how}: {ok} of {len(mine)} {wilson(ok, len(mine))},",
+              f"{hard} of 36 that need partial or deny")
+
+# %% Listing 7.21: Field labels and a strict span scorer
+fields = [json.loads(l) for l in get("meridian_fields.jsonl")]
+TEXT = {r["id"]: r["text"] for r in rows}
+gold = {s: {f["id"]: [tuple(x) for x in f["spans"]] for f in fields
+            if f["split"] == s} for s in ("train", "test")}
+TYPES = ["BOOKING_REF", "DATE", "CITY", "AMOUNT"]
+
+def span_f1(pred, part="test"):
+    hit, size, whole = collections.Counter(), collections.Counter(), 0
+    for i, g in gold[part].items():
+        G, Q = collections.Counter(g), collections.Counter(pred[i])
+        for (k, _), n in (G & Q).items(): hit[k] += 2 * n
+        for (k, _), n in (G + Q).items(): size[k] += n
+        whole += G == Q
+    return {k: round(hit[k] / max(1, size[k]), 2) for k in TYPES}, whole
+
+# %% Listing 7.22: Patterns for dates and amounts
+MON = ("(?:jan|feb|mar|apr|jun|jul|aug|sep|oct|nov|dec)(?:uary|ruary|ch|"
+       "il|e|y|ust|t|tember|ober|ember)?|(?-i:(?<![.!?] )May)")
+DAY = "(?:mon|tues?|wed(?:nes)?|thu(?:rs)?|fri|sat(?:ur)?|sun)(?:day)?"
+ORD = r"\d{1,2}(?:st|nd|rd|th)?"
+DATE = re.compile(
+    rf"(?i)\b(?:(?:this|next|mid-) ?)?(?:{ORD} (?:{MON})|(?:{MON}) {ORD}"
+    rf"|{MON}|{DAY}|(?:to|yester)day|tomorrow|the {ORD})\b")
+CUR = ("(?:us |singapore )?dollars?|euros?|eur|pounds?|quid|"
+       "dirhams?|lira|zloty|won|yen|rand|pesos?|soles|baht|rupees?|"
+       "kroner|krone|crowns|francs?")
+CODE, NUM = "(?-i:[A-Z]{3})", r"\d+(?:,\d{3})*(?:\.\d+)?"
+VERB = "(?:charged|billed|paid|pay|costs?|priced at|quoted) "
+AMOUNT = re.compile(
+    rf"[£$€] ?{NUM}|\b{CODE} {NUM}\b|\b{NUM} ?(?:{CUR}|{CODE})\b|"
+    rf"\b{VERB}(?P<n>{NUM})(?![\d,.]| ?(?:[ap]m|{CUR}|{CODE}))", re.I)
+
+# %% Companion cell: a city gazetteer from GeoNames
+import geonamescache, unicodedata, time
+plain = lambda s: unicodedata.normalize("NFKD", s.replace("ø", "o"))
+COMMON = set(get("common_words.txt").read().decode().split())
+gc = geonamescache.GeonamesCache(min_city_population=5000)
+nations = {c["name"].lower() for c in gc.get_countries().values()}
+places = set()
+for c in gc.get_cities().values():
+    alt = [a for a in c["alternatenames"] if a.isascii() and a.istitle()]
+    for n in [c["name"]] + alt * (c["population"] >= 100_000):
+        places.add(plain(n).encode("ascii", "ignore").decode())
+places = {p for p in places if len(p) > 3
+          and p.lower() not in nations} - {"Meridian"}
+anycase = [p for p in places if p.lower() not in COMMON]
+capital = [p.title() for p in places if p.lower() in COMMON]
+
+# %% Listing 7.23: The rules tier and its scores
+union = lambda ns: "|".join(map(re.escape, sorted(ns, key=len)[::-1]))
+CITY = [re.compile(rf"\b(?:{union(anycase)})\b", re.I),
+        re.compile(rf"(?<![.!?] )(?<!^)\b(?:{union(capital)})\b")]
+
+def rules(t):
+    out = [("BOOKING_REF", m) for m in REF.findall(t)]
+    out += [("DATE", m.group()) for m in DATE.finditer(t)]
+    out += [("AMOUNT", m["n"] or m[0]) for m in AMOUNT.finditer(t)]
+    t2 = t.replace("ø", "o")
+    return out + [("CITY", t[m.start():m.end()])
+                  for c in CITY for m in c.finditer(t2)]
+
+t0 = time.time(); ext = {i: rules(TEXT[i]) for i in TEXT}
+print(f"{(time.time() - t0) / len(TEXT) * 1e3:.1f} ms per message")
+for part in ("train", "test"): print(part, *span_f1(ext, part))
+
+# %% Companion cell: a zero-shot span model
+rng = torch.get_rng_state()
+from gliner import GLiNER
+gl = GLiNER.from_pretrained("urchade/gliner_small-v2.1")
+ASK = {"booking reference": "BOOKING_REF", "date": "DATE",
+       "city": "CITY", "amount of money": "AMOUNT"}
+
+def spans(t, threshold=0.5):
+    found = gl.predict_entities(t, list(ASK), threshold=threshold)
+    return [(ASK[e["label"]], e["text"]) for e in found]
+
+t0 = time.time(); zs = {i: spans(TEXT[i]) for i in gold["test"]}
+print(f"{(time.time() - t0) / 200 * 1e3:.0f} ms per message")
+print("GLiNER", *span_f1(zs))
+mix = {i: [s for s in ext[i] if s[0] != "CITY"]
+       + [s for s in zs[i] if s[0] == "CITY"] for i in zs}
+print("rules + GLiNER cities", *span_f1(mix))
+
+# %% Listing 7.24: Accept a field where two tiers agree
+agree, right, sent = 0, 0, 0
+for i, g in gold["test"].items():
+    a = collections.Counter(s for s in ext[i] if s[0] == "CITY")
+    b = collections.Counter(s for s in zs[i] if s[0] == "CITY")
+    truth = collections.Counter(s for s in g if s[0] == "CITY")
+    if a == b:
+        agree += 1; right += a == truth
+    else:
+        sent += 1
+print(f"agree on {agree} messages, {right} of them right; "
+      f"{sent} sent to review")
+
+# %% Companion cell: a small local LLM through LangExtract
+import langextract as lx
+from langextract.providers.openai import OpenAILanguageModel
+llm = OpenAILanguageModel(model_id="qwen3-4b", api_key="local",
+                          base_url="http://127.0.0.1:8091/v1",
+                          temperature=0)
+SHOT = lx.data.ExampleData(
+    text="Paid 240 euros for the Lisbon transfer on 14 March, MER-48213.",
+    extractions=[lx.data.Extraction(k, v) for k, v in [
+        ("AMOUNT", "240 euros"), ("CITY", "Lisbon"),
+        ("DATE", "14 March"), ("BOOKING_REF", "MER-48213")]])
+WHAT = ("Extract booking references, dates (a day, date, weekday, month, "
+        "today or tomorrow), cities (also towns and islands, not "
+        "countries) and money amounts, copied exactly from the message.")
+
+# %% Listing 7.25: The LLM tier with checks in code
+SHAPE = {"BOOKING_REF": REF, "DATE": DATE, "AMOUNT": re.compile(r"\d"),
+         "CITY": re.compile(r"^[A-Za-z .'-]+$")}
+seen, llm_out, t0 = collections.Counter(), {}, time.time()
+for i in gold["test"]:
+    doc = lx.extract(TEXT[i], prompt_description=WHAT, examples=[SHOT],
+                     model=llm, fence_output=True, show_progress=False,
+                     use_schema_constraints=False)
+    llm_out[i] = []
+    for e in doc.extractions:
+        k, v = e.extraction_class, e.extraction_text
+        ok = k in TYPES and v in TEXT[i] and bool(SHAPE[k].search(v))
+        seen[getattr(e.alignment_status, "value", "none"), ok] += 1
+        llm_out[i] += [(k, v)] * ok
+print(f"{(time.time() - t0) / 200:.1f} s per message", dict(seen))
+print("LLM", *span_f1(llm_out))
+
+# %% Listing 7.26: Intervals that resample whole scenarios
+scen = {i: i.rsplit("-", 1)[0] for i in gold["test"]}
+groups = sorted(set(scen.values()))
+C = collections.Counter
+whole_ok = lambda p: {i: C(p[i]) == C(g) for i, g in gold["test"].items()}
+tiers = {"rules": whole_ok(ext), "GLiNER": whole_ok(zs),
+         "LLM": whole_ok(llm_out)}
+tiers["rules minus LLM"] = {i: tiers["rules"][i] - tiers["LLM"][i]
+                            for i in scen}
+draw = np.random.default_rng(0).integers(0, len(groups), (2000, 40))
+for name, ok in tiers.items():
+    per = np.array([sum(ok[i] for i in scen if scen[i] == s)
+                    for s in groups])
+    lo, hi = np.percentile(per[draw].sum(1) / len(scen), [2.5, 97.5])
+    print(f"{name}: {sum(ok.values())} of 200, {lo:.2f} to {hi:.2f}")
+
+# %% Companion cell: linking requests by message and by sentence
+links = [json.loads(l) for l in get("meridian_links.jsonl")]
+lk = {s: [r for r in links if r["split"] == s] for s in ("train", "test")}
+
+def sentence_of(t, ref):
+    parts = re.split(r"(?<=[.!?])\s+", t)
+    k = next(n for n, s in enumerate(parts) if ref in s)
+    return " ".join(parts[max(0, k - (len(parts[k].split()) < 5)):k + 1])
+
+def link_score(guess):
+    return sum(x["label"] == g for r in lk["test"]
+               for x, g in zip(r["links"], guess(r)))
+
+whole = lambda r: [labels[probs([r["text"]])[0].argmax()]] * 2
+def part(r):
+    near = [sentence_of(r["text"], x["ref"]) for x in r["links"]]
+    return [labels[p.argmax()] for p in probs(near)]
+
+print("of 200 links, whole message", link_score(whole),
+      "sentence", link_score(part))
+
+# %% Companion cell: training a head on a marked booking reference
+from transformers import AutoModelForSequenceClassification as Seq
+mark = lambda t, ref: t.replace(ref, f"<< {ref} >>")
+pairs = [(mark(r["text"], x["ref"]), x["label"])
+         for r in lk["train"] for x in r["links"]]
+pairs += [(mark(r["text"], REF.search(r["text"])[0]), r["label"])
+          for r in split["train"] if REF.search(r["text"])]
+lh = Seq.from_pretrained(NAME, revision=REV, num_labels=len(labels))
+opt = torch.optim.AdamW(lh.parameters(), lr=5e-5)
+for epoch in range(4):
+    np.random.default_rng(epoch).shuffle(pairs)
+    for b in range(0, len(pairs), 16):
+        x, t = zip(*pairs[b:b + 16])
+        e = tok(list(x), padding=True, return_tensors="pt")
+        lab = torch.tensor([labels.index(v) for v in t])
+        lh(**e, labels=lab).loss.backward(); opt.step(); opt.zero_grad()
+torch.set_rng_state(rng)
+
+# %% Listing 7.27: Scoring the link head
+def by_head(r):
+    e = tok([mark(r["text"], x["ref"]) for x in r["links"]],
+            padding=True, return_tensors="pt")
+    with torch.no_grad():
+        return [labels[k] for k in lh(**e).logits.argmax(-1).tolist()]
+
+lh.eval(); print("marked head", link_score(by_head), "of 200 links")
+both = sum(by_head(r) == [x["label"] for x in r["links"]]
+           for r in lk["test"])
+print(f"both links right in {both} of {len(lk['test'])} messages")
+
+# %% Listing 7.28: A decision record
+import hashlib, hmac, os, datetime as dt
 sha = lambda s: hashlib.sha256(s.encode()).hexdigest()[:16]
+KEY = os.environ.get("RECORD_KEY", "demo-key-kept-apart").encode()
+mask = lambda s: hmac.new(KEY, s.encode(), "sha256").hexdigest()[:16]
 HEAD_V = sha(np.round(head.coef_, 6).tobytes().hex())
-now = lambda: datetime.datetime.now(datetime.timezone.utc).isoformat()
 
 def record(msg, table=TABLE):
     p = probs([msg["text"]])[0]; k = int(p.argmax())
     has_ref = bool(REF.search(msg["text"]))
     rid, action = decide(labels[k], p[k], has_ref, table)
-    return dict(id=msg["id"], input=sha(msg["text"]), route=labels[k],
+    return dict(id=msg["id"], input=mask(msg["text"]), route=labels[k],
                 p=round(float(p[k]), 4), rule=rid, action=action,
                 encoder=REV[:12], head=HEAD_V,
-                table=sha(json.dumps(table)), at=now())
+                table=sha(json.dumps(table)),
+                at=dt.datetime.now(dt.timezone.utc).isoformat())
 
 print(json.dumps(record(test[0]), indent=1))
 
-# %% Listing 7.21: Replaying the log
+# %% Listing 7.29: Replaying the log
 log = [record(m) for m in test]
 by_id = {m["id"]: m for m in test}
 
@@ -313,11 +540,11 @@ LOWER = [(r[0], r[1], 0.80 if r[0] == "D1" else r[2], *r[3:])
          for r in TABLE]
 print("D1 floor 0.90 -> 0.80:", replay(log, LOWER))
 
-# %% Listing 7.22: Executing an action once per idempotency key
+# %% Listing 7.30: Executing an action once per idempotency key
 done = {}
 
 def execute(rec, refunds):
-    key = sha(rec["id"] + rec["action"] + rec["table"])
+    key = sha(rec["id"] + rec["action"])
     if key in done:
         return done[key], "replayed"
     if rec["action"] == "open_refund_case":
@@ -326,5 +553,5 @@ def execute(rec, refunds):
     return done[key], "executed"
 
 rec = next(r for r in log if r["action"] == "open_refund_case")
-refunds = []
-print(execute(rec, refunds), execute(rec, refunds), "refunds:", refunds)
+refunds, later = [], dict(rec, table=sha(json.dumps(LOWER)))
+print(execute(rec, refunds), execute(later, refunds), "refunds:", refunds)

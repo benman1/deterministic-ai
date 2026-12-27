@@ -2,8 +2,8 @@
   "n_cases": 5000,
   "agree": 5000,
   "wrong_allowed": 0,
-  "solver_median_ms": 0.3828778862953186,
-  "plain_us": 0.35456418991088867,
+  "solver_median_ms": 0.22104202071204782,
+  "plain_us": 0.11755001032724977,
   "current_conflicts": 0,
   "edited_conflicts": [
     [
@@ -25,8 +25,8 @@
     "rules": 48,
     "base_conflicts": 0,
     "bug_conflicts": 1,
-    "base_s": 16.391083605587482,
-    "bug_s": 17.83141139894724,
+    "base_s": 13.821489875030238,
+    "bug_s": 14.193247292016167,
     "random_cases": 2000000,
     "random_hits": 0
   },
@@ -37,9 +37,9 @@
       "days": "2",
       "airline": "False"
     },
-    "ms_clean": 31.988848000764847,
-    "ms_typo": 36.61034256219864
+    "ms_clean": 25.27225000085309,
+    "ms_typo": 27.953416982199997
   },
-  "hardware": "Intel Xeon Processor (Skylake, IBRS, no TSX), 4 logical cores, Linux 6.8.0-87-generic",
+  "hardware": "Apple M2, 8 logical cores, Darwin 25.2.0",
   "z3_version": "4.12.2"
 }

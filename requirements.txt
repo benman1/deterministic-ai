@@ -20,6 +20,9 @@ pytest
 z3-solver==4.12.2.0
 captum==0.8.0
 shap==0.46.0
+gliner==0.2.31
+geonamescache==3.0.2
+langextract[openai]==1.7.3
 setuptools<81
 nltk==3.10.4
 jupyterlab
