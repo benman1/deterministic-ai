@@ -15,6 +15,7 @@ Each chapter of *Deterministic by Design* has a folder with its numbered listing
 | 5. Zero-shot routing, selection and contrastive adaptation | [`ch05/`](ch05/) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/ch05/ch05_listings.ipynb) |
 | 6. Calibration, conformal prediction and knowing when not to answer | [`ch06/`](ch06/) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/ch06/ch06_listings.ipynb) |
 | 7. Controllable and explainable decisions | [`ch07/`](ch07/) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/ch07/ch07_listings.ipynb) |
+| 8. Targeted synthetic data for training and testing (listings first; the chapter is being drafted) | [`ch08/`](ch08/) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/ch08/ch08_listings.ipynb) |
 
 Each chapter README has Colab and Kaggle buttons for its notebooks. Run a chapter locally from the repository root with `python run_listings.py ch07/ch07_listings.py ch07/ch07_listings.ipynb`. The workshop notebooks below stay at the root.
 

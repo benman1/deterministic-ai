@@ -19,3 +19,15 @@ Messages are short (8 to 51 words), so they do not exercise a long-context encod
 `meridian_links.jsonl`: 300 synthetic messages that each name two bookings with two different requests (for example a lost bag on one booking and a cancellation on the other), with the route of each booking reference. Written by one Claude Sonnet subagent on 27 December 2026, seven routes, references unique across the file; split at random (seed 7) into 200 train and 100 test messages. **Checks run:** valid JSON, both references occur verbatim, the two labels differ, unique ids and references; a sample of 8 read by hand.
 
 `common_words.txt`: the 1,961 lowercase English words that are also place names in the GeoNames-derived gazetteer of Listing 7.13 (from `geonamescache` 3.0.2, MIT; GeoNames data CC BY 4.0, https://www.geonames.org). The words come from the public-domain Webster's Second International word list (`/usr/share/dict/web2`), shipped here so the listing runs on any system. A place name on this list matches only when it is capitalized and does not open a sentence.
+
+## Generated banking messages (chapter 8, synthetic data)
+
+`synthetic/` holds 900 customer messages for ten Banking77 intents (card arrival, card delivery estimate, lost or stolen card, compromised card, declined card payment, card payment fee, request refund, refund not showing up, exchange rate, transaction charged twice), written on 27 December 2026 by Claude models through Claude Code subagents. No message was copied from Banking77; the generators saw only the intent name and a one-line description.
+
+| File | Generator | Prompt | Rows |
+| --- | --- | --- | --- |
+| `haiku_plain.jsonl` | `claude-haiku-5-5` | 30 varied messages per intent, no attributes | 300 |
+| `haiku_attr.jsonl` | `claude-haiku-5-5` | one message per job in `grid_jobs.json` (tone, length, detail, style) | 300 |
+| `sonnet_attr.jsonl` | `claude-sonnet-5-6` | the same 300 jobs | 300 |
+
+Each row has `intent`, `i` (0 to 29 within the intent), `text`, `model`, `prompt`, `attrs` (the job's four attributes, or null), `created` and `via`. The Haiku attribute set was checked by script for case, sentence count and whether an amount, date or shop is mentioned, and 48 lines were rewritten to match their job; tone and typos were not checked by script. **No person has read every message or checked every label.** The real Banking77 messages the listings compare against come from `PolyAI/banking77` on the Hugging Face Hub (CC BY 4.0).

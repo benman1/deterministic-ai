@@ -1,0 +1,3016 @@
+{
+ "intents": {
+  "card_arrival": "The customer ordered a card and is asking where it is or why it has not arrived yet.",
+  "card_delivery_estimate": "The customer asks how long card delivery takes or when a card will arrive, before any delay.",
+  "lost_or_stolen_card": "The customer's card is lost or was stolen and they want to report it or block it.",
+  "compromised_card": "The customer thinks someone else has their card details or used their card, but still has the card.",
+  "declined_card_payment": "A card payment was declined at a shop or online and the customer asks why.",
+  "card_payment_fee_charged": "The customer was charged a fee for a card payment and asks why.",
+  "request_refund": "The customer wants to get a refund for a purchase or asks how to request one.",
+  "Refund_not_showing_up": "A merchant said it refunded the customer, but the money has not appeared in the account.",
+  "exchange_rate": "The customer asks what exchange rate the bank uses or how rates are set.",
+  "transaction_charged_twice": "The same payment was taken twice from the customer's account."
+ },
+ "jobs": [
+  {
+   "intent": "card_arrival",
+   "i": 0,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 1,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 2,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 3,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 4,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 5,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 6,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 7,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 8,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 9,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 10,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 11,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 12,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 13,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 14,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 15,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 16,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 17,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 18,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 19,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 20,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 21,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 22,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 23,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 24,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 25,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 26,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 27,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 28,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_arrival",
+   "i": 29,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 0,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 1,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 2,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 3,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 4,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 5,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 6,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 7,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 8,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 9,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 10,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 11,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 12,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 13,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 14,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 15,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 16,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 17,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 18,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 19,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 20,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 21,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 22,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 23,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 24,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 25,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 26,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 27,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 28,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_delivery_estimate",
+   "i": 29,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 0,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 1,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 2,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 3,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 4,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 5,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 6,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 7,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 8,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 9,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 10,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 11,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 12,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 13,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 14,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 15,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 16,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 17,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 18,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 19,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 20,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 21,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 22,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 23,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 24,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 25,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 26,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 27,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 28,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "lost_or_stolen_card",
+   "i": 29,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 0,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 1,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 2,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 3,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 4,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 5,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 6,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 7,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 8,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 9,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 10,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 11,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 12,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 13,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 14,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 15,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 16,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 17,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 18,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 19,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 20,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 21,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 22,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 23,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 24,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 25,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 26,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 27,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 28,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "compromised_card",
+   "i": 29,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 0,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 1,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 2,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 3,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 4,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 5,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 6,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 7,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 8,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 9,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 10,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 11,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 12,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 13,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 14,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 15,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 16,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 17,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 18,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 19,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 20,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 21,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 22,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 23,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 24,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 25,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 26,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 27,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 28,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "declined_card_payment",
+   "i": 29,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 0,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 1,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 2,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 3,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 4,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 5,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 6,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 7,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 8,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 9,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 10,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 11,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 12,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 13,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 14,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 15,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 16,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 17,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 18,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 19,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 20,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 21,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 22,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 23,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 24,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 25,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 26,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 27,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 28,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "card_payment_fee_charged",
+   "i": 29,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 0,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 1,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 2,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 3,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 4,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 5,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 6,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 7,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 8,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 9,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 10,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 11,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 12,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 13,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 14,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 15,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 16,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 17,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 18,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 19,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 20,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 21,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 22,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 23,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 24,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 25,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 26,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 27,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 28,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "request_refund",
+   "i": 29,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 0,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 1,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 2,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 3,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 4,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 5,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 6,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 7,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 8,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 9,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 10,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 11,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 12,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 13,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 14,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 15,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 16,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 17,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 18,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 19,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 20,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 21,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 22,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 23,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 24,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 25,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 26,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 27,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 28,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "Refund_not_showing_up",
+   "i": 29,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 0,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 1,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 2,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 3,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 4,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 5,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 6,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 7,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 8,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 9,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 10,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 11,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 12,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 13,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 14,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 15,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 16,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 17,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 18,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 19,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 20,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 21,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 22,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 23,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 24,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 25,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 26,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 27,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 28,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "exchange_rate",
+   "i": 29,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 0,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 1,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 2,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 3,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 4,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 5,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 6,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 7,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 8,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 9,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 10,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 11,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 12,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 13,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 14,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 15,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 16,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 17,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 18,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 19,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 20,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 21,
+   "attrs": {
+    "tone": "worried",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 22,
+   "attrs": {
+    "tone": "worried",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 23,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 24,
+   "attrs": {
+    "tone": "curt",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 25,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 26,
+   "attrs": {
+    "tone": "polite",
+    "length": "one short sentence",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 27,
+   "attrs": {
+    "tone": "curt",
+    "length": "one short sentence",
+    "detail": "no specific details",
+    "style": "casual, lowercase, a typo"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 28,
+   "attrs": {
+    "tone": "annoyed",
+    "length": "two or three sentences",
+    "detail": "no specific details",
+    "style": "standard spelling"
+   }
+  },
+  {
+   "intent": "transaction_charged_twice",
+   "i": 29,
+   "attrs": {
+    "tone": "polite",
+    "length": "two or three sentences",
+    "detail": "mentions an amount, date or shop",
+    "style": "casual, lowercase, a typo"
+   }
+  }
+ ]
+}
