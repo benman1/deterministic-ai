@@ -12,7 +12,7 @@ for s in ("train", "test"):
 tr = list(csv.DictReader(open(DATA / "train.csv"))); te = list(csv.DictReader(open(DATA / "test.csv")))
 classes = sorted({r["category"] for r in tr}); cid = {c: i for i, c in enumerate(classes)}; K = len(classes)
 ytr = np.array([cid[r["category"]] for r in tr]); yte = np.array([cid[r["category"]] for r in te])
-REPO = "https://raw.githubusercontent.com/benman1/deterministic-ai-workshop/main/data/results/18_distillation/"
+REPO = "https://raw.githubusercontent.com/benman1/deterministic-ai/main/data/results/18_distillation/"
 LAB = Path("labels"); LAB.mkdir(exist_ok=True)
 for f in ["sample_idx.json", "teacher_labels.jsonl", "teacher_labels_opus.jsonl"]:
     urllib.request.urlretrieve(REPO + f, LAB / f)

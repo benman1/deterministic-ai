@@ -15,7 +15,7 @@ sys.path.insert(0, d)
 from uce_gemma import UCEGemma
 
 URL = ("https://raw.githubusercontent.com/benman1/"
-       "deterministic-ai-workshop/main/data/meridian_triage.jsonl")
+       "deterministic-ai/main/data/meridian_triage.jsonl")
 rows = [json.loads(l) for l in urllib.request.urlopen(URL)]
 labels = sorted({r["label"] for r in rows})
 m = UCEGemma.from_pretrained(d, device="cpu")

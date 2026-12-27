@@ -3,7 +3,7 @@ import json
 import urllib.request
 
 URL = ("https://raw.githubusercontent.com/benman1/"
-       "deterministic-ai-workshop/main/data/meridian_triage.jsonl")
+       "deterministic-ai/main/data/meridian_triage.jsonl")
 rows = [json.loads(l) for l in urllib.request.urlopen(URL)]
 split = {s: [r for r in rows if r["split"] == s]
          for s in ("train", "calibration", "test")}

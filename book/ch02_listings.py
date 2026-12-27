@@ -4,7 +4,7 @@ import urllib.request
 from collections import Counter, defaultdict
 
 URL = ("https://raw.githubusercontent.com/benman1/"
-       "deterministic-ai-workshop/main/data/meridian_triage.jsonl")
+       "deterministic-ai/main/data/meridian_triage.jsonl")
 rows = [json.loads(l) for l in urllib.request.urlopen(URL)]
 splits_of = defaultdict(set)
 for r in rows:
@@ -102,7 +102,7 @@ print(np.round(wilson(int(ok.sum()), len(ok)), 3))
 
 # %% Listing 2.8: Loading the hosted model's recorded answers
 BASE = ("https://raw.githubusercontent.com/benman1/"
-        "deterministic-ai-workshop/main/data/llm/")
+        "deterministic-ai/main/data/llm/")
 fetch = lambda name: urllib.request.urlopen(BASE + name)
 idmap = json.load(fetch("test_id_map.json"))
 said = {idmap[a["id"]]: a["route"]

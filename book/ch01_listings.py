@@ -27,7 +27,7 @@ import urllib.request
 from collections import Counter
 
 URL = ("https://raw.githubusercontent.com/benman1/"
-       "deterministic-ai-workshop/main/data/meridian_triage.jsonl")
+       "deterministic-ai/main/data/meridian_triage.jsonl")
 rows = [json.loads(l) for l in urllib.request.urlopen(URL)]
 splits = ("train", "calibration", "test")
 by = {s: [r for r in rows if r["split"] == s] for s in splits}
@@ -83,7 +83,7 @@ print("escalated:", int((~fast).sum()),
 
 # %% Listing 1.7: The slow tier, recorded answers of a hosted model
 BASE = ("https://raw.githubusercontent.com/benman1/"
-        "deterministic-ai-workshop/main/data/llm/")
+        "deterministic-ai/main/data/llm/")
 
 def fetch(name):
     return urllib.request.urlopen(BASE + name)

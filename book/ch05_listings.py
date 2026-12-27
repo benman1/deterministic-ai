@@ -3,7 +3,7 @@ import json, math, time, urllib.request
 import numpy as np
 
 BASE = ("https://raw.githubusercontent.com/benman1/"
-        "deterministic-ai-workshop/main/data/")
+        "deterministic-ai/main/data/")
 get = lambda name: urllib.request.urlopen(BASE + name)
 rows = [json.loads(l) for l in get("meridian_triage.jsonl")]
 split = {s: [r for r in rows if r["split"] == s]
