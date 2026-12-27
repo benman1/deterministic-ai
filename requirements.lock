@@ -42,6 +42,8 @@ babel==2.19.0
     # via jupyterlab-server
 beautifulsoup4==4.15.0
     # via nbconvert
+captum==0.8.0
+    # via -r requirements.txt
 certifi==2026.11.20
     # via
     #   httpcore
@@ -57,7 +59,9 @@ charset-normalizer==3.5.3
 click==8.5.1
     # via nltk
 cloudpickle==3.1.3
-    # via joblib
+    # via
+    #   joblib
+    #   shap
 colorama==0.4.6 ; sys_platform == 'win32'
     # via
     #   ipython
@@ -256,6 +260,8 @@ langsmith==0.18.2
     # via langchain-core
 lark==1.3.1
     # via rfc3987-syntax
+llvmlite==0.50.0
+    # via numba
 markdown-it-py==4.4.0
     # via
     #   jupytext
@@ -265,7 +271,9 @@ markupsafe==3.0.4
     #   jinja2
     #   nbconvert
 matplotlib==3.11.2
-    # via -r requirements.txt
+    # via
+    #   -r requirements.txt
+    #   captum
 matplotlib-inline==0.2.2
     # via
     #   ipykernel
@@ -313,19 +321,24 @@ nltk==3.10.4
     # via -r requirements.txt
 notebook-shim==0.2.4
     # via jupyterlab
+numba==0.68.1
+    # via shap
 numpy==1.26.4
     # via
     #   -r requirements.txt
     #   accelerate
+    #   captum
     #   contourpy
     #   datasets
     #   evaluate
     #   matplotlib
+    #   numba
     #   pandas
     #   peft
     #   pyarrow
     #   scikit-learn
     #   scipy
+    #   shap
     #   transformers
 ormsgpack==1.13.1
     # via langgraph-checkpoint
@@ -334,6 +347,7 @@ overrides==7.7.0 ; python_full_version < '3.12'
 packaging==26.4
     # via
     #   accelerate
+    #   captum
     #   datasets
     #   evaluate
     #   huggingface-hub
@@ -350,12 +364,14 @@ packaging==26.4
     #   peft
     #   pytest
     #   setfit
+    #   shap
     #   transformers
 pandas==2.3.3
     # via
     #   -r requirements.txt
     #   datasets
     #   evaluate
+    #   shap
 pandocfilters==1.5.1
     # via nbconvert
 parso==0.8.8
@@ -488,11 +504,13 @@ scikit-learn==1.8.0
     #   -r requirements.txt
     #   sentence-transformers
     #   setfit
+    #   shap
 scipy==1.17.1
     # via
     #   -r requirements.txt
     #   scikit-learn
     #   sentence-transformers
+    #   shap
 send2trash==2.2.0
     # via jupyter-server
 sentence-transformers==3.4.1
@@ -503,8 +521,12 @@ setfit==1.2.0
     # via -r requirements.txt
 setuptools==80.10.2
     # via -r requirements.txt
+shap==0.46.0
+    # via -r requirements.txt
 six==1.17.0
     # via rfc3339-validator
+slicer==0.0.8
+    # via shap
 sniffio==1.3.1
     # via langsmith
 soupsieve==2.10 ; python_full_version < '3.11.5'
@@ -529,12 +551,14 @@ torch==2.2.2 ; (python_full_version < '3.13' and platform_machine == 'aarch64' a
     # via
     #   -r requirements.txt
     #   accelerate
+    #   captum
     #   peft
     #   sentence-transformers
 torch==2.2.2+cpu ; (python_full_version >= '3.13' or platform_machine != 'aarch64' or platform_python_implementation != 'CPython') and sys_platform == 'linux' or sys_platform != 'darwin' and sys_platform != 'linux'
     # via
     #   -r requirements.txt
     #   accelerate
+    #   captum
     #   peft
     #   sentence-transformers
 tornado==6.6.2
@@ -546,12 +570,14 @@ tornado==6.6.2
     #   terminado
 tqdm==4.70.2
     # via
+    #   captum
     #   datasets
     #   evaluate
     #   huggingface-hub
     #   nltk
     #   peft
     #   sentence-transformers
+    #   shap
     #   transformers
 traitlets==5.16.1
     # via
