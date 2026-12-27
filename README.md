@@ -59,7 +59,7 @@ The repository also holds the notebooks of two Packt live workshops built on the
 | *Deterministic AI on CPUs: Build low-latency LLM workflows* | 30 October 2026 | 00 to 19 | [workshops/deterministic-ai-on-cpus](workshops/deterministic-ai-on-cpus/README.md) |
 | *Build and Run a Private, Local LLM System: Quantized, Offline and Auditable* | 12 December 2026 | 29 and 30, `private_local_llm/` | [workshops/private-local-llm](workshops/private-local-llm/README.md) |
 
-## Colab notebooks
+## GPU experiments
 
 `colab/` holds two GPU experiments (a fine-tuned student for notebook 18, and a comparison of repairs for a small model that loops while thinking). See `colab/README.md`; they are untested on a Colab GPU.
 
