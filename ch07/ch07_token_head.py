@@ -4,7 +4,7 @@ Trains on the 200 labeled training messages in data/meridian_fields.jsonl
 and scores the 200 test messages with the same strict span F1 as
 Listing 7.11. Run from the repository root:
 
-    python book/ch07_token_head.py
+    python ch07/ch07_token_head.py
 
 About a minute of training on a laptop CPU (four threads).
 """

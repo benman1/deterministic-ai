@@ -3,7 +3,7 @@
 Encodes all 1,200 messages with klpeng/uce-gemma (Apache-2.0) as binary concept vectors,
 fits logistic regression on the training split, picks C on the calibration split, scores the
 test split once, and prints the four concepts with the largest weight per route.
-Run: python book/ch07_concept_probe.py  (about four minutes on an M2 CPU; downloads the model once).
+Run: python ch07/ch07_concept_probe.py  (about four minutes on an M2 CPU; downloads the model once).
 """
 import sys, json, time, urllib.request
 import numpy as np

@@ -5,6 +5,22 @@ Companion code for two Packt live workshops and for the book *Deterministic by D
 - *Deterministic AI on CPUs: Build low-latency LLM workflows* (30 October 2026): notebooks 00 to 19 (several also produce numbers the second workshop quotes). You build one claims-and-triage router for **Meridian**, a fictional travel company, on a laptop CPU: a small encoder decides, a conformal gate checks, a LangGraph state machine acts, and an LLM sees only the messages the gate refuses.
 - *Build and Run a Private, Local LLM System: Quantized, Offline and Auditable* (12 December 2026): notebooks 29 and 30, the `private_local_llm` package, `cost_sheet.py` and the airlock check. You quantize a model, gate it for release, run the same router with the network off and keep a hash-chained record of every decision. Jump to [the section below](#private-local-llm-workshop-12-december-2026).
 
+## Book chapters
+
+Each chapter of *Deterministic by Design* has a folder with its numbered listings, as a script and as a notebook with the saved output, and a README that names the workshop notebooks the chapter cites:
+
+| Chapter | Folder |
+| --- | --- |
+| 1. Reliable AI by design: deterministic scaffolding and the complexity pyramid | [`ch01/`](ch01/) |
+| 2. Evaluation first: measuring AI systems with honest uncertainty | [`ch02/`](ch02/) |
+| 3. The small-model landscape: encoders, embeddings and compact LLMs | [`ch03/`](ch03/) |
+| 4. Fine-tuning encoders with classification and scoring heads | [`ch04/`](ch04/) |
+| 5. Zero-shot routing, selection and contrastive adaptation | [`ch05/`](ch05/) |
+| 6. Calibration, conformal prediction and knowing when not to answer | [`ch06/`](ch06/) |
+| 7. Controllable and explainable decisions | [`ch07/`](ch07/) |
+
+Run a chapter from the repository root with `python run_listings.py ch07/ch07_listings.py ch07/ch07_listings.ipynb`. The workshop notebooks below stay at the root.
+
 ## Setup
 
 ```bash
