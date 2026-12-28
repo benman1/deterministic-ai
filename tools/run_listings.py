@@ -1,6 +1,6 @@
 """Run a listings file cell by cell and save an executed notebook.
 
-Usage: python run_listings.py ch01/ch01_listings.py ch01/ch01_listings.ipynb
+Usage: python tools/run_listings.py chapters/ch01/ch01_listings.py chapters/ch01/ch01_listings.ipynb
 Cells start with a line "# %% Listing N.M: title". Each cell prints its
 output as it runs; the notebook keeps the output next to the code.
 """
