@@ -13,8 +13,11 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parent
+_REPO = Path(__file__).resolve().parents[2]
+ROOT = _REPO if (_REPO / "data").is_dir() else Path.cwd()
 DATA = ROOT / "data" / "meridian_triage.jsonl"
+DATA_URL = ("https://raw.githubusercontent.com/benman1/deterministic-ai/"
+            "main/data/meridian_triage.jsonl")
 SEED = 20261030
 
 ROUTES = [
@@ -32,7 +35,12 @@ ROUTE_ID = {r: i for i, r in enumerate(ROUTES)}
 
 def load(split: str | None = None) -> list[dict]:
     """Return the Meridian rows, optionally one of train / calibration / test."""
-    rows = [json.loads(line) for line in DATA.read_text().splitlines()]
+    if DATA.exists():
+        text = DATA.read_text()
+    else:
+        import urllib.request
+        text = urllib.request.urlopen(DATA_URL).read().decode()
+    rows = [json.loads(line) for line in text.splitlines()]
     return [r for r in rows if split is None or r["split"] == split]
 
 
