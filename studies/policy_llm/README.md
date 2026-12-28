@@ -1,0 +1,3 @@
+# Policy study: can a small LLM apply a written policy?
+
+The 300 refund cases (`policy_llm_cases.py`) and the 100 cases of the 49-rule policy (`policy_llm_long.py`) come from workshop notebook 07. Qwen3-0.6B and Qwen3-1.7B answer them directly (`policy_llm_run.py`), after naming the rule (`policy_llm_reason.py`) and by first-token probability (`policy_llm_firsttoken.py`); hosted models answer them through OpenRouter (`policy_llm_hosted.py`). The summary scripts write the blocks of `data/results/RESULTS_policy_llm.md` and `data/results/RESULTS_policy_reason.md`. The `refund_*` and `null_confidence_probe.py` scripts are the extraction probes. The scripts reuse the generation and timing helpers in `../faithfulness/`.

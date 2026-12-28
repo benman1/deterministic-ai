@@ -1,6 +1,6 @@
 """Does constrained generation lift accuracy on the one-word refund test (slide: 'Told the five refund rules, both small models answered full')?
 Same 150 bookings (ids 0 to 149 of data/results/26_policy_llm/cases.jsonl), same prompt.txt, Qwen3-0.6B 8-bit on llama.cpp. The reply is forced by a grammar to be exactly full, partial or deny.
-Run: .venv/bin/python refund_constrained_run.py   (one line per booking, flushed)"""
+Run: .venv/bin/python studies/policy_llm/refund_constrained_run.py   (one line per booking, flushed)"""
 import json, os, subprocess, sys, time, urllib.request
 from collections import Counter
 from pathlib import Path

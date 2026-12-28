@@ -5,8 +5,8 @@
 files, never the notebook, so every system sees the same words and the plain function's outcome
 travels with each case.
 
-    ~/ncm-study/.venv/bin/python policy_llm_run.py --n 20
-    ~/ncm-study/.venv/bin/python policy_llm_run.py --start 20 --end 150 --resume   # task 3.1: ids 20 to 149
+    ~/ncm-study/.venv/bin/python studies/policy_llm/policy_llm_run.py --n 20
+    ~/ncm-study/.venv/bin/python studies/policy_llm/policy_llm_run.py --start 20 --end 150 --resume   # task 3.1: ids 20 to 149
 
 It must run under the interpreter of `~/ncm-study/.venv` (torch 2.2.2, transformers 4.55), the one
 `qwen_generate.py` uses. The module imports only the standard library at the top, so the tests run under

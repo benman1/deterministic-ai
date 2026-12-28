@@ -1,7 +1,7 @@
 """Refund extraction probe, step 1: draw booking specs (the facts) and the outcome code gives for each.
 The messages that state these facts are written separately (messages.jsonl). 
-    .venv/bin/python refund_extraction_specs.py          # the first 60 specs (seed 20261210): 48 complete, 12 leave one fact out
-    .venv/bin/python refund_extraction_specs.py --more   # 240 more (seed 20261211), ids 60 to 299: 192 complete, 48 leave one fact out
+    .venv/bin/python studies/policy_llm/refund_extraction_specs.py          # the first 60 specs (seed 20261210): 48 complete, 12 leave one fact out
+    .venv/bin/python studies/policy_llm/refund_extraction_specs.py --more   # 240 more (seed 20261211), ids 60 to 299: 192 complete, 48 leave one fact out
 """
 import json, random, sys
 from datetime import date, timedelta

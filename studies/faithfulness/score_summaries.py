@@ -5,15 +5,15 @@ the human reference summary (the control). This script reads the three summary f
 each summary with the scorer that task 2.2 checked against human labels (`score_faithfulness.py`), and writes
 one JSON line per (system, document).
 
-    ~/ncm-study/.venv/bin/python score_summaries.py --n 5                # a probe: documents 0 to 4, four systems
-    ~/ncm-study/.venv/bin/python score_summaries.py --start 5 --resume   # the rest
-    python score_summaries.py --check                                    # one row per (system, document)?
+    ~/ncm-study/.venv/bin/python studies/faithfulness/score_summaries.py --n 5                # a probe: documents 0 to 4, four systems
+    ~/ncm-study/.venv/bin/python studies/faithfulness/score_summaries.py --start 5 --resume   # the rest
+    python studies/faithfulness/score_summaries.py --check                                    # one row per (system, document)?
 
 It must run under the interpreter of `~/ncm-study/.venv` (torch 2.2.2). The module imports only the standard
 library at the top, so the tests run under the workshop interpreter with a fake scorer.
 
 The precondition
-    Before anything is loaded the script runs the check of `python score_faithfulness.py decide --check`
+    Before anything is loaded the script runs the check of `python studies/faithfulness/score_faithfulness.py decide --check`
     (task 2.3): the validation file must say the scorer is usable and the notes file must hold the decision
     line. If either fails the script stops. There is no flag to skip it.
 

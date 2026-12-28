@@ -7,8 +7,8 @@ The same cases, the same prompt and the same reading of a reply as the Qwen runs
 `data/results/25_workflow_authoring/openrouter_models.json` (the list `docs/openrouter_baseline_plan.md` used); the file is read,
 never written. The client, the key handling, the 3.5 s pacing and the daily budget are `openrouter_client.py`'s.
 
-    .venv/bin/python policy_llm_hosted.py --n 2 --daily-limit 1000                    # a probe: 2 cases on every model
-    .venv/bin/python policy_llm_hosted.py --start 0 --end 150 --daily-limit 950       # the 150 cases of task 3.1
+    .venv/bin/python studies/policy_llm/policy_llm_hosted.py --n 2 --daily-limit 1000                    # a probe: 2 cases on every model
+    .venv/bin/python studies/policy_llm/policy_llm_hosted.py --start 0 --end 150 --daily-limit 950       # the 150 cases of task 3.1
 
 How it differs from the Qwen runs, and why
     A fixed model per row. `openrouter_run.py` rotates a case over models; here each model is asked each case itself, so

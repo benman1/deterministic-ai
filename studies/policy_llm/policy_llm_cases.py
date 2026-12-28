@@ -5,8 +5,8 @@ The policy, the plain function and the Z3 check are the ones in notebook 07 (`07
 This script reads that notebook's code cells, so the rules are not copied by hand and cannot drift from
 what the notebook checks. The notebook itself is never written to.
 
-    .venv/bin/python policy_llm_cases.py            # build and write the files below
-    .venv/bin/python policy_llm_cases.py --check    # rebuild in memory, compare with the files on disk
+    .venv/bin/python studies/policy_llm/policy_llm_cases.py            # build and write the files below
+    .venv/bin/python studies/policy_llm/policy_llm_cases.py --check    # rebuild in memory, compare with the files on disk
 
 Files written to `data/results/26_policy_llm/`
     cases.jsonl      one JSON object per case, in the order a run reads them

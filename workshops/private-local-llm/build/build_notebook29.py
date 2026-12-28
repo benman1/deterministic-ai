@@ -1,5 +1,5 @@
 """Build and run 29_quantize_and_gate_a_local_llm.ipynb: what quantization does, what it cost on the 200 Meridian messages (recorded runs), a release gate for a quantized build,
-and a live test of constrained output against a local llama-server. Run from the repo root: .venv/bin/python build_notebook29.py"""
+and a live test of constrained output against a local llama-server. Run from the repo root: .venv/bin/python workshops/private-local-llm/build/build_notebook29.py"""
 import nbformat
 from nbclient import NotebookClient
 

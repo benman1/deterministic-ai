@@ -4,9 +4,9 @@ Code for this chapter of *Deterministic by Design*. `ch06_listings.ipynb` holds 
 
 | Notebook | What it covers | Colab | Kaggle |
 |---|---|---|---|
-| [ch06_listings.ipynb](ch06_listings.ipynb) | All listings of chapter 6, in book order | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/ch06/ch06_listings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
-| [14_perplexity_gate.ipynb](../14_perplexity_gate.ipynb) | Workshop notebook the chapter cites: 14 Perplexity as a gate: what a small language model's surprise can and cannot flag | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/14_perplexity_gate.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
-| [15_similarity_vs_relevance.ipynb](../15_similarity_vs_relevance.ipynb) | Workshop notebook the chapter cites: 15 Similar is not relevant: what a sentence transformer ranks and what a cross-encoder decides | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/15_similarity_vs_relevance.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
+| [ch06_listings.ipynb](ch06_listings.ipynb) | All listings of chapter 6, in book order | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/chapters/ch06/ch06_listings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
+| [14_perplexity_gate.ipynb](../../workshops/deterministic-ai-on-cpus/notebooks/14_perplexity_gate.ipynb) | Workshop notebook the chapter cites: 14 Perplexity as a gate: what a small language model's surprise can and cannot flag | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/workshops/deterministic-ai-on-cpus/notebooks/14_perplexity_gate.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
+| [15_similarity_vs_relevance.ipynb](../../workshops/deterministic-ai-on-cpus/notebooks/15_similarity_vs_relevance.ipynb) | Workshop notebook the chapter cites: 15 Similar is not relevant: what a sentence transformer ranks and what a cross-encoder decides | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/workshops/deterministic-ai-on-cpus/notebooks/15_similarity_vs_relevance.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
 
 ## Listings by section
 
@@ -18,17 +18,17 @@ Code for this chapter of *Deterministic by Design*. `ch06_listings.ipynb` holds 
 
 ## Running the code
 
-**Locally**, from the repository root after the setup in the [main README](../README.md): `python run_listings.py ch06/ch06_listings.py ch06/ch06_listings.ipynb` reruns every listing and saves the outputs, or open the notebook in Jupyter and run all cells.
+**Locally**, from the repository root after the setup in the [main README](../../README.md): `python tools/run_listings.py chapters/ch06/ch06_listings.py chapters/ch06/ch06_listings.ipynb` reruns every listing and saves the outputs, or open the notebook in Jupyter and run all cells.
 
 **In Colab**, click the badge. Colab already has the packages this notebook needs. Colab's library versions are newer than the ones pinned in `requirements.txt` (torch 2.2.2 has no wheel for Colab's Python), so timings and the last digits of some numbers can differ from the saved outputs. We have not run the notebooks on Colab ourselves.
 
-The workshop notebooks import `meridian.py` and read `data/` from the repository, so in Colab start them with `!git clone https://github.com/benman1/deterministic-ai` and `%cd deterministic-ai`, then `!pip install -q z3-solver` if the notebook uses the solver.
+The workshop notebooks import the repository's `meridian` package and read `data/`, so in Colab start them with `!git clone https://github.com/benman1/deterministic-ai`, `%cd deterministic-ai` and `!pip install -q .`, then `!pip install -q z3-solver` if the notebook uses the solver.
 
 **In Kaggle**, click the badge, then choose **File**, **Import Notebook**, **GitHub**, and paste the notebook's GitHub address:
 
-- `https://github.com/benman1/deterministic-ai/blob/main/ch06/ch06_listings.ipynb`
-- `https://github.com/benman1/deterministic-ai/blob/main/14_perplexity_gate.ipynb`
-- `https://github.com/benman1/deterministic-ai/blob/main/15_similarity_vs_relevance.ipynb`
+- `https://github.com/benman1/deterministic-ai/blob/main/chapters/ch06/ch06_listings.ipynb`
+- `https://github.com/benman1/deterministic-ai/blob/main/workshops/deterministic-ai-on-cpus/notebooks/14_perplexity_gate.ipynb`
+- `https://github.com/benman1/deterministic-ai/blob/main/workshops/deterministic-ai-on-cpus/notebooks/15_similarity_vs_relevance.ipynb`
 
 ## Runs
 

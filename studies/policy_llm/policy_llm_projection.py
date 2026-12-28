@@ -4,8 +4,8 @@ The rule: if the projected time for 300 cases on both Qwen models exceeds 60 min
 why. The projection comes from the 40 probe rows (cases 0 to 19, both models) in `policy_llm_results.jsonl`, the
 seconds per case that `policy_llm_run.py` measured: seconds per case x number of cases, added over the two models.
 
-    python policy_llm_projection.py            # write (or rewrite) the generated block in RESULTS_policy_llm.md
-    python policy_llm_projection.py --check    # recompute it, compare, exit 1 on any difference
+    python studies/policy_llm/policy_llm_projection.py            # write (or rewrite) the generated block in RESULTS_policy_llm.md
+    python studies/policy_llm/policy_llm_projection.py --check    # recompute it, compare, exit 1 on any difference
 
 Three bases give a seconds-per-case figure for a model:
     median   the middle case time. It is the basis of the rule, because the first case of a run carries the

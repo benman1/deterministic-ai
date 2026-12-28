@@ -6,8 +6,8 @@ the article text the systems read, and gave each summary a label. The labels are
 article passage and the reason for each example. This script checks that file against the data files and writes
 the section of `data/results/RESULTS_ncm_faithfulness.md` between its own two marker lines:
 
-    python ncm_faithfulness_examples.py            # check the reading, write the section
-    python ncm_faithfulness_examples.py --check    # recompute the section, compare, exit 1 on any difference
+    python studies/faithfulness/ncm_faithfulness_examples.py            # check the reading, write the section
+    python studies/faithfulness/ncm_faithfulness_examples.py --check    # recompute the section, compare, exit 1 on any difference
 
 What it checks before it writes (any failure stops the run and writes nothing)
     * The reading holds exactly one entry for each of the four systems and each of documents 0 to 19.
@@ -295,7 +295,7 @@ def render_section(reading: dict, entries: dict[tuple[str, int], dict], src: Sou
            f"(documents {FIRST_DOCUMENT} to {last} in file order, fixed before any summary was read) for each of the four "
            f"systems, {len(SYSTEMS) * n} summaries, against the article text the systems read (the first 512 GPT-2 tokens). "
            f"Every label below is that one reader's judgement. The labels are in `ai_reading_first20.json`, one entry per "
-           f"summary; `python ncm_faithfulness_examples.py --check` recomputes this section from that file and the data files, "
+           f"summary; `python studies/faithfulness/ncm_faithfulness_examples.py --check` recomputes this section from that file and the data files, "
            f"and fails if a quoted summary, claim or passage is not in them.", "",
            "How the labels were given:", "",
            "* **unsupported:** the summary states a name, number, date, place, role, event, cause, attribution or direction "

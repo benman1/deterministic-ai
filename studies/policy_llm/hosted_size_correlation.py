@@ -1,7 +1,7 @@
 """Rank correlation of accuracy with model size for the refund test (slide "Accuracy rose with size ...").
 Points: nine free hosted models (reasoning allowed, 1,024 or 2,048 tokens) and the two local Qwen3 models (one word, 32 tokens).
 Sizes are total parameters in billions (from the model pages). Spearman rho on log10(size) against the share of bookings right.
-'Empty replies left out' divides by the replies that had text (nemotron-3-ultra: 111 of 111). Run: python3 hosted_size_correlation.py
+'Empty replies left out' divides by the replies that had text (nemotron-3-ultra: 111 of 111). Run: python3 studies/policy_llm/hosted_size_correlation.py
 Source of the counts: data/results/RESULTS_policy_llm.md (hosted table) and data/results/26_policy_llm/policy_llm_results.jsonl."""
 import json, numpy as np
 from pathlib import Path

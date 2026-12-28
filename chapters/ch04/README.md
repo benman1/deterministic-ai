@@ -4,7 +4,7 @@ Code for this chapter of *Deterministic by Design*. `ch04_listings.ipynb` holds 
 
 | Notebook | What it covers | Colab | Kaggle |
 |---|---|---|---|
-| [ch04_listings.ipynb](ch04_listings.ipynb) | All listings of chapter 4, in book order | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/ch04/ch04_listings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
+| [ch04_listings.ipynb](ch04_listings.ipynb) | All listings of chapter 4, in book order | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/chapters/ch04/ch04_listings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
 
 ## Listings by section
 
@@ -16,13 +16,13 @@ Code for this chapter of *Deterministic by Design*. `ch04_listings.ipynb` holds 
 
 ## Running the code
 
-**Locally**, from the repository root after the setup in the [main README](../README.md): `python run_listings.py ch04/ch04_listings.py ch04/ch04_listings.ipynb` reruns every listing and saves the outputs, or open the notebook in Jupyter and run all cells.
+**Locally**, from the repository root after the setup in the [main README](../../README.md): `python tools/run_listings.py chapters/ch04/ch04_listings.py chapters/ch04/ch04_listings.ipynb` reruns every listing and saves the outputs, or open the notebook in Jupyter and run all cells.
 
 **In Colab**, click the badge. Add a first cell with `!pip install -q peft`, since Colab does not ship these packages. Colab's library versions are newer than the ones pinned in `requirements.txt` (torch 2.2.2 has no wheel for Colab's Python), so timings and the last digits of some numbers can differ from the saved outputs. We have not run the notebooks on Colab ourselves.
 
 **In Kaggle**, click the badge, then choose **File**, **Import Notebook**, **GitHub**, and paste the notebook's GitHub address:
 
-- `https://github.com/benman1/deterministic-ai/blob/main/ch04/ch04_listings.ipynb`
+- `https://github.com/benman1/deterministic-ai/blob/main/chapters/ch04/ch04_listings.ipynb`
 
 ## Runs
 

@@ -1,8 +1,8 @@
 """The reason-first and first-token results of `docs/policy_followup_plan.md` (task 3.1), as recomputable blocks of
 `data/results/RESULTS_policy_reason.md`.
 
-    python policy_reason_summary.py            # write (or rewrite) the generated blocks; a missing file is created
-    python policy_reason_summary.py --check    # recompute them, compare, exit 1 on any difference or any bad row
+    python studies/policy_llm/policy_reason_summary.py            # write (or rewrite) the generated blocks; a missing file is created
+    python studies/policy_llm/policy_reason_summary.py --check    # recompute them, compare, exit 1 on any difference or any bad row
 
 It reads the raw files in `data/results/26_policy_llm/` and writes three blocks, each between its own pair of marker
 lines, so that notes written by hand can sit outside them and survive a rerun:
@@ -653,7 +653,7 @@ def render_all(data: Data) -> dict[str, str]:
 
 TITLE = ("# Reason first and first-token results on the five-rule policy\n\n"
          "Task 3.1 of `docs/policy_followup_plan.md`. The blocks between the marker lines are written by "
-         "`policy_reason_summary.py` from the raw files in `data/results/26_policy_llm/`; `python policy_reason_summary.py "
+         "`policy_reason_summary.py` from the raw files in `data/results/26_policy_llm/`; `python studies/policy_llm/policy_reason_summary.py "
          "--check` recomputes them. Text outside the markers is written by hand.\n")
 
 

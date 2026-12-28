@@ -4,8 +4,8 @@ Code for this chapter of *Deterministic by Design*. `ch05_listings.ipynb` holds 
 
 | Notebook | What it covers | Colab | Kaggle |
 |---|---|---|---|
-| [ch05_listings.ipynb](ch05_listings.ipynb) | All listings of chapter 5, in book order | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/ch05/ch05_listings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
-| [15_similarity_vs_relevance.ipynb](../15_similarity_vs_relevance.ipynb) | Workshop notebook the chapter cites: 15 Similar is not relevant: what a sentence transformer ranks and what a cross-encoder decides | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/15_similarity_vs_relevance.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
+| [ch05_listings.ipynb](ch05_listings.ipynb) | All listings of chapter 5, in book order | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/chapters/ch05/ch05_listings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
+| [15_similarity_vs_relevance.ipynb](../../workshops/deterministic-ai-on-cpus/notebooks/15_similarity_vs_relevance.ipynb) | Workshop notebook the chapter cites: 15 Similar is not relevant: what a sentence transformer ranks and what a cross-encoder decides | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/workshops/deterministic-ai-on-cpus/notebooks/15_similarity_vs_relevance.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
 
 ## Listings by section
 
@@ -17,16 +17,16 @@ Code for this chapter of *Deterministic by Design*. `ch05_listings.ipynb` holds 
 
 ## Running the code
 
-**Locally**, from the repository root after the setup in the [main README](../README.md): `python run_listings.py ch05/ch05_listings.py ch05/ch05_listings.ipynb` reruns every listing and saves the outputs, or open the notebook in Jupyter and run all cells.
+**Locally**, from the repository root after the setup in the [main README](../../README.md): `python tools/run_listings.py chapters/ch05/ch05_listings.py chapters/ch05/ch05_listings.ipynb` reruns every listing and saves the outputs, or open the notebook in Jupyter and run all cells.
 
 **In Colab**, click the badge. Add a first cell with `!pip install -q setfit`, since Colab does not ship these packages. Colab's library versions are newer than the ones pinned in `requirements.txt` (torch 2.2.2 has no wheel for Colab's Python), so timings and the last digits of some numbers can differ from the saved outputs. We have not run the notebooks on Colab ourselves.
 
-The workshop notebooks import `meridian.py` and read `data/` from the repository, so in Colab start them with `!git clone https://github.com/benman1/deterministic-ai` and `%cd deterministic-ai`, then `!pip install -q z3-solver` if the notebook uses the solver.
+The workshop notebooks import the repository's `meridian` package and read `data/`, so in Colab start them with `!git clone https://github.com/benman1/deterministic-ai`, `%cd deterministic-ai` and `!pip install -q .`, then `!pip install -q z3-solver` if the notebook uses the solver.
 
 **In Kaggle**, click the badge, then choose **File**, **Import Notebook**, **GitHub**, and paste the notebook's GitHub address:
 
-- `https://github.com/benman1/deterministic-ai/blob/main/ch05/ch05_listings.ipynb`
-- `https://github.com/benman1/deterministic-ai/blob/main/15_similarity_vs_relevance.ipynb`
+- `https://github.com/benman1/deterministic-ai/blob/main/chapters/ch05/ch05_listings.ipynb`
+- `https://github.com/benman1/deterministic-ai/blob/main/workshops/deterministic-ai-on-cpus/notebooks/15_similarity_vs_relevance.ipynb`
 
 ## Runs
 

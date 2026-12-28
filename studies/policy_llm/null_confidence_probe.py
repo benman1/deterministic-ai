@@ -1,6 +1,6 @@
 """Probe: does the probability the model gives to 'null' separate messages with a fact missing from complete ones?
 Same prompt and schema as refund_extraction_run.py. For each of the four fields, reads the probability mass on tokens that start 'null'
-at the position where the field's value begins (raw softmax, before grammar and sampling). Run: LIMIT=16 python null_confidence_probe.py"""
+at the position where the field's value begins (raw softmax, before grammar and sampling). Run: LIMIT=16 python studies/policy_llm/null_confidence_probe.py"""
 import json, math, os, subprocess, sys, time, urllib.request
 from pathlib import Path
 OUT = Path("data/results/44_refund_extraction")

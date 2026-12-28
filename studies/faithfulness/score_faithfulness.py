@@ -6,13 +6,13 @@ that has not been checked against people is a guess, so this script first runs i
 the AggreFact benchmark, where people labelled each summary as consistent with its article or not, and
 reports how often the scorer agrees with them.
 
-    ~/ncm-study/.venv/bin/python score_faithfulness.py score --split val --limit 20 --out /tmp/probe.jsonl
-    ~/ncm-study/.venv/bin/python score_faithfulness.py score --split val
-    ~/ncm-study/.venv/bin/python score_faithfulness.py score --split test
-    ~/ncm-study/.venv/bin/python score_faithfulness.py score --split test --resume --max-seconds 420   # a slice
-    python score_faithfulness.py summarize
-    python score_faithfulness.py decide            # the plan's rule on scorer_validation.json; exit 1 on STOP
-    python score_faithfulness.py decide --check    # also require that line in docs/ncm_faithfulness_notes.md
+    ~/ncm-study/.venv/bin/python studies/faithfulness/score_faithfulness.py score --split val --limit 20 --out /tmp/probe.jsonl
+    ~/ncm-study/.venv/bin/python studies/faithfulness/score_faithfulness.py score --split val
+    ~/ncm-study/.venv/bin/python studies/faithfulness/score_faithfulness.py score --split test
+    ~/ncm-study/.venv/bin/python studies/faithfulness/score_faithfulness.py score --split test --resume --max-seconds 420   # a slice
+    python studies/faithfulness/score_faithfulness.py summarize
+    python studies/faithfulness/score_faithfulness.py decide            # the plan's rule on scorer_validation.json; exit 1 on STOP
+    python studies/faithfulness/score_faithfulness.py decide --check    # also require that line in docs/ncm_faithfulness_notes.md
 
 It must run under the interpreter of `~/ncm-study/.venv` (torch 2.2.2). The module imports only the
 standard library at the top, so the tests run under the workshop interpreter with a fake scorer.
@@ -378,7 +378,7 @@ def decide(validation: Mapping, expected: Mapping[str, int] | None = None) -> di
         lo, hi = (float(x) for x in test["interval_by_article"])
     except (KeyError, TypeError, ValueError):
         raise UserError("the validation file does not hold a test balanced accuracy with an interval; "
-                        "run `python score_faithfulness.py summarize` first") from None
+                        "run `python studies/faithfulness/score_faithfulness.py summarize` first") from None
     if expected is not None and n != expected["test"]:
         raise UserError(f"the validation file covers {n} test rows, expected {expected['test']}; "
                         f"a partial test split cannot decide (run summarize on the complete files)")
@@ -411,9 +411,9 @@ def require_decision_in_notes(line: str, notes: Path) -> None:
         return
     if any(ln.startswith(DECISION_PREFIX) for ln in found):
         raise UserError(f"{notes} has a '{DECISION_PREFIX}' line that does not match scorer_validation.json; "
-                        "replace it with the output of `python score_faithfulness.py decide`")
+                        "replace it with the output of `python studies/faithfulness/score_faithfulness.py decide`")
     raise UserError(f"{notes} has no line starting '{DECISION_PREFIX}'; add the output of "
-                    "`python score_faithfulness.py decide` (task 2.3)")
+                    "`python studies/faithfulness/score_faithfulness.py decide` (task 2.3)")
 
 
 # ---- the loop --------------------------------------------------------------------------------
@@ -655,11 +655,11 @@ def run_summarize(args, log, expected) -> int:
 def load_validation(path: Path) -> dict:
     """Read scorer_validation.json. Raises UserError, naming the file, when it is missing or not JSON."""
     if not path.is_file():
-        raise UserError(f"validation file not found: {path} (run `python score_faithfulness.py summarize` first)")
+        raise UserError(f"validation file not found: {path} (run `python studies/faithfulness/score_faithfulness.py summarize` first)")
     try:
         return json.loads(path.read_text(encoding="utf-8"))
     except ValueError:
-        raise UserError(f"{path} is not valid JSON; rerun `python score_faithfulness.py summarize`") from None
+        raise UserError(f"{path} is not valid JSON; rerun `python studies/faithfulness/score_faithfulness.py summarize`") from None
 
 
 def require_usable_scorer(validation: Path, notes: Path, expected: Mapping[str, int] | None = EXPECTED) -> str:

@@ -4,8 +4,8 @@ Code for this chapter of *Deterministic by Design*. `ch07_listings.ipynb` holds 
 
 | Notebook | What it covers | Colab | Kaggle |
 |---|---|---|---|
-| [ch07_listings.ipynb](ch07_listings.ipynb) | All listings of chapter 7, in book order | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/ch07/ch07_listings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
-| [07_policy_check.ipynb](../07_policy_check.ipynb) | Workshop notebook the chapter cites: 07 A policy check after the gate: rules as data, a solver that names the rule | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/07_policy_check.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
+| [ch07_listings.ipynb](ch07_listings.ipynb) | All listings of chapter 7, in book order | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/chapters/ch07/ch07_listings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
+| [07_policy_check.ipynb](../../workshops/deterministic-ai-on-cpus/notebooks/07_policy_check.ipynb) | Workshop notebook the chapter cites: 07 A policy check after the gate: rules as data, a solver that names the rule | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/workshops/deterministic-ai-on-cpus/notebooks/07_policy_check.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
 
 ## Listings by section
 
@@ -19,16 +19,16 @@ Other files in this folder: [`ch07_concept_probe.py`](ch07_concept_probe.py), [`
 
 ## Running the code
 
-**Locally**, from the repository root after the setup in the [main README](../README.md): `python run_listings.py ch07/ch07_listings.py ch07/ch07_listings.ipynb` reruns every listing and saves the outputs, or open the notebook in Jupyter and run all cells.
+**Locally**, from the repository root after the setup in the [main README](../../README.md): `python tools/run_listings.py chapters/ch07/ch07_listings.py chapters/ch07/ch07_listings.ipynb` reruns every listing and saves the outputs, or open the notebook in Jupyter and run all cells.
 
 **In Colab**, click the badge. Add a first cell with `!pip install -q z3-solver captum shap gliner geonamescache "langextract[openai]"`, since Colab does not ship these packages. Colab's library versions are newer than the ones pinned in `requirements.txt` (torch 2.2.2 has no wheel for Colab's Python), so timings and the last digits of some numbers can differ from the saved outputs. We have not run the notebooks on Colab ourselves.
 
-The workshop notebooks import `meridian.py` and read `data/` from the repository, so in Colab start them with `!git clone https://github.com/benman1/deterministic-ai` and `%cd deterministic-ai`, then `!pip install -q z3-solver` if the notebook uses the solver.
+The workshop notebooks import the repository's `meridian` package and read `data/`, so in Colab start them with `!git clone https://github.com/benman1/deterministic-ai`, `%cd deterministic-ai` and `!pip install -q .`, then `!pip install -q z3-solver` if the notebook uses the solver.
 
 **In Kaggle**, click the badge, then choose **File**, **Import Notebook**, **GitHub**, and paste the notebook's GitHub address:
 
-- `https://github.com/benman1/deterministic-ai/blob/main/ch07/ch07_listings.ipynb`
-- `https://github.com/benman1/deterministic-ai/blob/main/07_policy_check.ipynb`
+- `https://github.com/benman1/deterministic-ai/blob/main/chapters/ch07/ch07_listings.ipynb`
+- `https://github.com/benman1/deterministic-ai/blob/main/workshops/deterministic-ai-on-cpus/notebooks/07_policy_check.ipynb`
 
 ## Notes
 

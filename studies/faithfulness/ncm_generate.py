@@ -5,8 +5,8 @@ once instead of one token at a time. This script runs the released XSum checkpoi
 `start..end-1` of the XSum test split and writes what the other systems in the study need to read the
 same input: the article text the model saw, next to the summary it wrote.
 
-    ~/ncm-study/.venv/bin/python ncm_generate.py --n 20
-    ~/ncm-study/.venv/bin/python ncm_generate.py --start 20 --end 100 --out other.jsonl
+    ~/ncm-study/.venv/bin/python studies/faithfulness/ncm_generate.py --n 20
+    ~/ncm-study/.venv/bin/python studies/faithfulness/ncm_generate.py --start 20 --end 100 --out other.jsonl
 
 It must run under the interpreter of `~/ncm-study/.venv` (torch 2.2.2, numpy 1.26). The module itself
 imports only the standard library, so the tests run under the workshop interpreter with a fake model.

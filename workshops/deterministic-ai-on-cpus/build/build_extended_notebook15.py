@@ -2,7 +2,7 @@
 
 The new cells read data/results/15_similarity_vs_relevance/scores_extended.jsonl (made by score_extended.py from the questions that build_questions.py
 checks) and need nothing from the earlier cells, so a temporary notebook holds only the new cells, is executed, and its cells are appended with outputs.
-Run from the repo root with .venv/bin/python build_extended_notebook15.py. Rerunnable: it cuts a previous extension first."""
+Run from the repo root with .venv/bin/python workshops/deterministic-ai-on-cpus/build/build_extended_notebook15.py. Rerunnable: it cuts a previous extension first."""
 import copy
 from pathlib import Path
 import nbformat

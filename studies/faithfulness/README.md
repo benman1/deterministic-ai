@@ -1,0 +1,3 @@
+# Faithfulness study: do cheaper summaries stay faithful?
+
+`ncm_generate.py` writes summaries from the released NCM checkpoint on XSum test documents, `qwen_generate.py` from Qwen3-0.6B and Qwen3-1.7B, and `reference_control.py` scores the human reference summaries as a control. `score_faithfulness.py` is the sentence scorer, checked against human labels before use, and `score_summaries.py` applies it to every summary. `ncm_faithfulness_summary.py` and `ncm_faithfulness_examples.py` write `data/results/RESULTS_ncm_faithfulness.md`. The NCM runs need the separate environment named in that file.

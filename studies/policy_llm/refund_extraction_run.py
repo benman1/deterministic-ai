@@ -1,7 +1,7 @@
 """Refund extraction probe, step 2. Two ways to get a refund outcome from 60 messy messages, on one local model (Qwen3-0.6B 8-bit, llama.cpp, schema-constrained):
   A. the model extracts four facts as typed fields, code applies the rules (decide() in refund_extraction_specs.py)
   B. the model gets the five rules and the message and answers full, partial, deny or ask
-Needs data/results/44_refund_extraction/{specs,messages}.jsonl. Run: .venv/bin/python refund_extraction_run.py   (prints one line per message, flushed)"""
+Needs data/results/44_refund_extraction/{specs,messages}.jsonl. Run: .venv/bin/python studies/policy_llm/refund_extraction_run.py   (prints one line per message, flushed)"""
 import json, os, subprocess, sys, time, urllib.request
 from pathlib import Path
 sys.path.insert(0, ".")

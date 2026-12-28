@@ -3,8 +3,8 @@
 A model call that answers the same question twice is paid for twice. This module counts how often
 that happens in a file of messages, so a reader can find the number for their own traffic.
 
-    .venv/bin/python dupe_share.py messages.csv --column text
-    .venv/bin/python dupe_share.py messages.jsonl --column text
+    .venv/bin/python studies/state_gate/dupe_share.py messages.csv --column text
+    .venv/bin/python studies/state_gate/dupe_share.py messages.jsonl --column text
 
 What it counts
     Two messages are the same when their normalized text is equal. Normalizing means: lowercase,

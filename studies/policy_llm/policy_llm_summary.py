@@ -1,7 +1,7 @@
 """The accuracy results of `docs/policy_llm_plan.md` (task 4.1), as recomputable blocks of `RESULTS_policy_llm.md`.
 
-    python policy_llm_summary.py            # write (or rewrite) the three generated blocks in RESULTS_policy_llm.md
-    python policy_llm_summary.py --check    # recompute them, compare, exit 1 on any difference
+    python studies/policy_llm/policy_llm_summary.py            # write (or rewrite) the three generated blocks in RESULTS_policy_llm.md
+    python studies/policy_llm/policy_llm_summary.py --check    # recompute them, compare, exit 1 on any difference
 
 It reads the raw files in `data/results/26_policy_llm/` and writes three blocks, each between its own pair of marker
 lines, so that `policy_llm_projection.py` (task 2.2) keeps its block in the same file:

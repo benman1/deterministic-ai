@@ -3,7 +3,7 @@
 Each pair has two documents that differ only by a negation, and two queries, one per document.
 A ranker is right on a pair only if it ranks the matching document first for BOTH queries
 (the "paired accuracy" of Weller et al., NevIR, arXiv:2305.07614). Random ranking scores 25%.
-Run from the repo root:  python negation_probe.py
+Run from the repo root:  python studies/robustness/negation_probe.py
 """
 import json, math, os, sys, time
 os.environ.setdefault("HF_HUB_OFFLINE", "1")

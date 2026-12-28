@@ -5,15 +5,15 @@ human reference summary (the control). `score_summaries.py` scored every summary
 `scores.jsonl`. This script turns that file and the three summary files into the table of
 `data/results/RESULTS_ncm_faithfulness.md`:
 
-    ~/ncm-study/.venv/bin/python ncm_faithfulness_summary.py            # write the generated block
-    ~/ncm-study/.venv/bin/python ncm_faithfulness_summary.py --check    # recompute it, compare, exit 1 on any difference
+    ~/ncm-study/.venv/bin/python studies/faithfulness/ncm_faithfulness_summary.py            # write the generated block
+    ~/ncm-study/.venv/bin/python studies/faithfulness/ncm_faithfulness_summary.py --check    # recompute it, compare, exit 1 on any difference
 
 It must run under the interpreter of `~/ncm-study/.venv`: ROUGE-L needs `rouge_score` and the token counts need the
 GPT-2 tokenizer. The module imports only the standard library at the top, so the tests run under the workshop
 interpreter with a fake ROUGE-L and a fake token counter.
 
 The precondition
-    Before anything is read the script runs the check of `python score_faithfulness.py decide --check` (task 2.3):
+    Before anything is read the script runs the check of `python studies/faithfulness/score_faithfulness.py decide --check` (task 2.3):
     the validation file must say the scorer is usable and the notes file must hold the decision line. If either
     fails the script stops. There is no flag to skip it.
 
@@ -83,7 +83,7 @@ END = "<!-- END GENERATED -->"
 HEADER = (
     "# NCM against small autoregressive models: unsupported claims on XSum\n\n"
     "Results of `docs/ncm_faithfulness_plan.md`. The block between the two markers below is written by "
-    "`ncm_faithfulness_summary.py` from `scores.jsonl` and the three summary files; `python ncm_faithfulness_summary.py "
+    "`ncm_faithfulness_summary.py` from `scores.jsonl` and the three summary files; `python studies/faithfulness/ncm_faithfulness_summary.py "
     "--check` recomputes it and fails if any number in it was edited by hand. Text outside the markers is written by hand "
     "(tasks 4.3 to 4.5).\n\n")
 

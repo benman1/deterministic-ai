@@ -1,6 +1,6 @@
 """Build and run 19_checking_claims_and_escalating.ipynb: the three probes of 4 to 5 December 2026 (29 claim splitting, 30 trigger audit, 31 agent-step cascade).
 Every code cell recomputes its numbers from the recorded files under data/results/ (no model is called), and the last cell of each section checks the result against
-the analysis.out the probe wrote. Run from the repo root: .venv/bin/python build_notebook19.py"""
+the analysis.out the probe wrote. Run from the repo root: .venv/bin/python workshops/deterministic-ai-on-cpus/build/build_notebook19.py"""
 from pathlib import Path
 import nbformat
 from nbclient import NotebookClient

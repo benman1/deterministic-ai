@@ -17,7 +17,7 @@ For comparison, notebook 08's ProtectAI classifier flagged 56 of 96 injected and
 
 ## Run
 `nemoguardrails==0.25.0` needs `onnxruntime`, which has no wheel for this Intel Mac, so it was installed with `--no-deps` plus the other requirements, `presidio-analyzer`, `presidio-anonymizer`, `yara-python` and the spaCy model `en_core_web_lg`. The jailbreak run used a separate environment with torch 2.2.2 and transformers.
-1. `python nemo_guardrails_probe/make_inputs.py` (workshop environment, repository root)
+1. `python studies/robustness/nemo_guardrails_probe/make_inputs.py` (workshop environment, repository root)
 2. From this folder: `python pii_probe.py`, `python yara_probe.py`, `python net_probe.py`, `python jb_run.py` (writes `jb_scores_None.json`; `jb_scores.json` is our saved run).
 
 ## Booking ids set aside before masking (12 Dec 2026, reply to a LinkedIn comment)

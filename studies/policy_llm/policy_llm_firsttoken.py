@@ -7,8 +7,8 @@ the model or follows from how the prompt lists the outcomes. For each case and e
 first token. The reply of a one-word prompt starts with that token, so the number says how sure the model is of its
 first word before it has written anything.
 
-    ~/ncm-study/.venv/bin/python policy_llm_firsttoken.py --n 5 --system qwen3-1.7b    # a small first run
-    ~/ncm-study/.venv/bin/python policy_llm_firsttoken.py --resume                    # ids 0 to 149, both models
+    ~/ncm-study/.venv/bin/python studies/policy_llm/policy_llm_firsttoken.py --n 5 --system qwen3-1.7b    # a small first run
+    ~/ncm-study/.venv/bin/python studies/policy_llm/policy_llm_firsttoken.py --resume                    # ids 0 to 149, both models
 
 Results go to `data/results/26_policy_llm/policy_firsttoken_results.jsonl` (`--out`). Run it under the interpreter of
 `~/ncm-study/.venv` (torch 2.2.2, transformers 4.55). The module imports only the standard library at the top, so

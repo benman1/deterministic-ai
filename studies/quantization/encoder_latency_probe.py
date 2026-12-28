@@ -1,7 +1,7 @@
 """Latency of the fp32 and int8 (dynamic) bge-small encoder, one message at a time, with raw times kept.
 Alternates the two versions message by message so load drift hits both equally.
 Prints mean with a bootstrap 95% interval, median with the interquartile range, and the paired difference.
-Run when the machine is quiet:  .venv/bin/python encoder_latency_probe.py
+Run when the machine is quiet:  .venv/bin/python studies/quantization/encoder_latency_probe.py
 """
 import json, time, os
 import numpy as np, torch

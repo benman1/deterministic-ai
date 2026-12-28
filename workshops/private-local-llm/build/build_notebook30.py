@@ -1,6 +1,6 @@
 """Build and run 30_offline_and_auditable_run.ipynb: the encoder-first cascade with a local llama.cpp server, run with outbound connections blocked, with records.
 Parts A, B and C of the workshop's second hands-on block. It starts a real llama-server on 127.0.0.1 (needs local_llm_bin/llama-b12318 and local_llm_bin/Qwen3-0.6B-Q8_0.gguf,
-see the README) and writes data/results/43_offline_and_auditable_run/. Run from the repo root: .venv/bin/python build_notebook30.py"""
+see the README) and writes data/results/43_offline_and_auditable_run/. Run from the repo root: .venv/bin/python workshops/private-local-llm/build/build_notebook30.py"""
 import nbformat
 from nbclient import NotebookClient
 

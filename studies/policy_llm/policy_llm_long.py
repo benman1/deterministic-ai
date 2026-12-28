@@ -5,8 +5,8 @@ Task 1.1 fixed 300 cases for the five-rule policy. This script does the same for
 band (4) and flexible or standard fare (2), and rule G49, one narrow rule added at the end. Like `policy_llm_cases.py` it
 reads the notebook's code cells, so the rules are not copied by hand, and it never writes to the notebook.
 
-    .venv/bin/python policy_llm_long.py            # build and write the files below
-    .venv/bin/python policy_llm_long.py --check    # rebuild in memory, compare with the files on disk
+    .venv/bin/python studies/policy_llm/policy_llm_long.py            # build and write the files below
+    .venv/bin/python studies/policy_llm/policy_llm_long.py --check    # rebuild in memory, compare with the files on disk
 
 Files written to `data/results/26_policy_llm/`
     long_cases.jsonl       one JSON object per case, in the order a run reads them

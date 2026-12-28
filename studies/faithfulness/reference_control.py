@@ -5,9 +5,9 @@ a person, is run through the same scorer as a fourth row. If the scorer marks ma
 unsupported, the figure for the three models has to be read against that floor: the scorer is a proxy, and
 a human-written reference is not guaranteed to be supported by the article. This script writes those rows.
 
-    ~/ncm-study/.venv/bin/python reference_control.py --n 20
-    ~/ncm-study/.venv/bin/python reference_control.py --start 20 --end 100 --resume
-    python reference_control.py --check          # same indices in all four files? (needs no tokenizer)
+    ~/ncm-study/.venv/bin/python studies/faithfulness/reference_control.py --n 20
+    ~/ncm-study/.venv/bin/python studies/faithfulness/reference_control.py --start 20 --end 100 --resume
+    python studies/faithfulness/reference_control.py --check          # same indices in all four files? (needs no tokenizer)
 
 It must run under the interpreter of `~/ncm-study/.venv` to write rows (it needs omegaconf and transformers,
 for NCM's config and the GPT-2 tokenizer). `--check` and the tests need only the standard library.

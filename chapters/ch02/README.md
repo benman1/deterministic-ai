@@ -4,8 +4,8 @@ Code for this chapter of *Deterministic by Design*. `ch02_listings.ipynb` holds 
 
 | Notebook | What it covers | Colab | Kaggle |
 |---|---|---|---|
-| [ch02_listings.ipynb](ch02_listings.ipynb) | All listings of chapter 2, in book order | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/ch02/ch02_listings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
-| [17_grounding_checkers.ipynb](../17_grounding_checkers.ipynb) | Workshop notebook the chapter cites: 17 Is the claim still true? Small checkers that tell a stale rule from a current one | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/17_grounding_checkers.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
+| [ch02_listings.ipynb](ch02_listings.ipynb) | All listings of chapter 2, in book order | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/chapters/ch02/ch02_listings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
+| [17_grounding_checkers.ipynb](../../workshops/deterministic-ai-on-cpus/notebooks/17_grounding_checkers.ipynb) | Workshop notebook the chapter cites: 17 Is the claim still true? Small checkers that tell a stale rule from a current one | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/workshops/deterministic-ai-on-cpus/notebooks/17_grounding_checkers.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
 
 ## Listings by section
 
@@ -17,16 +17,16 @@ Code for this chapter of *Deterministic by Design*. `ch02_listings.ipynb` holds 
 
 ## Running the code
 
-**Locally**, from the repository root after the setup in the [main README](../README.md): `python run_listings.py ch02/ch02_listings.py ch02/ch02_listings.ipynb` reruns every listing and saves the outputs, or open the notebook in Jupyter and run all cells.
+**Locally**, from the repository root after the setup in the [main README](../../README.md): `python tools/run_listings.py chapters/ch02/ch02_listings.py chapters/ch02/ch02_listings.ipynb` reruns every listing and saves the outputs, or open the notebook in Jupyter and run all cells.
 
 **In Colab**, click the badge. Colab already has the packages this notebook needs. Colab's library versions are newer than the ones pinned in `requirements.txt` (torch 2.2.2 has no wheel for Colab's Python), so timings and the last digits of some numbers can differ from the saved outputs. We have not run the notebooks on Colab ourselves.
 
-The workshop notebooks import `meridian.py` and read `data/` from the repository, so in Colab start them with `!git clone https://github.com/benman1/deterministic-ai` and `%cd deterministic-ai`, then `!pip install -q z3-solver` if the notebook uses the solver.
+The workshop notebooks import the repository's `meridian` package and read `data/`, so in Colab start them with `!git clone https://github.com/benman1/deterministic-ai`, `%cd deterministic-ai` and `!pip install -q .`, then `!pip install -q z3-solver` if the notebook uses the solver.
 
 **In Kaggle**, click the badge, then choose **File**, **Import Notebook**, **GitHub**, and paste the notebook's GitHub address:
 
-- `https://github.com/benman1/deterministic-ai/blob/main/ch02/ch02_listings.ipynb`
-- `https://github.com/benman1/deterministic-ai/blob/main/17_grounding_checkers.ipynb`
+- `https://github.com/benman1/deterministic-ai/blob/main/chapters/ch02/ch02_listings.ipynb`
+- `https://github.com/benman1/deterministic-ai/blob/main/workshops/deterministic-ai-on-cpus/notebooks/17_grounding_checkers.ipynb`
 
 ## Runs
 

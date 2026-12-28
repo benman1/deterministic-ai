@@ -2,7 +2,7 @@
 
 Part 2's code cells need the first half's setup (cells 2, 4 and 6: data, embeddings, helpers, teacher labels). This script builds a temporary
 notebook from those three cells plus the new cells, executes it, and appends only the new cells, with their outputs, to the original notebook.
-Part 1's stored outputs are left as they are. Run from the repo root: python build_part2_notebook18.py   (needs the enc_*.json records)"""
+Part 1's stored outputs are left as they are. Run from the repo root: python workshops/deterministic-ai-on-cpus/build/build_part2_notebook18.py   (needs the enc_*.json records)"""
 import copy
 import json
 import sys

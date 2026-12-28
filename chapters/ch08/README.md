@@ -4,8 +4,8 @@ Code for this chapter of *Deterministic by Design*. `ch08_listings.ipynb` holds 
 
 | Notebook | What it covers | Colab | Kaggle |
 |---|---|---|---|
-| [ch08_listings.ipynb](ch08_listings.ipynb) | All listings of chapter 8, in book order | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/ch08/ch08_listings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
-| [04_statistics_and_hard_negatives.ipynb](../04_statistics_and_hard_negatives.ipynb) | Workshop notebook with the first hard-negative test on Meridian | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/04_statistics_and_hard_negatives.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
+| [ch08_listings.ipynb](ch08_listings.ipynb) | All listings of chapter 8, in book order | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/chapters/ch08/ch08_listings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
+| [04_statistics_and_hard_negatives.ipynb](../../workshops/deterministic-ai-on-cpus/notebooks/04_statistics_and_hard_negatives.ipynb) | Workshop notebook with the first hard-negative test on Meridian | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/benman1/deterministic-ai/blob/main/workshops/deterministic-ai-on-cpus/notebooks/04_statistics_and_hard_negatives.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/new) |
 
 ## Listings by topic
 
@@ -19,14 +19,14 @@ The grouping follows the chapter draft of 28 December 2026.
 
 ## Running the code
 
-**Locally**, from the repository root after the setup in the [main README](../README.md): `python run_listings.py ch08/ch08_listings.py ch08/ch08_listings.ipynb` reruns every listing and saves the outputs, or open the notebook in Jupyter and run all cells.
+**Locally**, from the repository root after the setup in the [main README](../../README.md): `python tools/run_listings.py chapters/ch08/ch08_listings.py chapters/ch08/ch08_listings.ipynb` reruns every listing and saves the outputs, or open the notebook in Jupyter and run all cells.
 
 **In Colab**, click the badge. Colab already has the packages this notebook needs. Colab's library versions are newer than the ones pinned in `requirements.txt` (torch 2.2.2 has no wheel for Colab's Python), so the last digits of some numbers can differ from the saved outputs. We have not run the notebooks on Colab ourselves.
 
 **In Kaggle**, click the badge, then choose **File**, **Import Notebook**, **GitHub**, and paste the notebook's GitHub address:
 
-- `https://github.com/benman1/deterministic-ai/blob/main/ch08/ch08_listings.ipynb`
-- `https://github.com/benman1/deterministic-ai/blob/main/04_statistics_and_hard_negatives.ipynb`
+- `https://github.com/benman1/deterministic-ai/blob/main/chapters/ch08/ch08_listings.ipynb`
+- `https://github.com/benman1/deterministic-ai/blob/main/workshops/deterministic-ai-on-cpus/notebooks/04_statistics_and_hard_negatives.ipynb`
 
 ## Runs
 

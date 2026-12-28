@@ -4,15 +4,15 @@ The study compares next-concept modeling (NCM) with two small autoregressive mod
 `ncm_generate.py` saved the article text NCM was given (the first 512 GPT-2 tokens of each XSum test
 document, decoded). This script reads that text, never the dataset, so every system sees the same words.
 
-    ~/ncm-study/.venv/bin/python qwen_generate.py --n 20
-    ~/ncm-study/.venv/bin/python qwen_generate.py --start 20 --end 100 --system qwen3-1.7b --resume
+    ~/ncm-study/.venv/bin/python studies/faithfulness/qwen_generate.py --n 20
+    ~/ncm-study/.venv/bin/python studies/faithfulness/qwen_generate.py --start 20 --end 100 --system qwen3-1.7b --resume
 
 It must run under the interpreter of `~/ncm-study/.venv` (torch 2.2.2, transformers 4.55). The module
 imports only the standard library at the top, so the tests run under the workshop interpreter with a
 fake model.
 
 The precondition
-    Before anything is loaded the script runs the check of `python score_faithfulness.py decide --check`
+    Before anything is loaded the script runs the check of `python studies/faithfulness/score_faithfulness.py decide --check`
     (task 2.3): the validation file must say the scorer is usable and the notes file must hold the
     decision line. If either fails the script stops. There is no flag to skip it.
 
