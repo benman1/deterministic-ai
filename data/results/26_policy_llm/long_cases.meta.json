@@ -41,6 +41,6 @@
   "z3_version": "4.12.2",
   "cases_sha256": "83d2c3e0b17967cd1151ff84828d8b678807222521f91375a23bd0f7053757d5",
   "prompt_sha256": "d8460f3db92b97b03522d210a4b7c5f5b81c320442f1b09df50dad7ce6966331",
-  "notebook_sha256": "2f11a1fcd44805f57acf1794c3cfc28700a9cbcbb36d92fb20019efdfd7f8d81",
+  "notebook_sha256": "d3ed28a9faadaa759d1c9705f8ef6dc309fe0ae3e98f7dc2d4144cb08b569f04",
   "notebook": "07_policy_check.ipynb"
 }
