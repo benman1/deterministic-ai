@@ -25,6 +25,7 @@ sys.path.insert(0, str(HERE / "release" / "hf" / "qwen"))
 import decoder_comparison as dc  # noqa: E402
 import fit_head as fh  # noqa: E402
 import train_router as tr  # noqa: E402
+from conftest import only_on_recording_machine  # noqa: E402
 
 QWEN = HERE / "release" / "hf" / "qwen"
 SOURCES = HERE / "release" / "hf" / "sources"
@@ -621,6 +622,7 @@ def test_real_row_models_match_the_pinned_specs():
         assert mo["parameters_hub"] == spec["hub_parameters"] and mo["licence"] == spec["licence"]
 
 
+@only_on_recording_machine
 def test_real_counts_and_intervals_are_recomputed_from_the_saved_features():
     rows, res = real_rows(), _results()
     for key in _loaded_keys():

@@ -29,6 +29,7 @@ import fit_head as fh  # noqa: E402
 import meridian as m  # noqa: E402
 import train_router as tr  # noqa: E402
 import verify_sources  # noqa: E402
+from conftest import only_on_recording_machine  # noqa: E402
 
 ROUTES = m.ROUTES
 ROWS_PATH = SOURCES / "meridian_triage.jsonl"
@@ -574,6 +575,7 @@ ADDED_LATER = ("baselines", "quantization", "latency_ms", "mean_pooled_head")   
 # decoder_comparison.py (task 1.10) adds keys inside comparison_rows; the comparison below keeps only the two of fit_head.py
 
 
+@only_on_recording_machine
 def test_real_results_match_a_fresh_run_byte_for_byte_apart_from_the_keys_added_afterwards(tmp_path):
     shutil.copy(RESULTS, tmp_path / "before.json")
     out = tmp_path / "out"

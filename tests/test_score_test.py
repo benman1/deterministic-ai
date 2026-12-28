@@ -382,6 +382,8 @@ def test_main_turns_a_refusal_into_a_clear_error_and_a_non_zero_exit(st, tmp_pat
 def test_on_the_calibration_split_the_answer_logic_agrees_with_round_3_json(st):
     loop = load_module(LOOP_DIR / "loop.py", "rules_loop_for_agreement")
     rows = loop.load_rows(("train", "calibration"))
+    if not (M.CACHE / "bge-small.npz").exists():
+        M.cached_embeddings("bge-small")  # builds the cache the notebooks share; a fresh clone does not have it
     z = np.load(M.CACHE / "bge-small.npz")  # per-key lazy: the test array is never read
     rules = loop.load_rules(LOOP_DIR / "rules_final.py")
     keep = load_module(LOOP_DIR / "rules_final.py", "rules_final_for_keep").KEEP

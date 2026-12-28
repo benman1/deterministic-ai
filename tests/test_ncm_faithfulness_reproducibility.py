@@ -465,6 +465,8 @@ def damage(text, heading, old, new):
     ("c70274273f489abc", "c70274273f489abd", "c70274273f489abc"),
 ])
 def test_one_damaged_value_in_the_record_is_named(results_text, reference, old, new, expected):
+    if old == "2 physical cores" and not (reference["machine"] and reference["machine"][0] == "MacBookPro14,2"):
+        pytest.skip("the Machine row is checked only on the machine that recorded the study (MacBookPro14,2)")
     problems = repro_problems(damage(results_text, REPRO_HEADING, old, new), reference)
     assert any(expected in p for p in problems), problems
 
@@ -476,6 +478,8 @@ def test_a_wrong_total_or_a_wrong_stage_time_is_named(results_text, reference):
     total = next(r for r in rows if r[0] == GENERATION_TOTAL)
     bad_total = damage(results_text, REPRO_HEADING, f"| {total[2]} |", "| 150.0 |")
     assert any("rows add up" in p for p in repro_problems(bad_total, reference))
+    if stage_minutes("ncm_20_99") is None:
+        pytest.skip("the stage files of ~/ncm-study are on the recording machine only, so a stage time cannot be checked here")
     one = next(r for r in rows if r[0] == "NCM" and r[1] == "20 to 99")
     bad_row = damage(results_text, REPRO_HEADING, f"| NCM | 20 to 99 | {one[2]} |", "| NCM | 20 to 99 | 30.0 |")
     assert any("NCM, 20 to 99" in p for p in repro_problems(bad_row, reference))

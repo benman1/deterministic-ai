@@ -26,6 +26,7 @@ import extract_features as ef  # noqa: E402
 import meridian as m  # noqa: E402
 import package_model as pm  # noqa: E402
 import verify_sources  # noqa: E402
+from conftest import only_on_recording_machine  # noqa: E402
 
 torch = pytest.importorskip("torch")
 
@@ -553,6 +554,7 @@ def refit():
     return rows, last, fitted
 
 
+@only_on_recording_machine
 def test_reference_logits_equal_sklearns_decision_function_of_the_refitted_head(refit):
     rows, last, fitted = refit
     test = np.array([r["split"] == "test" for r in rows])

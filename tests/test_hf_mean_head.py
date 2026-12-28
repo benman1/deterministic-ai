@@ -27,6 +27,7 @@ sys.path.insert(0, str(QWEN))
 import fit_head as fh  # noqa: E402
 import fit_mean_head as fmh  # noqa: E402
 import meridian as m  # noqa: E402
+from conftest import RECORDING_MACHINE, machine_model  # noqa: E402
 
 ROUTES = m.ROUTES
 HEAD = QWEN / "head_mean_pooled.safetensors"
@@ -152,7 +153,8 @@ def test_running_the_fit_twice_leaves_the_file_and_the_results_byte_identical(tm
         outs.append(results.read_bytes())
     assert outs[0] == outs[2], "the head file differs between two runs"
     assert outs[1] == outs[3], "results.json differs between two runs"
-    assert outs[0] == HEAD.read_bytes() and outs[1] == RESULTS.read_bytes(), "the stored files are what the script writes"
+    if machine_model() == RECORDING_MACHINE:   # other processors give different last digits (see conftest.py)
+        assert outs[0] == HEAD.read_bytes() and outs[1] == RESULTS.read_bytes(), "the stored files are what the script writes"
 
 
 def test_the_writer_gives_the_same_bytes_every_time_and_safetensors_reads_them(tmp_path):

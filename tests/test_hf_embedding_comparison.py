@@ -21,6 +21,7 @@ sys.path.insert(0, str(HERE / "release" / "hf"))
 import embedding_comparison as ec  # noqa: E402
 import meridian as m  # noqa: E402
 import train_router as tr  # noqa: E402
+from conftest import only_on_recording_machine  # noqa: E402
 
 BGE = HERE / "release" / "hf" / "bge"
 SOURCES = HERE / "release" / "hf" / "sources"
@@ -398,6 +399,7 @@ def test_real_row_uses_the_same_data_and_splits_as_the_bge_head(real):
     assert row["head"]["c_search"] and [c["C"] for c in row["head"]["c_search"]] == [c["C"] for c in real["head"]["c_search"]]
 
 
+@only_on_recording_machine
 def test_real_row_counts_and_intervals_are_recomputed_from_the_saved_features(real, features):
     rows, X = features
     res, _ = tr.fit_and_score(rows, X)
@@ -408,6 +410,7 @@ def test_real_row_counts_and_intervals_are_recomputed_from_the_saved_features(re
     assert t["cluster_ci"][0] <= t["accuracy"] <= t["cluster_ci"][1]
 
 
+@only_on_recording_machine
 def test_real_row_has_latency_for_both_models_on_this_machine_with_one_message_per_call(real):
     row = real["comparison_rows"][KEY]
     for name in ("latency", "reference_latency"):
