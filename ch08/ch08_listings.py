@@ -103,7 +103,22 @@ for extra in (False, True):
     print(f"synthetic={extra!s:5} recall on {rare}: "
           f"{wilson(int(hit.sum()), len(hit))}")
 
-# %% Listing 8.9: An attribute grid for conditioned generation
+# %% Listing 8.9: An interval on the gain
+base = fit(Xtr_real[keep], ytr_real[keep])
+more = fit(np.vstack([Xtr_real[keep], X["haiku_attr"][syn]]),
+           np.concatenate([ytr_real[keep], y["haiku_attr"][syn]]))
+r = yreal == rare
+h0 = base.predict(Xreal[r]) == rare
+h1 = more.predict(Xreal[r]) == rare
+idx = np.random.default_rng(0).integers(0, r.sum(), (10000, r.sum()))
+d = h1[idx].mean(1) - h0[idx].mean(1)
+lo, hi = np.percentile(d, [2.5, 97.5])
+print(f"recall gain {h1.mean() - h0.mean():+.3f}, "
+      f"95% interval [{lo:+.3f}, {hi:+.3f}]")
+print("right only with synthetic", int((h1 & ~h0).sum()),
+      "| right only without", int((h0 & ~h1).sum()))
+
+# %% Listing 8.10: An attribute grid for conditioned generation
 import itertools, random
 
 ATTRS = {"tone": ["polite", "curt", "annoyed", "worried"],
@@ -118,7 +133,7 @@ jobs = [{"intent": c, "attrs": dict(zip(ATTRS, a))}
 print(len(grid), "combinations,", len(jobs), "jobs")
 print(jobs[0])
 
-# %% Listing 8.10: How varied is each generated set?
+# %% Listing 8.11: How varied is each generated set?
 from sklearn.feature_extraction.text import CountVectorizer
 
 def variety(name):
@@ -134,12 +149,12 @@ for name in gen:
     print(f"{name:12} mean cosine {sim:.3f}, "
           f"distinct 2-grams {distinct:.3f}")
 
-# %% Listing 8.11: Does variety reach the real test set?
+# %% Listing 8.12: Does variety reach the real test set?
 for name in ("haiku_plain", "haiku_attr"):
     ok = fit(X[name], y[name]).predict(Xreal) == yreal
     print(f"{name:12} all 300 -> real {wilson(int(ok.sum()), len(ok))}")
 
-# %% Listing 8.12: Checking a contrast set before it counts
+# %% Listing 8.13: Checking a contrast set before it counts
 URL = BASE + "meridian_contrast.jsonl"
 pairs = [json.loads(l) for l in urllib.request.urlopen(URL)]
 same = sum(p["label"] == p["swapped_label"] for p in pairs)
@@ -152,7 +167,7 @@ print(len(pairs), "pairs; label unchanged in", same)
 print("words changed: median", int(np.median(edits)),
       "max", int(edits.max()))
 
-# %% Listing 8.13: The Meridian router and its worst confusion
+# %% Listing 8.14: The Meridian router and its worst confusion
 from collections import Counter
 
 rows = [json.loads(l) for l in
@@ -167,7 +182,7 @@ pairs_wrong = Counter(zip(yM["calibration"][pred != yM["calibration"]],
                           pred[pred != yM["calibration"]]))
 print(pairs_wrong.most_common(3))
 
-# %% Listing 8.14: Hard negatives that may be mislabeled
+# %% Listing 8.15: Hard negatives that may be mislabeled
 hn = [json.loads(l) for l in urllib.request.urlopen(
     BASE + "llm/hard_negatives.jsonl")]
 Xhn = embed(h["text"] for h in hn)
@@ -180,7 +195,7 @@ print(len(hn), "hard negatives;", int((other != yhn).sum()),
 for h, o in list(zip(np.array(hn)[doubt], other[doubt]))[:2]:
     print(f"  {h['label']} -> {o}: {h['text'][:60]}")
 
-# %% Listing 8.15: Keeping hard negatives only if the real test improves
+# %% Listing 8.16: Keeping hard negatives only if the real test improves
 from scipy.stats import binomtest
 
 aug = fit(np.vstack([XM["train"], Xhn[~doubt]]),
@@ -193,7 +208,7 @@ print("without", wilson(int(pb.sum()), 200))
 print("with   ", wilson(int(pa.sum()), 200))
 print(f"only with right {b}, only without right {c}, McNemar p = {p:.2f}")
 
-# %% Listing 8.16: A skewed live mix and a calibrated router
+# %% Listing 8.17: A skewed live mix and a calibrated router
 from scipy.optimize import minimize_scalar
 from scipy.special import softmax
 
@@ -211,7 +226,7 @@ T = minimize_scalar(nll, bounds=(0.05, 5), method="bounded").x
 print(f"out_of_scope share {prior[2]:.3f} -> {live.iloc[2]:.3f}",
       f"temperature {T:.2f}")
 
-# %% Listing 8.17: Prior correction before and after calibration
+# %% Listing 8.18: Prior correction before and after calibration
 def em_prior(P, prior, steps=100):
     q = prior.copy()
     for _ in range(steps):
@@ -228,7 +243,7 @@ for temp in (1.0, T):
         acc = (cls[R.argmax(1)] == yt).mean()
         print(f"T={temp:.2f} {name:9} accuracy {acc:.3f}")
 
-# %% Listing 8.18: How much the wordings of one scenario overlap
+# %% Listing 8.19: How much the wordings of one scenario overlap
 ok = (router.predict(XM["test"]) == yM["test"]).astype(float)
 groups = np.array([r["label"] + r["id"].rsplit("-", 1)[0]
                    for r in M["test"]])
@@ -239,7 +254,18 @@ print(f"{len(dev)} scenarios, {len(ok)} messages")
 print(f"naive SE {naive:.4f}, clustered SE {cl:.4f}, "
       f"design effect {(cl / naive) ** 2:.2f}")
 
-# %% Listing 8.19: Searching for near copies between sets
+# %% Listing 8.20: A cluster bootstrap interval for accuracy
+by = {g: ok[groups == g] for g in np.unique(groups)}
+names = list(by)
+rb = np.random.default_rng(0)
+pick = lambda: [by[g] for g in rb.choice(names, len(names))]
+accs = [np.concatenate(pick()).mean() for _ in range(5000)]
+lo, hi = np.percentile(accs, [2.5, 97.5])
+print(f"accuracy {ok.mean():.3f}, cluster bootstrap [{lo:.3f}, {hi:.3f}]")
+print("Wilson, treating messages as independent:",
+      wilson(int(ok.sum()), len(ok)))
+
+# %% Listing 8.21: Searching for near copies between sets
 from sklearn.feature_extraction.text import CountVectorizer as CV
 
 def near(A, B, t=0.9):
@@ -256,7 +282,7 @@ print("Sonnet messages with a near copy in Haiku's set:", near(S, H))
 print("Sonnet messages sharing a 10-word run:", shared_10grams(src, tgt))
 print("real test messages with a near copy:", near(Xreal, H))
 
-# %% Listing 8.20: A provenance record for every generated example
+# %% Listing 8.22: A provenance record for every generated example
 import hashlib
 
 def record(row, template, parent=None):
@@ -271,7 +297,7 @@ T = "Write one {tone} message about {intent}: {length}, {detail}, {style}."
 rec = [record(r, T) for r in gen["haiku_attr"]]
 print(json.dumps(rec[0], indent=1))
 
-# %% Listing 8.21: A dataset fingerprint that shows any edit
+# %% Listing 8.23: A dataset fingerprint that shows any edit
 def fingerprint(records):
     lines = sorted(json.dumps(r, sort_keys=True) for r in records)
     return hashlib.sha256("\n".join(lines).encode()).hexdigest()[:16]

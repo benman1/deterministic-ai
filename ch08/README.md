@@ -9,13 +9,13 @@ Code for this chapter of *Deterministic by Design*. `ch08_listings.ipynb` holds 
 
 ## Listings by topic
 
-The chapter is still being written, so the sections may change; this grouping follows the outline.
+The grouping follows the chapter draft of 28 December 2026.
 
-- *When synthetic data helps and when it hurts*: Listings 8.1 to 8.8 (real and generated Banking77 messages, the three-way test, few real examples with and without generated ones, one rare intent)
-- *Generation techniques*: Listings 8.9 to 8.12 (attribute grid, variety of each set, a contrast-set check)
-- *Hard negatives and the label mix*: Listings 8.13 to 8.17 (Meridian's worst confusion, doubtful hard negatives, the keep-or-drop test, prior correction before and after calibration)
-- *Evaluating without fooling yourself*: Listings 8.18 and 8.19 (design effect of clustered wordings, near-copy search)
-- *Provenance*: Listings 8.20 and 8.21 (a record per example, a dataset fingerprint)
+- *Testing whether generated data helps a classifier*: Listings 8.1 to 8.9 (real and generated Banking77 messages, scoring one classifier on generated and real messages, few real examples with and without generated ones, one rare intent, a paired bootstrap interval on the rare-intent gain)
+- *Planning the variation in generated examples*: Listings 8.10 to 8.13 (attribute grid, variety of each set, a contrast-set check)
+- *Mining hard negatives and controlling the label mix*: Listings 8.14 to 8.18 (Meridian's worst confusion, doubtful hard negatives, the keep-or-drop test, prior correction before and after calibration)
+- *Keeping evaluations honest when data is generated*: Listings 8.19 to 8.21 (design effect of clustered wordings, a cluster bootstrap interval by scenario, near-copy search)
+- *Recording the provenance of every example*: Listings 8.22 and 8.23 (a record per example, a dataset fingerprint)
 
 ## Running the code
 
@@ -30,4 +30,4 @@ The chapter is still being written, so the sections may change; this grouping fo
 
 ## Runs
 
-Chapter 8 last run: 27 December 2026, 21 listings, Apple M2 laptop CPU, Python 3.11, environment from `requirements.lock` (torch 2.2.2, sentence-transformers 3.4.1, scikit-learn 1.8.0, scipy 1.17.1, numpy 1.26.4, pandas 2.3.3), bge-small-en-v1.5 on CPU. The run read the generated sets from the local checkout before they were pushed; the code cells carry the published addresses. The generated messages in `data/synthetic/` were written the same day by Claude Haiku and Claude Sonnet through Claude Code subagents (see `data/README.md`).
+Chapter 8 last run: 28 December 2026, 23 listings (two interval listings added, 8.9 and 8.20; the 21 earlier outputs reproduced exactly), Apple M2 laptop CPU, Python 3.11, environment from `requirements.lock` (torch 2.2.2, sentence-transformers 3.4.1, scikit-learn 1.8.0, scipy 1.17.1, numpy 1.26.4, pandas 2.3.3), bge-small-en-v1.5 on CPU. The run read the generated sets from the local checkout before they were pushed; the code cells carry the published addresses. The generated messages in `data/synthetic/` were written the same day by Claude Haiku and Claude Sonnet through Claude Code subagents (see `data/README.md`).
