@@ -34,9 +34,13 @@ from collections import Counter
 from pathlib import Path
 from typing import NamedTuple, Sequence
 
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "faithfulness"))  # shared generation and scoring code
 from ncm_generate import UserError
 
-ROOT = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
 CASE_DIR = ROOT / "data" / "results" / "26_policy_llm"
 DEFAULT_RESULTS = CASE_DIR / "policy_llm_results.jsonl"
 DEFAULT_CASES = CASE_DIR / "cases.jsonl"

@@ -40,7 +40,8 @@ from ncm_faithfulness_summary import LABELS as SYSTEM_NAMES
 from ncm_generate import UserError, emit, one_line
 from qwen_generate import article_hash
 
-ROOT = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
 DEFAULT_READING = sf.RESULTS / "ai_reading_first20.json"
 DEFAULT_RESULTS = ROOT / "data" / "results" / "RESULTS_ncm_faithfulness.md"
 BEGIN = "<!-- BEGIN EXAMPLES by ncm_faithfulness_examples.py: edit nothing between these markers, rerun the script -->"

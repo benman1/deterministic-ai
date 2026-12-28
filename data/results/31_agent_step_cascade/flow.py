@@ -11,7 +11,7 @@ the feed is present, apply the refund policy R1 to R5 (gate.refund_outcome), and
 import random
 import sys
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "studies" / "state_gate"))
 from gate import refund_outcome  # noqa: E402  the Meridian refund policy of notebook 07
 
 AIRLINE = ["the airline cancelled my flight", "the carrier has cancelled our departure", "my flight was cancelled by the airline this morning",

@@ -2,7 +2,7 @@
 import json, math, os
 from math import comb
 D = os.path.dirname(os.path.abspath(__file__)) + "/raw"
-test = json.load(open(os.path.expanduser("~/deterministic-ai-workshop/gguf_levels/triage_test.json")))["test"]
+test = json.load(open(os.path.expanduser("~/deterministic-ai-workshop/studies/quantization/gguf_levels/triage_test.json")))["test"]
 lab = {r["id"]: r["label"] for r in test[:200]}
 def wilson(k, n, z=1.96):
     p = k / n; d = 1 + z*z/n; c = p + z*z/(2*n); h = z*math.sqrt(p*(1-p)/n + z*z/(4*n*n))

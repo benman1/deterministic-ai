@@ -28,7 +28,7 @@ import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[2]  # data/results/23_duplicate_share -> repo root
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "studies" / "state_gate"))
 import dupe_share  # noqa: E402
 import meridian as M  # noqa: E402
 

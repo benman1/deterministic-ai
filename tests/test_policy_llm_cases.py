@@ -16,7 +16,7 @@ import meridian as m
 import policy_llm_cases as pc
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "policy_llm_cases.py"
+SCRIPT = ROOT / "studies" / "policy_llm" / "policy_llm_cases.py"
 OUT = ROOT / "data" / "results" / "26_policy_llm"
 
 

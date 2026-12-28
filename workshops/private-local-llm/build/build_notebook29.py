@@ -46,7 +46,7 @@ for r in show:
 
 C.append(MD("""Model size separates the rows: Qwen3-0.6B is right on about 40% and Qwen3-1.7B on about 77% at every bit width. The next cells compare the 1.7B builds message by message against its 16-bit file, because the same 200 messages went through each build."""))
 
-C.append(CODE("""test = json.load(open("gguf_levels/triage_test.json"))["test"]; ids = [r["id"] for r in test]; label = {r["id"]: r["label"] for r in test}
+C.append(CODE("""test = json.load(open("studies/quantization/gguf_levels/triage_test.json"))["test"]; ids = [r["id"] for r in test]; label = {r["id"]: r["label"] for r in test}
 clusters = np.array([i.rsplit("-", 1)[0] for i in ids])
 def preds(name): return json.load(open(REC / "raw" / f"preds_{name}.json"))
 builds = {"16-bit": "Qwen3-1.7B-f16.gguf", "8-bit": "Qwen3-1.7B-own-Q8_0.gguf", "4-bit": "Qwen3-1.7B-own-Q4_K_M.gguf"}
@@ -93,7 +93,7 @@ for _ in range(90):
     try: urllib.request.urlopen(f"http://127.0.0.1:{PORT}/health", timeout=2); break
     except Exception: time.sleep(1)
 else: raise SystemExit("server did not come up")
-menu = json.load(open("gguf_levels/triage_test.json"))["menu"]; ROUTES = meridian.ROUTES
+menu = json.load(open("studies/quantization/gguf_levels/triage_test.json"))["menu"]; ROUTES = meridian.ROUTES
 def ask(text, constrained):
     content = f"Route this customer message from a travel company to exactly one team.\\nTeams:\\n{menu}\\n\\nMessage: {text}\\n\\n" + ("Answer with the team name only." if constrained else 'Reply with JSON like {"route": "<team>"} and nothing else.') + " /no_think"
     body = {"messages": [{"role": "user", "content": content}], "temperature": 0, "max_tokens": 60, "cache_prompt": False, "seed": 1}

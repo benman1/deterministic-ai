@@ -48,13 +48,17 @@ from typing import Mapping, NamedTuple, Sequence
 import policy_llm_firsttoken as ftk
 import policy_llm_reason as reason
 import policy_llm_summary as ps
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "faithfulness"))  # shared generation and scoring code
 from ncm_faithfulness_summary import wilson_interval
 from ncm_generate import UserError
 from policy_llm_projection import LABELS, REDUCED_CASES
 from policy_llm_run import MAX_NEW_TOKENS as ONE_WORD_TOKENS
 from policy_llm_run import OUTCOMES, fill_prompt, parse_outcome, prompt_hash
 
-ROOT = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
 DATA_DIR = ps.DATA_DIR
 DEFAULT_OUT = ROOT / "data" / "results" / "RESULTS_policy_reason.md"
 

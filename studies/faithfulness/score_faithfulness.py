@@ -59,7 +59,8 @@ from typing import Callable, Mapping, NamedTuple, Sequence, TextIO
 
 from ncm_generate import NCM_PYTHON, UserError, emit, machine_state
 
-ROOT = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
 RESULTS = ROOT / "data" / "results" / "26_ncm_faithfulness"
 STUDY = Path.home() / "ncm-study"
 DEFAULT_DATA = STUDY / "data" / "aggrefact" / "aggre_fact_sota.csv"

@@ -56,7 +56,8 @@ from typing import Callable, NamedTuple, Sequence, TextIO
 from ncm_generate import NCM_PYTHON, UserError, emit, machine_state, median_seconds, one_line
 from score_faithfulness import DEFAULT_NOTES, RESULTS, download_failure, peak_rss_gb, require_usable_scorer
 
-ROOT = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
 DEFAULT_ARTICLES = RESULTS / "ncm_summaries.jsonl"
 DEFAULT_OUT = RESULTS / "qwen_summaries.jsonl"
 DEFAULT_VALIDATION = RESULTS / "scorer_validation.json"

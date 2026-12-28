@@ -33,7 +33,7 @@ from typing import Any, Iterable, Mapping, NamedTuple
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]  # data/results/25_workflow_authoring -> repo root
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "studies" / "state_gate"))
 import gate  # noqa: E402
 
 DAYS_MIN, DAYS_MAX = gate.DAYS_MIN, gate.DAYS_MAX

@@ -17,7 +17,7 @@ import policy_llm_run as pr
 import qwen_generate as qg
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "policy_llm_reason.py"
+SCRIPT = ROOT / "studies" / "policy_llm" / "policy_llm_reason.py"
 CASE_DIR = ROOT / "data" / "results" / "26_policy_llm"
 LAST_LINE = "Answer with one word: full, partial or deny.\n"
 TEMPLATE = "Rules.\n\n{case}\n\n" + LAST_LINE
@@ -501,7 +501,7 @@ def test_the_script_fails_with_a_one_line_error_and_no_traceback_on_a_missing_ca
 
 def test_the_script_imports_no_torch_at_the_top():
     proc = subprocess.run([sys.executable, "-c", "import sys, policy_llm_reason; print('torch' in sys.modules)"],
-                          capture_output=True, text=True, cwd=ROOT, timeout=60)
+                          capture_output=True, text=True, cwd=ROOT / "studies" / "policy_llm", timeout=60)
     assert proc.stdout.strip() == "False"
 
 

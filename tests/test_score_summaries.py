@@ -17,7 +17,7 @@ from ncm_generate import UserError
 from qwen_generate import article_hash
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "score_summaries.py"
+SCRIPT = ROOT / "studies" / "faithfulness" / "score_summaries.py"
 RESULTS = ROOT / "data" / "results" / "26_ncm_faithfulness"
 THRESHOLD = 0.07
 

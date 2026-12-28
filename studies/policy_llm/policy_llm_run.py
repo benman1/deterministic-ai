@@ -72,11 +72,15 @@ import time
 from pathlib import Path
 from typing import Callable, NamedTuple, Sequence, TextIO
 
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "faithfulness"))  # shared generation and scoring code
 from ncm_generate import NCM_PYTHON, UserError, emit, machine_state, median_seconds, one_line
 from qwen_generate import SYSTEMS, Generation, Model, clean_summary, quiet_tokenizers
 from score_faithfulness import download_failure, peak_rss_gb
 
-ROOT = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
 CASE_DIR = ROOT / "data" / "results" / "26_policy_llm"
 DEFAULT_CASES = CASE_DIR / "cases.jsonl"
 DEFAULT_PROMPT = CASE_DIR / "prompt.txt"

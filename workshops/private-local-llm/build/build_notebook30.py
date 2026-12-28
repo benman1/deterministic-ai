@@ -76,7 +76,7 @@ C.append(MD("""## Part B. Run offline and keep records
 
 The server starts with `--offline` (no model downloads), bound to `127.0.0.1`, one slot, a fixed seed. The manifest below records the hash of the model file, the server binary and the head, the build, the command line and the seed. Every decision then writes one row to an insert-only table; each row carries the hash of the row before it."""))
 
-C.append(CODE("""menu = json.load(open("gguf_levels/triage_test.json"))["menu"]; ROUTES = meridian.ROUTES
+C.append(CODE("""menu = json.load(open("studies/quantization/gguf_levels/triage_test.json"))["menu"]; ROUTES = meridian.ROUTES
 env = {**os.environ, "LD_LIBRARY_PATH": str(BIN), "DYLD_LIBRARY_PATH": str(BIN)}
 cmd = [str(BIN / "llama-server"), "-m", str(GGUF), "--host", "127.0.0.1", "--port", str(PORT), "--offline", "-np", "1", "--seed", "1", "-t", "4", "-c", "1024", "--jinja"]
 srv = subprocess.Popen(cmd, stdout=open(OUT / "server.log", "w"), stderr=subprocess.STDOUT, env=env)

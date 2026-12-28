@@ -16,7 +16,7 @@ import qwen_generate as qg
 import reference_control as rc
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "reference_control.py"
+SCRIPT = ROOT / "studies" / "faithfulness" / "reference_control.py"
 
 PAD, EOS, PREFIX = 99, 98, 6        # a prefix of 6 ids instead of 512; a reference slot of 4 ids instead of 48
 REF_SLOT = 4
@@ -399,7 +399,7 @@ def run_cli_without_transformers(tmp_path, *args):
     (the same device as the Qwen script's test, so no tokenizer is ever loaded and nothing is skipped)."""
     snippet = ("import sys, runpy; sys.path.insert(0, sys.argv[1]); sys.modules['transformers'] = None; "
                "script = sys.argv[2]; sys.argv = [script] + sys.argv[3:]; runpy.run_path(script, run_name='__main__')")
-    return subprocess.run([sys.executable, "-c", snippet, str(ROOT), str(SCRIPT), *args], capture_output=True,
+    return subprocess.run([sys.executable, "-c", snippet, str(SCRIPT.parent), str(SCRIPT), *args], capture_output=True,
                           text=True, timeout=60, cwd=tmp_path)
 
 

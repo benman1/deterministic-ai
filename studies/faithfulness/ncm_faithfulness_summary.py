@@ -63,7 +63,8 @@ import score_summaries as ss
 from ncm_generate import NCM_PYTHON, UserError, emit, one_line
 from qwen_generate import article_hash, quiet_tokenizers
 
-ROOT = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
 DEFAULT_RESULTS = ROOT / "data" / "results" / "RESULTS_ncm_faithfulness.md"
 SYSTEMS = ss.SYSTEMS
 LABELS = {"ncm": "NCM", "qwen3-0.6b": "Qwen3-0.6B", "qwen3-1.7b": "Qwen3-1.7B", "reference": "Reference (control)"}
@@ -198,7 +199,7 @@ def load_rouge_and_tokenizer() -> tuple[Callable[[str, str], float], str, Callab
 
 def real_tools() -> Tools:
     rouge_l, label, count = load_rouge_and_tokenizer()
-    return Tools(rouge_l, count, f"{label}, rougeL, stemmer on, F-measure", lambda: script_commits(ROOT, SCRIPTS))
+    return Tools(rouge_l, count, f"{label}, rougeL, stemmer on, F-measure", lambda: script_commits(HERE, SCRIPTS))
 
 
 class Sources(NamedTuple):
@@ -656,7 +657,7 @@ def main(argv: list[str] | None = None, log: TextIO | None = None, tools: Tools 
         emit(log, f"analysis set: {len(analysis.documents)} documents, {len(analysis.included)} systems "
                   f"({analysis.dropped} dropped); {len(analysis.pairs)} pairs")
         block = render_block(analysis, threshold, validation, decision, tools.commits(), tools.rouge_label,
-                             meta_description(Path(args.scores).with_suffix(".meta.json"), ROOT / "score_summaries.py"))
+                             meta_description(Path(args.scores).with_suffix(".meta.json"), HERE / "score_summaries.py"))
         if args.check:
             emit(log, compare(existing or "", block, results.name))
             return 0

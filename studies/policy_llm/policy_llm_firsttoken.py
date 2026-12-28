@@ -64,6 +64,9 @@ import time
 from pathlib import Path
 from typing import Callable, NamedTuple, Sequence, TextIO
 
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "faithfulness"))  # shared generation and scoring code
 from ncm_generate import NCM_PYTHON, UserError, emit, machine_state, median_seconds, one_line
 from policy_llm_run import (CASE_DIR, DEFAULT_CASES, DEFAULT_META, DEFAULT_PROMPT, OUTCOMES, ROOT, facts_label,
                             fill_prompt, prompt_hash, read_cases, select_cases, _listed)

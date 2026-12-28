@@ -14,7 +14,7 @@ import pytest
 import qwen_generate as qg
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "qwen_generate.py"
+SCRIPT = ROOT / "studies" / "faithfulness" / "qwen_generate.py"
 
 
 class Recorder:
@@ -462,7 +462,7 @@ def run_cli_without_torch(tmp_path, *args):
     """
     snippet = ("import sys, runpy; sys.path.insert(0, sys.argv[1]); sys.modules['torch'] = None; "
                "script = sys.argv[2]; sys.argv = [script] + sys.argv[3:]; runpy.run_path(script, run_name='__main__')")
-    return subprocess.run([sys.executable, "-c", snippet, str(ROOT), str(SCRIPT), *args], capture_output=True,
+    return subprocess.run([sys.executable, "-c", snippet, str(SCRIPT.parent), str(SCRIPT), *args], capture_output=True,
                           text=True, timeout=60, cwd=tmp_path)
 
 

@@ -181,7 +181,7 @@ def facts():
         "notes": notes,
         "reading_sha256": sha256_of(DATA / "ai_reading_first20.json"),
         "reading_commit": last_commit(DATA / "ai_reading_first20.json"),
-        "examples_commit": last_commit(ROOT / "ncm_faithfulness_examples.py"),
+        "examples_commit": last_commit(ROOT / "studies" / "faithfulness" / "ncm_faithfulness_examples.py"),
         "study_versions": study_versions(),
         "machine": machine_facts(),
         "clone_commit": clone_commit(),

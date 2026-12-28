@@ -13,7 +13,7 @@ import pytest
 import ncm_generate as ng
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "ncm_generate.py"
+SCRIPT = ROOT / "studies" / "faithfulness" / "ncm_generate.py"
 PAD = 50257
 P = 8  # a short prefix keeps the fixtures readable; the real one is 512
 

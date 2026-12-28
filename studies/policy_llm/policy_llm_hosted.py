@@ -63,11 +63,15 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Callable, NamedTuple, Sequence, TextIO
 
-ROOT = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
 OR_DIR = ROOT / "data" / "results" / "25_workflow_authoring"
 sys.path.append(str(OR_DIR))
 import openrouter_client as oc  # noqa: E402 - the client, the key reader and the pacing; not copied
 import policy_llm_run as pr  # noqa: E402 - the cases, the prompt checks and the parser of the Qwen runs
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "faithfulness"))  # shared generation and scoring code
 from ncm_generate import UserError, emit, one_line  # noqa: E402
 from qwen_generate import clean_summary  # noqa: E402
 

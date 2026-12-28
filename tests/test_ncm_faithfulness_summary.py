@@ -25,7 +25,7 @@ from ncm_generate import NCM_PYTHON, UserError
 from qwen_generate import article_hash
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "ncm_faithfulness_summary.py"
+SCRIPT = ROOT / "studies" / "faithfulness" / "ncm_faithfulness_summary.py"
 RESULTS = ROOT / "data" / "results" / "26_ncm_faithfulness"
 RESULTS_FILE = ROOT / "data" / "results" / "RESULTS_ncm_faithfulness.md"
 STUDY_PYTHON = Path(NCM_PYTHON).expanduser()
@@ -600,7 +600,7 @@ def test_the_scripts_named_in_the_results_are_the_ones_that_made_the_numbers():
     assert set(fs.SCRIPTS) == {"ncm_generate.py", "qwen_generate.py", "reference_control.py", "score_faithfulness.py",
                                "score_summaries.py", "ncm_faithfulness_summary.py"}
     for name in fs.SCRIPTS:
-        assert (ROOT / name).is_file()
+        assert (ROOT / "studies" / "faithfulness" / name).is_file()
 
 
 # ---- --check: a number edited by hand ----------------------------------------------------------

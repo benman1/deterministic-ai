@@ -6,7 +6,7 @@ Source of the counts: data/results/RESULTS_policy_llm.md (hosted table) and data
 import json, numpy as np
 from pathlib import Path
 from scipy.stats import spearmanr
-rows = [json.loads(l) for l in open(Path(__file__).parent / "data/results/26_policy_llm/policy_llm_results.jsonl")]
+rows = [json.loads(l) for l in open(Path(__file__).resolve().parents[2] / "data/results/26_policy_llm/policy_llm_results.jsonl")]
 ultra = [r for r in rows if "ultra" in r["model"]]
 empty = [r for r in ultra if not r["reply"].strip()]
 print(f"nemotron-3-ultra: {len(ultra)} calls, {len(empty)} empty; completion tokens of the empty ones: min {min(int(r['completion_tokens']) for r in empty)}, median {np.median([int(r['completion_tokens']) for r in empty])}, max {max(int(r['completion_tokens']) for r in empty)}; any at the token limit: {any(str(r['hit_token_limit']) == 'True' for r in empty)}")

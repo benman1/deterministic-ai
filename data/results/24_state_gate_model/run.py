@@ -58,7 +58,7 @@ from typing import Callable, NamedTuple, Sequence, TextIO
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]  # data/results/24_state_gate_model -> repo root
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "studies" / "state_gate"))
 import gate  # noqa: E402
 import meridian  # noqa: E402
 

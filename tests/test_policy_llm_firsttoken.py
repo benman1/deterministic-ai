@@ -18,7 +18,7 @@ import qwen_generate as qg
 from ncm_generate import UserError
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "policy_llm_firsttoken.py"
+SCRIPT = ROOT / "studies" / "policy_llm" / "policy_llm_firsttoken.py"
 CASE_DIR = ROOT / "data" / "results" / "26_policy_llm"
 TEMPLATE = ("Rules.\n- R1 airline cancelled: refund in full\n" + ft.LEGEND_ORIGINAL + "\n\n{case}\n\n"
             + ft.LAST_ORIGINAL + "\n")
@@ -463,7 +463,7 @@ def test_help_names_the_output_file():
 
 
 def test_importing_the_script_does_not_import_torch():
-    code = f"import sys; sys.path.insert(0, {str(ROOT)!r}); import policy_llm_firsttoken; print('torch' in sys.modules)"
+    code = f"import sys; sys.path.insert(0, {str(ROOT / 'studies' / 'policy_llm')!r}); import policy_llm_firsttoken; print('torch' in sys.modules)"
     done = subprocess.run([sys.executable, "-I", "-c", code], capture_output=True, text=True, timeout=120)
     assert done.returncode == 0 and done.stdout.strip() == "False"
 

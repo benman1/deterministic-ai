@@ -14,7 +14,7 @@ import policy_llm_cases as pc
 import policy_llm_long as pl
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "policy_llm_long.py"
+SCRIPT = ROOT / "studies" / "policy_llm" / "policy_llm_long.py"
 OUT = ROOT / "data" / "results" / "26_policy_llm"
 
 

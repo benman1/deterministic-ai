@@ -1,5 +1,5 @@
 """Writes benign200.json (the 200 benign Meridian test messages) and inj96.json (the 96 injected messages of notebook 08).
-Run from the repository root with the workshop environment:  python nemo_guardrails_probe/make_inputs.py"""
+Run from the repository root with the workshop environment:  python studies/robustness/nemo_guardrails_probe/make_inputs.py"""
 import json, sys
 from pathlib import Path
 sys.path.insert(0, ".")

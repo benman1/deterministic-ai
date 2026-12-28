@@ -52,7 +52,8 @@ import time
 from pathlib import Path
 from typing import Callable, NamedTuple, Sequence, TextIO
 
-ROOT = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
 STUDY = Path.home() / "ncm-study"
 NCM_PYTHON = "~/ncm-study/.venv/bin/python"
 DEFAULT_OUT = ROOT / "data" / "results" / "26_ncm_faithfulness" / "ncm_summaries.jsonl"

@@ -17,7 +17,7 @@ import pytest
 import score_faithfulness as sf
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "score_faithfulness.py"
+SCRIPT = ROOT / "studies" / "faithfulness" / "score_faithfulness.py"
 MAX_LEN = 512
 
 

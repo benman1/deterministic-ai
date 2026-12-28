@@ -53,7 +53,8 @@ from ncm_generate import NCM_PYTHON, STUDY, UserError, emit, need, one_line, rea
 from qwen_generate import SYSTEMS, article_hash, read_articles
 from score_faithfulness import DEFAULT_NOTES, RESULTS, download_failure, require_usable_scorer
 
-ROOT = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
 SYSTEM = "reference"
 DEFAULT_ARTICLES = RESULTS / "ncm_summaries.jsonl"
 DEFAULT_QWEN = RESULTS / "qwen_summaries.jsonl"

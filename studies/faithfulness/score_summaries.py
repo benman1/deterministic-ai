@@ -70,7 +70,8 @@ from ncm_generate import UserError, emit, machine_state, one_line
 from qwen_generate import article_hash
 from score_faithfulness import RESULTS, require_usable_scorer
 
-ROOT = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
 SYSTEMS = ("ncm", "qwen3-0.6b", "qwen3-1.7b", "reference")
 QWEN_SYSTEMS = ("qwen3-0.6b", "qwen3-1.7b")
 DEFAULT_NCM = RESULTS / "ncm_summaries.jsonl"

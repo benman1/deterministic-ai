@@ -1,6 +1,6 @@
 """Build the quantization-level table from saved predictions, server logs and the recorded llama-bench speeds.
 
-    python3 summarize.py        writes ../data/results/28_gguf_levels/summary.json and ../RESULTS_gguf_levels.md
+    python3 summarize.py        writes data/results/28_gguf_levels/summary.json and ../RESULTS_gguf_levels.md (studies/quantization/)
 
 Accuracy: correct routes out of the 200 Meridian test messages (triage_test.json), PARSE_FAIL counts as wrong, Wilson 95% interval.
 Time per message: median and 95th percentile of "total time" lines in each server log.
@@ -9,7 +9,7 @@ Speeds and file sizes are entered below because the llama-bench output of 12 Nov
 """
 import json, math, re
 from pathlib import Path
-HERE = Path(__file__).resolve().parent; OUT = HERE.parent / "data" / "results" / "28_gguf_levels"; RAW = OUT / "raw"
+HERE = Path(__file__).resolve().parent; OUT = HERE.parents[2] / "data" / "results" / "28_gguf_levels"; RAW = OUT / "raw"
 test = json.load(open(HERE / "triage_test.json"))["test"]; label = {r["id"]: r["label"] for r in test}
 # name, family, params_b, level, file stem (as in raw/), size bytes, prompt tok/s, reply tok/s, note
 ROWS = [

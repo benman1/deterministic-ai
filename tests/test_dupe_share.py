@@ -12,7 +12,7 @@ import dupe_share as ds
 import meridian as M
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "dupe_share.py"
+SCRIPT = ROOT / "studies" / "state_gate" / "dupe_share.py"
 
 
 # ---- normalize ------------------------------------------------------------------------------
