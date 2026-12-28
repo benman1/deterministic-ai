@@ -11,7 +11,7 @@ from pathlib import Path
 import nbformat
 from nbclient import NotebookClient
 
-NB = Path("18_distillation_and_self_training.ipynb")
+NB = Path("workshops/deterministic-ai-on-cpus/notebooks/18_distillation_and_self_training.ipynb")
 nb = nbformat.read(NB, as_version=4)
 # drop a previous part 2 (everything from the part-2 heading on) so the script can be rerun
 cut = next((i for i, c in enumerate(nb.cells) if c.cell_type == "markdown" and c.source.startswith("## Part 2")), None)
@@ -36,7 +36,7 @@ Part 1 trained a logistic regression on frozen embeddings. Four questions remain
 
 The training runs take about two hours on four CPU cores, so they are scripts and this part reads their records: `data/results/18_distillation/exp_enc_full.py` (students and teacher), `exp_enc_int8.py` (serving), `distill_encoders.py` (helpers), and the `enc_*.json` and `enc_logits_*.npy` files they write. One seed per arm; every arm uses the same settings (learning rate 1e-4, 3e-3 for the head, batch 32, 8 epochs on 2,000 examples and 3 epochs on the 7,503-message pool), chosen once on a 500-message monitoring slice of the gold arm."""))
 
-new.append(CODE("""import sys; sys.path.insert(0, ".")
+new.append(CODE("""import sys; sys.path.insert(0, "workshops/deterministic-ai-on-cpus/helpers")
 import distill_encoders as de
 from cost_sheet import PRICES, hosted_per_million, local_dollars_per_hour, M as MILLION
 
@@ -149,7 +149,7 @@ ax.set_yticks(ys); ax.set_yticklabels([o[0] for o in order], fontsize=8); ax.set
 ax.axvline(order[0][1], color="grey", lw=0.6, ls=":"); ax.grid(axis="x", alpha=0.3); plt.tight_layout()
 plt.savefig(REC / "part2_accuracy.png", dpi=150); plt.show()"""))
 
-takeaways = Path("part2_takeaways.md")
+takeaways = Path("data/results/18_distillation/part2_takeaways.md")
 if takeaways.exists():
     new.append(MD(takeaways.read_text()))
 

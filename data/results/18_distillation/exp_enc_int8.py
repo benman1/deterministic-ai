@@ -12,7 +12,7 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, ".")
+sys.path.insert(0, "workshops/deterministic-ai-on-cpus/helpers")
 import distill_encoders as de
 
 args = [a for a in sys.argv[1:] if not a.startswith("--")]

@@ -21,7 +21,7 @@ C.append(CODE("""import json, math, os, platform, shutil, subprocess, sys, time,
 from pathlib import Path
 import numpy as np
 from sklearn.linear_model import LogisticRegression
-sys.path.insert(0, "private_local_llm")
+sys.path.insert(0, "workshops/private-local-llm/airlock")
 import audit, meridian
 OUT = Path("data/results/43_offline_and_auditable_run"); OUT.mkdir(parents=True, exist_ok=True)
 BIN = Path(os.environ.get("LLAMA_DIR", "local_llm_bin/llama-b12318")); GGUF = Path(os.environ.get("GGUF", "local_llm_bin/Qwen3-0.6B-Q8_0.gguf"))
@@ -210,7 +210,10 @@ C.append(CODE("""srv.terminate(); srv.wait()
 print("server stopped; files in", OUT, ":", sorted(p.name for p in OUT.iterdir()))"""))
 
 import sys
+first = next(c for c in nb.cells if c.cell_type == "code")
+if not first.source.startswith("import os, meridian\n"):
+    first.source = "import os, meridian\nos.chdir(meridian.ROOT)\n" + first.source
 client = NotebookClient(nb, timeout=1800, kernel_name="python3", resources={"metadata": {"path": "."}})
 client.execute()
-nbformat.write(nb, "30_offline_and_auditable_run.ipynb")
+nbformat.write(nb, "workshops/private-local-llm/notebooks/30_offline_and_auditable_run.ipynb")
 print("wrote 30_offline_and_auditable_run.ipynb")

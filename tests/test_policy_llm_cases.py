@@ -156,7 +156,7 @@ def test_written_files_match_a_rebuild_and_the_hashes_in_the_meta_file():
     assert len(rows) == 300
     assert hashlib.sha256((OUT / "cases.jsonl").read_bytes()).hexdigest() == meta["cases_sha256"]
     assert hashlib.sha256((OUT / "prompt.txt").read_bytes()).hexdigest() == meta["prompt_sha256"]
-    assert hashlib.sha256((ROOT / "07_policy_check.ipynb").read_bytes()).hexdigest() == meta["notebook_sha256"]
+    assert hashlib.sha256((ROOT / "workshops/deterministic-ai-on-cpus/notebooks/07_policy_check.ipynb").read_bytes()).hexdigest() == meta["notebook_sha256"]
     assert meta["z3_agrees_on"] == 300 and min(meta["threshold_counts"].values()) >= 10
     assert pc.check_all(pc.build_all(), OUT) == []
 

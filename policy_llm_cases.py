@@ -57,7 +57,7 @@ from typing import Any, Callable
 import meridian as m
 
 ROOT = Path(__file__).resolve().parent
-NOTEBOOK = ROOT / "07_policy_check.ipynb"
+NOTEBOOK = ROOT / "workshops/deterministic-ai-on-cpus/notebooks/07_policy_check.ipynb"
 OUT_DIR = ROOT / "data" / "results" / "26_policy_llm"
 
 N_CASES = 300

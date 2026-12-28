@@ -256,7 +256,7 @@ def test_a_missing_notebook_is_a_one_line_error(tmp_path):
 
 
 def test_the_notebook_file_is_not_written_by_the_script():
-    path = ROOT / "07_policy_check.ipynb"
+    path = ROOT / "workshops/deterministic-ai-on-cpus/notebooks/07_policy_check.ipynb"
     before = path.read_bytes()
     pl.build_all()
     assert path.read_bytes() == before

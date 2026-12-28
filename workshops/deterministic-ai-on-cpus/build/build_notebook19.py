@@ -390,7 +390,10 @@ C.append(MD("""**What section 6 says.** Splitting still beats the whole answer i
 **Limits.** A second LLM writer; the same 39 fact groups; labels by construction (numbers and style checked, not meaning); forced, sometimes awkward pronouns; 39 groups per style, so the per-style intervals are wide. No real answers."""))
 
 nb.cells = C
+first = next(c for c in nb.cells if c.cell_type == "code")
+if not first.source.startswith("import os, meridian\n"):
+    first.source = "import os, meridian\nos.chdir(meridian.ROOT)\n" + first.source
 client = NotebookClient(nb, timeout=900, kernel_name="python3", resources={"metadata": {"path": "."}})
 client.execute()
-nbformat.write(nb, "19_checking_claims_and_escalating.ipynb")
+nbformat.write(nb, "workshops/deterministic-ai-on-cpus/notebooks/19_checking_claims_and_escalating.ipynb")
 print("wrote 19_checking_claims_and_escalating.ipynb with", len(nb.cells), "cells")

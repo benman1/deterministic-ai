@@ -4,7 +4,7 @@ The teacher and its pool labels are fixed (the seed-0 run); only the student's i
 Writes enc_<arm>_seed<N>.json and enc_logits_<arm>_seed<N>.npy."""
 import json, sys, time
 import numpy as np, torch
-sys.path.insert(0, ".")
+sys.path.insert(0, "workshops/deterministic-ai-on-cpus/helpers")
 import distill_encoders as de
 torch.set_num_threads(4)
 REC = de.REC

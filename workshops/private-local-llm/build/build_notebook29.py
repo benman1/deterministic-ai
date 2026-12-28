@@ -114,7 +114,10 @@ srv.terminate(); srv.wait()"""))
 
 C.append(MD("""**Reading the result.** On these 40 messages both versions gave 40 of 40 valid replies, so this run shows no failure to prevent: the prompt alone was enough for this model on this sample (Wilson lower bound 91%). The schema removes the possibility, because the server can only emit the eight names; the prompt alone only makes a failure unlikely. The failure the slides show (a reply that is valid JSON with a route that does not exist) was measured on 200 messages with the 1.7B model and a different prompt. Run the same two prompts on your own model and messages before relying on the prompt alone."""))
 
+first = next(c for c in nb.cells if c.cell_type == "code")
+if not first.source.startswith("import os, meridian\n"):
+    first.source = "import os, meridian\nos.chdir(meridian.ROOT)\n" + first.source
 client = NotebookClient(nb, timeout=1800, kernel_name="python3", resources={"metadata": {"path": "."}})
 client.execute()
-nbformat.write(nb, "29_quantize_and_gate_a_local_llm.ipynb")
+nbformat.write(nb, "workshops/private-local-llm/notebooks/29_quantize_and_gate_a_local_llm.ipynb")
 print("wrote 29_quantize_and_gate_a_local_llm.ipynb")

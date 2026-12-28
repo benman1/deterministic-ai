@@ -3,7 +3,7 @@
 import json, sys
 from pathlib import Path
 import numpy as np, torch
-sys.path.insert(0, ".")
+sys.path.insert(0, "workshops/deterministic-ai-on-cpus/helpers")
 import distill_encoders as de
 torch.set_num_threads(4)
 D = de.load_data()

@@ -1,6 +1,6 @@
 """Write the printed (stdout) results of a notebook's code cells as plain text.
 
-    .venv/bin/python release/hf/extract_notebook_results.py 01_encoders_and_baseline.ipynb \
+    .venv/bin/python release/hf/extract_notebook_results.py workshops/deterministic-ai-on-cpus/notebooks/01_encoders_and_baseline.ipynb \
         release/hf/sources/notebook01_results.txt
 
 Only stdout streams are kept: stderr holds library warnings with local paths. The text is a

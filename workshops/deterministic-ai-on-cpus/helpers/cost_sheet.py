@@ -8,14 +8,14 @@ inputs are ASSUMPTIONS, not measurements: change them in ASSUMPTIONS and rerun.
 The local slow tier measured here is Qwen3-1.7B in PyTorch fp32 on a shared Intel laptop (load average 36),
 not a quantized llama.cpp build. The first row of the result is therefore the cost of what we measured, and
 `required_slow_seconds` says how fast a quantized tier would have to be to break even.
-Run: python cost_sheet.py   (prints each row, writes data/results/27_cost_per_million.json)
+Run: python workshops/deterministic-ai-on-cpus/helpers/cost_sheet.py   (prints each row, writes data/results/27_cost_per_million.json)
 """
 from __future__ import annotations
 
 import json
 from pathlib import Path
 
-HERE = Path(__file__).parent
+HERE = Path(__file__).resolve().parents[3]
 M = 1_000_000
 
 # USD per million tokens, vendor pages read 12 Nov 2026 (research/private-llm-use-cases.md in the book directory).

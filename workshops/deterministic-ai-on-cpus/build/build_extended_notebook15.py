@@ -8,7 +8,7 @@ from pathlib import Path
 import nbformat
 from nbclient import NotebookClient
 
-NB = Path("15_similarity_vs_relevance.ipynb")
+NB = Path("workshops/deterministic-ai-on-cpus/notebooks/15_similarity_vs_relevance.ipynb")
 nb = nbformat.read(NB, as_version=4)
 def patch(nb):
     c0 = nb.cells[0]
