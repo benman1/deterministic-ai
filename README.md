@@ -21,6 +21,8 @@ Each chapter README has Colab and Kaggle buttons for its notebooks. Run a chapte
 
 ## Setup
 
+The commands need [uv](https://docs.astral.sh/uv/getting-started/installation/) and run from the repository root. On Windows, write `.venv\Scripts\python.exe` for `.venv/bin/python` and `.venv\Scripts\activate` for `source .venv/bin/activate`.
+
 ```bash
 git clone https://github.com/benman1/deterministic-ai && cd deterministic-ai
 uv venv --python 3.11 .venv
@@ -46,6 +48,10 @@ jupyter lab
 ```
 
 Pick the `deterministic-ai` kernel (Kernel, then Change Kernel) and run each notebook from the first cell to the last. In VS Code or Cursor, open the notebook file, choose the same kernel from the kernel picker, and use Run All. The pins in `requirements.txt` are the last versions with wheels for an Intel Mac (torch 2.2.2, numpy 1.26, pyarrow 17). On Apple silicon or Linux, newer versions should work but are untested here.
+
+The first run of a listing downloads its models from Hugging Face into `~/.cache/huggingface`. Most listings use only `BAAI/bge-small-en-v1.5` (about 130 MB). Chapters 3 and 5 add ModernBERT models (about 600 MB each) and LFM2.5-Encoder-230M (about 900 MB), and chapter 6 reads the `google/civil_comments` dataset (about 420 MB), so plan for about 3 GB of disk. Once the files are cached, set `HF_HUB_OFFLINE=1` to run without a network connection.
+
+`.venv/bin/python -m pytest -q` runs the full suite: about 3,100 tests in about two minutes on a laptop. Seven tests skip and print why. Five compare with results stored on the Intel Mac that recorded them, because scikit-learn and the BLAS library give different last digits on other processors, and two need study files that exist only on that machine.
 
 ## The data
 
