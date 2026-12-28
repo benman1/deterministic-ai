@@ -299,6 +299,11 @@ def quantize_int8(module) -> dict:
     before = count_linear(module)
     if before == 0:
         raise RuntimeError("no Linear layer to quantize in this module")
+    if torch.backends.quantized.engine == "none":
+        usable = [e for e in torch.backends.quantized.supported_engines if e != "none"]
+        if not usable:
+            raise RuntimeError("this torch build has no quantized engine (supported: none)")
+        torch.backends.quantized.engine = usable[0]
     t0 = time.perf_counter()
     torch.ao.quantization.quantize_dynamic(module, {torch.nn.Linear}, dtype=torch.qint8, inplace=True)
     seconds = time.perf_counter() - t0

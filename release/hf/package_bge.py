@@ -158,7 +158,7 @@ def assemble(word, coef, intercept):
     pooling = models.Pooling(dim, pooling_mode="cls")
     dense = models.Dense(dim, len(ROUTES), bias=True, activation_function=torch.nn.Identity(),
                          init_weight=torch.from_numpy(coef.copy()), init_bias=torch.from_numpy(intercept.copy()))
-    model = SentenceTransformer(modules=[word, pooling, models.Normalize(), dense])
+    model = SentenceTransformer(modules=[word, pooling, models.Normalize(), dense], device="cpu")
     return model.eval()
 
 
