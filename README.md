@@ -26,7 +26,7 @@ git clone https://github.com/benman1/deterministic-ai && cd deterministic-ai
 uv venv --python 3.11 .venv
 uv pip sync --python .venv/bin/python --index-strategy unsafe-best-match requirements.lock
 .venv/bin/python -m ipykernel install --user --name deterministic-ai
-.venv/bin/python -m pytest -q test_meridian.py        # 4 tests: splits, Wilson, cluster bootstrap
+.venv/bin/python -m pytest -q tests/test_meridian.py  # 4 tests: splits, Wilson, cluster bootstrap
 ```
 
 `requirements.lock` pins every package, including the dependencies of dependencies, for macOS, Linux and Windows, and takes torch from the PyTorch CPU index on Linux and Windows, so no NVIDIA packages are installed (checked on Linux on 23 December 2026: a fresh clone installed from the lockfile in 8 seconds with torch 2.2.2+cpu, and every chapter 1 listing printed the same counts as on macOS). It was generated from `requirements.txt` with the command at its top; regenerate it after changing `requirements.txt`. The flag `--index-strategy unsafe-best-match` lets uv take each package from whichever of the two indexes has the pinned version.
